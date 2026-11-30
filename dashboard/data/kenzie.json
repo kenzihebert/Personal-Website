@@ -1,6 +1,6 @@
 {
   "title": "Your search",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "generatedBy": "nightly research",
   "deadlines": [
     {
@@ -100,14 +100,14 @@
       "items": [
         {
           "id": "kz-start-diagnosis",
-          "title": "Six quiet days, five days to your Kite interview",
+          "title": "Four days to your Kite interview",
           "tags": [
             {
               "label": "Kite interview Fri Dec 4",
               "status": "critical"
             }
           ],
-          "detail": "Your page shows 29 sent: 21 waiting, 2 interviews (Kite, Analysis Group), 6 rejected. Sent in the last 7 days: 2; last 14 days: 5. Nothing new since November 23, six days ago. Open rows not yet sent: 33. Closing within 30 days and not sent: 5. Oldest unsent row: J&J Global Market Access Summer Associate, listed since October 22.\n\n**What it likely means:** a holiday week, with your Kite interview at the end of the next one. That is a normal pause: your late-October gap ran nine days (October 28 to November 6) and was followed by seven sends in the next two weeks. The Kite interview is now worth more than any single new application, because it is one of only two seats past the screen.\n\n**One small change:** put Kite first this week. Write three short stories (your Clinical Data Management metrics work, the R Shiny app from the Big Data Summer Institute, and one messy-data problem you solved), and read Kite's clinical development pages once. Then hold one hour on Saturday, December 5, for applications."
+          "detail": "Your page shows 29 sent: 21 waiting, 2 interviews (Kite, Analysis Group), 6 rejected. Sent in the last 7 days: 0; last 14 days: 5. Last send November 23, seven days ago. Open rows not yet sent: 33. Closing within 30 days and not sent: 5. Oldest unsent row: J&J Global Market Access Summer Associate, listed since October 22.\n\n**No new reading tonight.** Yesterday's plan still holds: Kite first this week, then one hour for applications on Saturday, December 5. The page will look at these numbers again after Friday."
         },
         {
           "id": "kz-start-this-week",
@@ -128,7 +128,7 @@
       "title": "Open now",
       "layout": "table",
       "checkable": true,
-      "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. New tonight: none. Every row was re-checked on its board on November 29 and is still open; no close date moved. Ranked by fit with trials, devices and health analytics, then by close date. Location does not affect the order; it shows in its own column. Genomics rows sit last.",
+      "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. New tonight: none. Every row was re-checked on its board on November 30 and is still open; no close date moved. Ranked by fit with trials, devices and health analytics, then by close date. Location does not affect the order; it shows in its own column. Genomics rows sit last.",
       "items": [
         {
           "id": "kz-manatt-summer-consultant",
@@ -1040,6 +1040,11 @@
       "title": "Checked and not a fit",
       "items": [
         {
+          "id": "kz-nf-nov30",
+          "title": "Nov 30: Cleveland Clinic graduate internship",
+          "detail": "Cleveland Clinic's 2027 Graduate Administrative Internship is a hospital-management program for MHA, MBA and MPH students, and its application deadline was October 25, 2026. It has no statistics track. [Cleveland Clinic](https://my.clevelandclinic.org/departments/education/health-management-education/graduate-administrative-internship)"
+        },
+        {
           "id": "kz-nf-nov29",
           "title": "Nov 29: Merck, GSK, Pfizer, CROs, data firms",
           "detail": "Merck's 2027 Future Talent Program seats on its board tonight are procurement co-ops, a genome-sciences co-op in South San Francisco and the six-month Patient Data Learning co-op (Cambridge), none a summer statistics seat. [Merck](https://msd.wd5.myworkdayjobs.com/SearchJobs) GSK and Pfizer show no new statistics intern on their Workday boards. Everest Clinical Research and PSI list senior biostatistician roles only; HealthVerity's last analyst internship was a six-month role from 2025. Corcept, Komodo Health and Flatiron Health list no intern. Kite's own board lists 50 openings and no intern."
@@ -1618,7 +1623,7 @@
           "id": "kz-blocked-browser",
           "title": "Read in the browser",
           "tags": [],
-          "detail": "Read on November 29 in the browser: Xencor's careers page and its Dayforce board (one opening, a quality director; no intern), Children's Hospital Los Angeles careers (no intern or student seat) and St. Jude's internship page (same dates: apply by December 18 for full consideration). Denali's intern site was read directly: the same seven summer seats, one listed here. TGen still sits behind a bot check and was not retried; its Helios program is genomics. The nightly board sweep read 63 of 67 boards and found no intern row it had not seen before."
+          "detail": "Read on November 30 in the browser: Xencor's careers page and its Dayforce board (one opening, a quality director; no intern), Children's Hospital Los Angeles careers (no intern or student seat), Denali's careers page (the same seven summer seats, one listed here) and St. Jude's internship page (same dates: apply by December 18 for full consideration; after January 4 unlikely to be reviewed). TGen still sits behind a bot check and was not retried; its Helios program is genomics."
         },
         {
           "id": "kz-blocked-unread",

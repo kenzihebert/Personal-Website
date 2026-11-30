@@ -1,6 +1,6 @@
 # Research playbook
 
-**v61, 2026-11-29 (Sunday review).** Rewritten every run. Hard cap 6 KB.
+**v62, 2026-11-30.** Rewritten every run. Hard cap 6 KB.
 
 ## Who this is for
 
@@ -9,31 +9,30 @@ Private sector only. Trials, devices, health analytics; genomics last. No locati
 
 ## Governing metric
 
-Rows unsent 7+ runs: 26 of 33 on 11-29 (25 on 11-28, 24 on 11-26). Still rising.
-Sends last 7 days: 2; last 14: 5. Store byte-identical since 11-23: 29 sent, 21 waiting, 2 interviews, 6 rejected.
-Diagnosis 11-29: holiday pause plus Kite prep (new). Next run: watch only; no diagnosis repeat. If no send by Dec 6, the 12-07 item is the Dec 18 / Dec 31 cluster with figures.
+Rows unsent 7+ runs: 27 of 33 on 11-30 (26 on 11-29, 25 on 11-28). Still rising.
+Sends last 7 days: 0; last 14: 5. Store byte-identical since 11-23: 29 sent, 21 waiting, 2 interviews, 6 rejected.
+11-30 was a watch night (no diagnosis). Next diagnosis Sat Dec 5 at the earliest, after Kite. If no send by Dec 6, the 12-07 item is the Dec 18 / Dec 31 cluster with figures.
 Do not reuse: self-dating, BMS batch, early-sends-convert, fast-no slow-yes, master's-plus-date, pharmacometrics bundle, Genentech pair (11-27/28), holiday pause (11-29).
 
-## Sunday review (11-29)
+## Last Sunday review (11-29), carried
 
-- Ranking still right: yes. Both interviews came from clinical data management (Kite) and HEOR consulting (AG). No interview yet from any big-pharma statistics or biostatistics seat. Keep CDM, HEOR and RWE rows high.
-- Underused skill: dashboards (R Shiny, Tableau) and survival analysis. Name them in `detail` lines for CDM, health-analytics and Kaplan rows.
-- Biggest thing between her and an offer: converting the Kite interview. Tonight's item 1 is about it.
-- Killed: nightly national-board probes (0 fits in last 15 boards). One national board a night from now, not three.
-- Observables that would change strategy: Kite outcome (by ~Dec 18); the StatTrak 2027 internship list (due ~Dec 1); any reply on a Sep/Oct send by Dec 15.
+- Ranking right. Both interviews came from CDM (Kite) and HEOR consulting (AG); none yet from a big-pharma biostat seat. Keep CDM, HEOR, RWE high.
+- Underused: R Shiny/Tableau dashboards, survival analysis. Name them in CDM, health-analytics, Kaplan `detail` lines.
+- Biggest lever: converting Kite. National probes cut to one a night.
+- Strategy-changers: Kite outcome (~Dec 18), StatTrak 2027 list, any Sep/Oct reply by Dec 15.
 
-## What is working (last confirmed 2026-11-29)
+## What is working (last confirmed 2026-11-30)
 
 - `/api/apps` first every run; read `note` (interview times live there). `cmp` against last run's copy.
 - `wd.py host tenant site "q"` nightly for 12 tenants via `wdall.sh`; diff against last run's `wdall.txt`. Kite times out sometimes: retry once.
-- `live.py` on the previous `kenzie.json`: 33/33 on 11-29; diff against last `live.txt`.
+- `live.py` on the previous `kenzie.json`: 33/33 on 11-30; diff against last `live.txt` (page-length noise is normal).
 - Browser for St. Jude (curl gets 490 bytes), Xencor Dayforce (wait 3 s), CHLA.
 - Sweep in background (25+ min, silent). Write scripts meanwhile with the Write tool. fetch_posting_text to scratch `pt/`, copy non-stubs only.
 
 ## What is not working
 
 - Page volume without sends: 33 rows, 6 quiet days. Do not add rows that are not real fits.
-- National boards dry: Merck, GSK, Pfizer, Everest, PSI, Servier added 0 on 11-29.
+- National boards dry: Merck, GSK, Pfizer, Everest, PSI, Servier (11-29), Cleveland Clinic, Fortrea (11-30) added 0.
 - Weekday errors (11-27). Compute every weekday with Python before writing it.
 
 ## Targets
@@ -57,11 +56,11 @@ Do not reuse: self-dating, BMS batch, early-sends-convert, fast-no slow-yes, mas
 
 ## Exploration queue (never empty)
 
-1. StatTrak 2027 internships list (Dec 1 or 2 run): read in full, add every MS seat.
+1. StatTrak 2027 list: `stattrak.amstat.org/2026/12/01/2027-internships/` was 404 on 11-30. Retry Dec 1 to 3, then search the site.
 2. Michigan SPH alumni at Amgen, Gilead, Edwards biostatistics (named lead for H4).
 3. Recheck vanished req ids (due 12-05).
-4. Astellas Workday site name (astellas.wd1 "Astellas" returns 422).
-5. Medpace US biostatistics; Statistics Collaborative own careers page.
+4. Astellas: astellas.wd1 Astellas, Astellas_External, Astellas_Careers, External, AstellasCareers all 422. Read its careers page in the browser to get the real host.
+5. Medpace US biostatistics; Statistics Collaborative own careers page; Worldwide Clinical Trials; United Therapeutics (RTP).
 
 ## Notes to self
 
