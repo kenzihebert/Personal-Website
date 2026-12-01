@@ -74,5 +74,4 @@ Do not reuse: self-dating, BMS batch, early-sends-convert, fast-no slow-yes, mas
 - Standing dates in the task file are stale (Gilead/Kite Oct 16, Henry Ford CEPC Oct 16, AG Generalist).
 - Step 3.4 (three national boards a night) has gone 15 boards with 0 fits; propose one a night until January.
 - `sweep_boards.py`: add the Workday tenants above, Emmes (iCIMS), Servier.
-- `fetch_posting_text.py`: never overwrite an existing body with a stub.
 - `kenzie-done.json` is empty while the store holds 29; decide whether the hand file still matters.
