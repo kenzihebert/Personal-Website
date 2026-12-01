@@ -1,6 +1,6 @@
 # Research playbook
 
-**v62, 2026-11-30.** Rewritten every run. Hard cap 6 KB.
+**v63, 2026-12-01.** Rewritten every run. Hard cap 6 KB.
 
 ## Who this is for
 
@@ -9,9 +9,9 @@ Private sector only. Trials, devices, health analytics; genomics last. No locati
 
 ## Governing metric
 
-Rows unsent 7+ runs: 27 of 33 on 11-30 (26 on 11-29, 25 on 11-28). Still rising.
+Rows unsent 7+ runs: 27 of 32 on 12-01 (27/33 11-30, 26 11-29). Flat only because a row vanished.
 Sends last 7 days: 0; last 14: 5. Store byte-identical since 11-23: 29 sent, 21 waiting, 2 interviews, 6 rejected.
-11-30 was a watch night (no diagnosis). Next diagnosis Sat Dec 5 at the earliest, after Kite. If no send by Dec 6, the 12-07 item is the Dec 18 / Dec 31 cluster with figures.
+11-30 and 12-01 were watch nights. 10 unsent rows close inside 30 days as of 12-01. Next diagnosis Sat Dec 5 at the earliest, after Kite. If no send by Dec 6, the 12-07 item is the Dec 18 / Dec 31 cluster with figures.
 Do not reuse: self-dating, BMS batch, early-sends-convert, fast-no slow-yes, master's-plus-date, pharmacometrics bundle, Genentech pair (11-27/28), holiday pause (11-29).
 
 ## Last Sunday review (11-29), carried
@@ -21,30 +21,30 @@ Do not reuse: self-dating, BMS batch, early-sends-convert, fast-no slow-yes, mas
 - Biggest lever: converting Kite. National probes cut to one a night.
 - Strategy-changers: Kite outcome (~Dec 18), StatTrak 2027 list, any Sep/Oct reply by Dec 15.
 
-## What is working (last confirmed 2026-11-30)
+## What is working (last confirmed 2026-12-01)
 
 - `/api/apps` first every run; read `note` (interview times live there). `cmp` against last run's copy.
 - `wd.py host tenant site "q"` nightly for 12 tenants via `wdall.sh`; diff against last run's `wdall.txt`. Kite times out sometimes: retry once.
-- `live.py` on the previous `kenzie.json`: 33/33 on 11-30; diff against last `live.txt` (page-length noise is normal).
+- `live.py` on the previous `kenzie.json`: 32/33 on 12-01 (BMS R1608944 gone; confirm 403s in the browser); diff against last `live.txt`.
 - Browser for St. Jude (curl gets 490 bytes), Xencor Dayforce (wait 3 s), CHLA.
 - Sweep in background (25+ min, silent). Write scripts meanwhile with the Write tool. fetch_posting_text to scratch `pt/`, copy non-stubs only.
 
 ## What is not working
 
-- Page volume without sends: 33 rows, 6 quiet days. Do not add rows that are not real fits.
-- National boards dry: Merck, GSK, Pfizer, Everest, PSI, Servier (11-29), Cleveland Clinic, Fortrea (11-30) added 0.
+- Page volume without sends: 32 rows, 8 quiet days. Do not add rows that are not real fits.
+- National boards dry: Merck, GSK, Pfizer, Everest, PSI, Servier (11-29), Cleveland Clinic, Fortrea (11-30), United Therapeutics (12-01) added 0.
+- Stale queue items: StatTrak 2027 was already read 11-23 (ledger `stattrak-2027-list`, answered). Grep `searches` before trusting the queue.
 - Weekday errors (11-27). Compute every weekday with Python before writing it.
 
 ## Targets
 
 - Dec 2 and 5 Genentech CP. Dec 4 Kite interview. Dec 11 Sanofi pools. Dec 18 St. Jude. Dec 31 BMS PMx x2, Henry Ford biostat, Manatt, Northwestern IS, Kaplan. Jan 8 J&J Market Access. Jan 14 AZ Statistics. Jan 25 GEMS. Jan 31 Ferguson. Feb 15 Jefferson. Feb 28 Takeda.
-- Watch: StatTrak 2027 list (stattrak.amstat.org, Dec 1 issue), Kite and AG outcomes, Takeda master's seat, Emmes term, Kite grad, Corcept, Servier (Jan to Feb), Veristat and Wake Forest BERD (Jan to Feb), Kaiser R&E (Feb to Mar), Penumbra (Feb).
+- Watch: Kite and AG outcomes, United Therapeutics Workday (January), Takeda master's seat, Emmes term, Kite grad, Corcept, Servier (Jan to Feb), Veristat and Wake Forest BERD (Jan to Feb), Kaiser R&E (Feb to Mar), Penumbra (Feb).
 
 ## Hypotheses
 
 - H3: CRO US stats interns post after November. Kill: none beyond Emmes by Jan 31.
 - H4: a peer inside a target team beats recruiters. Kill: no Sanofi response by Dec 11.
-- H11: device makers post MS clinical-data seats late. Kill: none new by Dec 1.
 - H12: small or mid biotechs post Q4 to January. Kill: none fitting by Jan 31.
 - H23: a vanished Workday seat can be reposted. Kill: no repost by Dec 15 (recheck 12-05).
 - H25: big-pharma master's statistics tracks post in winter. Kill: no Takeda master's seat by Jan 31.
@@ -56,11 +56,11 @@ Do not reuse: self-dating, BMS batch, early-sends-convert, fast-no slow-yes, mas
 
 ## Exploration queue (never empty)
 
-1. StatTrak 2027 list: `stattrak.amstat.org/2026/12/01/2027-internships/` was 404 on 11-30. Retry Dec 1 to 3, then search the site.
+1. CompBioJobs and similar trackers only for non-genomics MS seats (StatTrak 2027 is done).
 2. Michigan SPH alumni at Amgen, Gilead, Edwards biostatistics (named lead for H4).
 3. Recheck vanished req ids (due 12-05).
 4. Astellas: astellas.wd1 Astellas, Astellas_External, Astellas_Careers, External, AstellasCareers all 422. Read its careers page in the browser to get the real host.
-5. Medpace US biostatistics; Statistics Collaborative own careers page; Worldwide Clinical Trials; United Therapeutics (RTP).
+5. Medpace US biostatistics; Statistics Collaborative own careers page; Premier Inc. and IQVIA US RWE interns.
 
 ## Notes to self
 
