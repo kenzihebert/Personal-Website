@@ -331,7 +331,7 @@
       "boards_read_in_browser": 4,
       "pushed": true,
       "playbook_change": "v63: StatTrak queue item closed (already read 11-23); H11 killed; United Therapeutics to January watch; BMS twin-seat removal noted",
-      "notes": "/api/apps byte-identical (last send 11-23, 8 days). Sweep 63 ok, 4 blocked, 484 intern rows, 0 new, 0 fit. 63 of 67 boards read; no unseen intern row. Liveness 32/33: BMS PMx platform R1608944 came down (dropped). Genentech CP 129678 read: UCSF AICD3 only. National: United Therapeutics (no 2027 post). Explore: Worldwide Clinical Trials (none); StatTrak 2027 item was stale (read 11-23), closed. H11 killed. Diagnosis: watch only (figures updated)."
+      "notes": "/api/apps byte-identical (last send 11-23, 8 days). Sweep 63 ok, 4 blocked, 471 intern rows, 15 new, 0 fit (all overseas, lab, pharmacy or ops). Liveness 32/33: BMS PMx platform R1608944 came down (dropped). Genentech CP 129678 read: UCSF AICD3 only. National: United Therapeutics (no 2027 post). Explore: Worldwide Clinical Trials (none); StatTrak 2027 item was stale (read 11-23), closed. H11 killed. Diagnosis: watch only (figures updated). Sweep finished after the first push; sweep-latest.json and these figures pushed in a second commit."
     }
   ],
   "postings": {
@@ -457,7 +457,7 @@
       "id": "kz-dexcom-early",
       "title": "Dexcom: 2027 Summer Internship Early Interest",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "open",
       "note": "sent per /api/apps store; no longer listed"
     },
@@ -661,7 +661,7 @@
     },
     "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6205777004": {
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit"
     },
     "https://astrazeneca.eightfold.ai/careers/job/563877691408449": {
@@ -676,12 +676,12 @@
     },
     "https://careers.medpace.com/jobs/12988": {
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit"
     },
     "https://careers.fortrea.com/us/en/job/FOMFORUS265103EXTERNALENUS": {
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "filled"
     },
     "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Value---Implementation---Outcomes-Research-Intern_R413998": {
@@ -701,7 +701,7 @@
     "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675": {
       "title": "Beckman Coulter: IT Data Analyst Intern, Brea (undergraduate IT)",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-10-04",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit"
     },
     "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA-IRV-1442-AltonMIC/Clinical---Regulatory-Internship--Summer-2027_Req-49745": {
@@ -744,7 +744,7 @@
       "id": "kz-nf-medtronic-ace",
       "title": "Medtronic: ACE Intern (bachelor's, field clinical)",
       "first_seen": "2026-10-03",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit"
     },
     "kz-nf-regeneron": {
@@ -826,7 +826,7 @@
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---La-Jolla/XMLNAME-2027-R-D-Cancer-Diagnostic-Intern_31162891": {
       "title": "Abbott R&D Cancer Diagnostics Intern La Jolla (lab/PhD/AI)",
       "first_seen": "2026-10-06",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit"
     },
     "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/14838": {
@@ -1196,7 +1196,7 @@
       "id": "kz-nf-ag-london",
       "title": "Analysis Group: Health Care Analyst Intern, London",
       "first_seen": "2026-10-18",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit",
       "note": "London"
     },
@@ -1262,7 +1262,7 @@
       "status": "not-a-fit",
       "note": "winter, PhD preferred, CS/engineering",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6221174004": {
       "id": "kz-nf-abbott-precision-oct",
@@ -1390,7 +1390,7 @@
       "id": "kz-nf-nov03",
       "title": "Merck: Patient Data Learning co-op",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit",
       "note": "six-month LLM agent co-op, PhD encouraged"
     },
@@ -1454,7 +1454,7 @@
       "id": "kz-nf-nov05",
       "title": "Amgen: Grad Intern, R&D TSRS Data Sciences Operations & Analytic",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit",
       "note": "vivarium operations data engineering; CS preferred"
     },
@@ -1578,7 +1578,7 @@
       "id": "kz-nf-nov07",
       "title": "Mayo: Biomedical Ethics Intern, Arizona",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit",
       "note": "undergraduate"
     },
@@ -1800,7 +1800,7 @@
       "id": "nf",
       "title": "Genentech: Computational Toxicology intern",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit",
       "note": "toxicology"
     },
@@ -1824,7 +1824,7 @@
       "id": "nf",
       "title": "Kaiser: Consulting Master's Intern, Pasadena",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit",
       "note": "strategy consulting"
     },
@@ -1864,7 +1864,7 @@
       "id": "nf",
       "title": "Boston Scientific Data Analysis Intern CETS",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "status": "not-a-fit",
       "note": "Netherlands"
     },
@@ -1930,7 +1930,7 @@
       "first_seen": "2026-11-15",
       "status": "not-a-fit",
       "note": "China",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.nm.org/job/chicago/information-services-intern-summer-2027/27763/99976192048": {
       "id": "kz-nm-is-analytics",
@@ -2001,7 +2001,7 @@
     "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Underwriting-Intern---Summer-2027_JR211401": {
       "title": "Elevance Underwriting Intern JR211401",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "note": "not a fit: underwriting"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Madrid-Madrid-Spain/Intern-Remote-Monitoring-Support_R79845": {
@@ -2014,13 +2014,13 @@
       "title": "Alcon Intern, Automation & Control Engineering",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bostonscientific.eightfold.ai/careers/job/563602813968810": {
       "title": "Boston Scientific R&D Research Data Science Intern",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND---Maharashtra---Pune-Wework/Digital-Human-Health-Intern_R427217-1": {
       "title": "Merck (not CA) Digital Human Health Intern",
@@ -2044,61 +2044,61 @@
       "title": "Analysis Group 3064 - Summer Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016902456": {
       "title": "Henry Ford Health (Detroit) Social Worker Intern",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Grad-Intern---Inflammation--Summer-2027-_R-261878": {
       "title": "Amgen Grad Intern - Inflammation (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Grad-Intern---Protein-Engineering--Summer-2027-_R-261826": {
       "title": "Amgen Grad Intern – Protein Engineering (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Grad-Intern---Quantitative-Pharmacology--Summer-2027-_R-261804": {
       "title": "Amgen Grad Intern - Quantitative Pharmacology (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Grad-Intern---Mass-Spectrometry--Summer-2027-_R-261946": {
       "title": "Amgen Grad Intern – Mass Spectrometry (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Grad-Intern---Lead-Discovery-Lab--Summer-2027-_R-261941": {
       "title": "Amgen Grad Intern – Lead Discovery Lab (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Grad-Intern---Inflammation-R-D--Summer-2027-_R-261887": {
       "title": "Amgen Grad Intern - Inflammation R&D (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---R-D-EOS---Global-Program-Management--Summer-2027-_R-260924": {
       "title": "Amgen Undergrad Intern – R&D EOS | Global Program Management (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---Change-Readiness-and-Organization-Effectiveness--Summer-2027-_R-261940": {
       "title": "Amgen Undergrad Intern - Change Readiness and Organization Effectiveness (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Product-Quality---Global-Chemistry-Manufacturing---Controls-Statistician--Summer-2027-_R-261900": {
       "title": "Amgen Grad Intern - Product Quality / Global Chemistry Manufacturing & Controls Statistician (Summer 2027)",
@@ -2110,13 +2110,13 @@
       "title": "Genentech 2027 Summer Intern – Translational Safety (Bioinformatics)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics-and-Pharmacodynamics--Modeling-and-Simulation_202611-129384": {
       "title": "Genentech 2027 Summer Intern - Translational Pharmacokinetics and Pharmacodynamics, Modeling and Simulation",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Intern_202611-129404": {
       "title": "Genentech 2027 Summer Intern - Clinical Pharmacology Department",
@@ -2128,19 +2128,19 @@
       "title": "Genentech 2027 Summer Intern - Translational Safety (Complex In Vitro Systems)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Global-Pharma-Strategy-_202611-128885": {
       "title": "Genentech 2027 Summer Intern - Global Pharma Strategy ",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine-Oncology_202611-129226": {
       "title": "Genentech 2027 Summer Intern - Translational Medicine Oncology",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Bogot---CO/Legal-Support-for-Patient-and-Diagnostic-Programs-Intern_R1608619": {
       "title": "Bristol Myers Squibb Legal Support for Patient and Diagnostic Programs Intern",
@@ -2152,49 +2152,49 @@
       "title": "Abbott Administrative Support Intern – Electrophysiology",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Italy---Milan/Marketing---Education-Intern---Electrophysiology_31167873": {
       "title": "Abbott Marketing & Education Intern – Electrophysiology",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Italy---Milan/Marketing---Therapy-Development-Intern---LAAO_31167875": {
       "title": "Abbott Marketing & Therapy Development Intern – LAAO",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Vertex-Spring-2027-Co-op--Community-Affairs_REQ-31302": {
       "title": "Vertex Vertex Spring 2027 Co-op, Community Affairs",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Spring-2027-Co-op--Performance-Excellence-and-Business-Transformation_REQ-31100-1": {
       "title": "Vertex Spring 2027 Co-op, Performance Excellence and Business Transformation",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Spring-2027-Co-op--Human-AI-Work-and-Organization-Design_REQ-31108-1": {
       "title": "Vertex Spring 2027 Co-op, Human-AI Work and Organization Design",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/pleasanton/consulting-master-s-intern/641/103448377008": {
       "title": "Kaiser Permanente R&E Consulting Master's Intern",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/seattle/inpatient-pharmacy-intern-capitol-hill-seattle/641/103441713264": {
       "title": "Kaiser Permanente R&E Inpatient Pharmacy Intern - Capitol Hill/Seattle",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040174": {
       "title": "Molina Legal & Compliance Internship (Remote) – Summer 2027 (Undergraduate)",
@@ -2218,13 +2218,13 @@
       "title": "Molina Healthcare Growth & Community Engagement Internship (Wisconsin Health Plan) – Summer 2027 (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.commonspirit.careers/job/chattanooga/surgical-technician-intern/35300/102897602048": {
       "title": "Dignity Health / CommonSpirit Surgical Technician Intern",
       "note": "not a fit (overseas, undergraduate, lab, PhD modeling, ops, or grad-date gate)",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.fortrea.com/us/en/job/FOMFORUS266567EXTERNALENUS": {
       "title": "Fortrea Internal Audit - Apprentice",
@@ -2266,19 +2266,19 @@
       "title": "Genentech Translational Medicine OMNI",
       "note": "not a fit (PhD required)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine--Oncology-Translational-Research_202611-129224": {
       "title": "Genentech Oncology Translational Research",
       "note": "not a fit (PhD required)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bostonscientific.eightfold.ai/careers/job/563602813927176": {
       "title": "Boston Scientific HEMA intern",
       "note": "not a fit (Utrecht, Netherlands)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Remote---United-States---US/Data-Science-Intern--Undergrad--Summer-2027_R1608665": {
       "title": "BMS Data Science Intern (Undergrad)",
@@ -2302,37 +2302,37 @@
       "title": "J&J MedTech Marketing & Sales Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Zug-Switzerland/Intern-Market-Access_R-111356-1": {
       "title": "J&J MedTech Intern Market Access",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Zug-Switzerland/Intern-Medical-Affairs-Immunology_R-110221": {
       "title": "J&J MedTech Intern Medical Affairs Immunology",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Zug-Switzerland/Intern--w-m-d--Medical-Affairs_R-110409-1": {
       "title": "J&J MedTech Intern (w/m/d) Medical Affairs",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Beerse-Antwerp-Belgium/Oncology-Clinical-Scientist-Intern_R-108956": {
       "title": "J&J MedTech Oncology Clinical Scientist Summer Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Beerse-Antwerp-Belgium/Internship---Integrated-Data-Analytics-and-Reporting_R-109909": {
       "title": "J&J MedTech Internship - Integrated Data Analytics and Reporting",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Cincinnati-Ohio-United-States-of-America/Data-Science-Co-Op--Summer-2027_R-096746": {
       "title": "J&J MedTech Data Science Co-Op, Summer 2027",
@@ -2344,7 +2344,7 @@
       "title": "Medtronic Clinical Technologist Intern - Cardiovascular",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Port-Elizabeth-Eastern-Cape-South-Africa/Sales-Intern_R78059-1": {
       "title": "Medtronic Sales Intern",
@@ -2374,67 +2374,67 @@
       "title": "Medtronic IT Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Shanghai-Shanghai-China/MTC-Intern_R79468": {
       "title": "Medtronic MTC Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Changzhou-Jiangsu-China/CNC-Intern_R80878-2": {
       "title": "Medtronic CNC Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Changzhou-Jiangsu-China/CNC-Intern_R81485-1": {
       "title": "Medtronic CNC Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Shanghai-Shanghai-China/IT-Intern_R82177-2": {
       "title": "Medtronic IT Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Kulim-Kedah-Malaysia/Intern_R78860": {
       "title": "Medtronic Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Heerlen-Limburg-Netherlands/Communications-Intern_R80087-2": {
       "title": "Medtronic Communications Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/Summer-2027-Corporate-Development-Intern--MBA-_R79679-1": {
       "title": "Medtronic Summer 2027 Corporate Development Intern (MBA)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Heerlen-Limburg-Netherlands/Intern-Business-Support-Benelux_R70695-1": {
       "title": "Medtronic Business Support Intern Benelux",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Taiyuan-Shanxi-China/R-D-Intern--Tech_R70374-2": {
       "title": "Medtronic R&D Intern: Tech",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Shanghai-Shanghai-China/IT-Intern--Undergrad--Tech-_R76906-1": {
       "title": "Medtronic IT Intern: Undergrad (Tech)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Taipei-Taipei-Taiwan/Intern--Non-Tech_R81941-1": {
       "title": "Medtronic Supply Chain Planner Intern",
@@ -2518,19 +2518,19 @@
       "title": "Medtronic Marketing Internship",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/MBA-Internship---Summer-2027_R78587-1": {
       "title": "Medtronic MBA Internship - Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Gurgaon-Haryana-India/Co-op-Apprentice--Non-Tech-_R73575-1": {
       "title": "Medtronic Co-op/Apprentice (Non-Tech)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Ponce-Puerto-Rico-United-States-of-America/Medtronic-Summer-Internship-PR-2027--Ponce-and-Villalba-Site_R77124": {
       "title": "Medtronic Medtronic Summer Internship PR 2027- Ponce and Villalba Site",
@@ -2548,67 +2548,67 @@
       "title": "Medtronic Co-op/Apprentice (Non-Tech)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://honorhealth.wd12.myworkdayjobs.com/en-US/HonorHealth_careers/job/Shea-Medical-Office-Building---10200-N-92nd-St-Scottsdale-AZ-85258/Intern--Ambulatory-Pharmacy_JR13480": {
       "title": "HonorHealth (PHX) Intern- Ambulatory Pharmacy",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://honorhealth.wd12.myworkdayjobs.com/en-US/HonorHealth_careers/job/Thompson-Peak-Medical-Center---7400-E-Thompson-Peak-Pkwy-Scottsdale-AZ-85255/Fellow-Postgraduate-Year-4_JR12172-1": {
       "title": "HonorHealth (PHX) Fellow Postgraduate Year 4",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://honorhealth.wd12.myworkdayjobs.com/en-US/HonorHealth_careers/job/Thompson-Peak-Medical-Center---7400-E-Thompson-Peak-Pkwy-Scottsdale-AZ-85255/Fellow---Postgraduate-Year-4_JR031820301": {
       "title": "HonorHealth (PHX) Fellow - Postgraduate Year 4",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bannerhealth.wd108.myworkdayjobs.com/en-US/Careers/job/BUMG-Univ-Med-Whole-Health-Clinic-535-N-Wilmot-Rd/Post-Doctoral-Fellow-Psychology_R4454502-1": {
       "title": "Banner Health (PHX) Post Doctoral Fellow Psychology",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bannerhealth.wd108.myworkdayjobs.com/en-US/Careers/job/Banner-Med-Group-Endocrinology-Timnath-4650-Signal-Tree-Dr-Unit-B200/Medical-Assistant-Apprentice-Program_R4453881": {
       "title": "Banner Health (PHX) Medical Assistant Apprentice Program",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bannerhealth.wd108.myworkdayjobs.com/en-US/Careers/job/Wyoming-Medical-Center-East-6550-E-Second-St/Acute-Radiology-Technologist-East-Campus-FT_R4447574": {
       "title": "Banner Health (PHX) Acute Radiology Technologist East Campus FT",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://sharp.wd1.myworkdayjobs.com/en-US/External/job/San-Diego-CA/Behavioral-Health-Therapist---Post-Doctoral-Fellow---COG-DBT-OP---Sharp-Mesa-Vista-Hospital---Temporary---FT---Day-Shift_JR203536": {
       "title": "Sharp HealthCare Behavioral Health Therapist - Post Doctoral Fellow - COG/DBT OP - Sharp Mesa Vista Hospital - Temporary - FT - Day Shift",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://sharp.wd1.myworkdayjobs.com/en-US/External/job/San-Diego-CA/Lead-Clinical-Nurse-RN---Physical-Acute-Rehabilitation-unit---Sharp-Allison-de-Rose-Rehabilitation-Center-Sharp-Metro-Campus---Night-Shift---Full-Time_JR211175": {
       "title": "Sharp HealthCare Lead Clinical Nurse RN - Physical Acute Rehabilitation unit - Sharp Allison de Rose Rehabilitation Center Sharp Metro Campus - Night Shift - Full Time",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://sharp.wd1.myworkdayjobs.com/en-US/External/job/STCMC-Tri-City-MedicalCenter-Main-Campus---4002-Vista-Way/Radiology-Technologist---Sharp-Tri-City-Medical-Center-Main-Campus---Variable-Shift---Full-Time_JR209214-1": {
       "title": "Sharp HealthCare Radiology Technologist - Sharp Tri-City Medical Center Main Campus - Variable Shift - Full Time",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://sharp.wd1.myworkdayjobs.com/en-US/External/job/San-Diego-CA/Manager-Sterile-Processing---Sharp-Metropolitan-Medical-Campus--SMMC-----Variable-Shift---Full-Time_JR211136": {
       "title": "Sharp HealthCare Manager Sterile Processing - Sharp Metropolitan Medical Campus (SMMC)  - Variable Shift - Full Time",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://sharp.wd1.myworkdayjobs.com/en-US/External/job/San-Diego-CA/Trainer---Sterile-Processing---Sharp-Metropolitan-Medical-Campus----Variable-Shift---Full-Time_JR210852": {
       "title": "Sharp HealthCare Trainer - Sterile Processing - Sharp Metropolitan Medical Campus -  Variable Shift - Full Time",
@@ -2620,109 +2620,109 @@
       "title": "RAND RAND Summer Associate Program - POLICY Research",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Chaska-Minnesota-United-States/Software-Engineering-Intern_R1318747": {
       "title": "Beckman Coulter (Danaher) Software Engineering Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/USA---Indianapolis---Multiple-OpCo/Computer-Science-Data-AI-Co-op-Supply-Chain_R1320599": {
       "title": "Beckman Coulter (Danaher) Computer Science/Data AI Co-op Supply Chain",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Coralville-Iowa-United-States/Customer-Innovation---Transformation-Intern_R1316664": {
       "title": "Beckman Coulter (Danaher) Customer Innovation & Transformation Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/CCM-Data-Governance---Intern-Summer-2027_R1318977": {
       "title": "Beckman Coulter (Danaher) CCM Data Governance - Intern Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Data-Analytics-Intern-Summer-2027_R1317525": {
       "title": "Beckman Coulter (Danaher) Data Analytics Intern Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Coralville-Iowa-United-States/VAVE--Value-Analysis-Value-Engineering--Program-Intern_R1317058": {
       "title": "Beckman Coulter (Danaher) VAVE (Value Analysis/Value Engineering) Program Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Fargo-North-Dakota-United-States/VAVE--Value-Analysis-Value-Engineering--Program-Intern_R1317056": {
       "title": "Beckman Coulter (Danaher) VAVE (Value Analysis/Value Engineering) Program Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-Electrical---Computer-Engineering-Intern_R-2026-49479": {
       "title": "Alcon 2027 Electrical & Computer Engineering Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-Summer-Mechanical---Biomedical-Engineering-Intern_R-2026-49483": {
       "title": "Alcon 2027 Summer Mechanical & Biomedical Engineering Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-Supply-Chain---Logistics-Interns_R-2026-49485": {
       "title": "Alcon 2027 Supply Chain & Logistics Interns",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-Summer-Business---Operations-Interns_R-2026-49484": {
       "title": "Alcon 2027 Summer Business & Operations Interns",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-Chemistry--Materials---Life-Sciences-Interns_R-2026-49482": {
       "title": "Alcon 2027 Chemistry, Materials & Life Sciences Interns",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-Summer-Software--Data---AI-Engineering-Interns_R-2026-49480": {
       "title": "Alcon 2027 Summer Software, Data & AI Engineering Interns",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/XMLNAME-2027-Summer-Optical---Vision-Science-Engineering-Interns_R-2026-49481": {
       "title": "Alcon 2027 Summer Optical & Vision Science Engineering Interns",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Johns-Creek-Georgia/XMLNAME-2027-Spring-Summer-Injection-Molding-Engineering-Co-op_R-2026-50263": {
       "title": "Alcon 2027 Spring/Summer Injection Molding Engineering Co-op",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Johns-Creek-Georgia/Spring-Summer-2027-Engineering-Co-op_R-2026-50574": {
       "title": "Alcon Spring/Summer 2027 Engineering Co-op",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/Spring-Summer-MS-T-Packaging-Co-op_R-2026-50791": {
       "title": "Alcon Spring/Summer MS&T Packaging Co-op",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bostonscientific.eightfold.ai/careers/job/563602813110171": {
       "title": "Boston Scientific Data Intern- Healthcare Solutions & Partnerships (HS&P)  Netherlands (Students only)",
@@ -2734,7 +2734,7 @@
       "title": "Boston Scientific MBA Marketing Internship Summer 2027 (Minnesota))",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bostonscientific.eightfold.ai/careers/job/563602813900562": {
       "title": "Boston Scientific Urology R&D Software Engineering Co-op",
@@ -2746,19 +2746,19 @@
       "title": "Boston Scientific Demand Planning Intern | Costa Rica",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bostonscientific.eightfold.ai/careers/job/563602813929930": {
       "title": "Boston Scientific Finance Data Science Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Legal--Public-Affairs-and-Compliance--LPAC--Intern---Summer-2027-_JR212773": {
       "title": "Elevance Health Legal, Public Affairs and Compliance (LPAC) Intern – Summer 2027 ",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Audit---Reimbursement-Intern---Summer-2027_JR207686-1": {
       "title": "Elevance Health Audit & Reimbursement Intern – Summer 2027",
@@ -2770,13 +2770,13 @@
       "title": "Elevance Health CarelonRx Intern - Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/DC-WASHINGTON-1001-PENNSYLVANIA-AVE-NW-STE-710/Public-Policy-Intern---Summer-2027_JR202078": {
       "title": "Elevance Health Public Policy Intern - Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/FL-TAMPA-5411-SKYCENTER-DR-STE-700--800/Intern_JR210003": {
       "title": "Elevance Health Internal IT Audit Intern - Summer 2027",
@@ -2806,7 +2806,7 @@
       "title": "Merck (not CA) Intern- Distribution, Logistics & Warehousing Quality Data Analyst",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://astrazeneca.eightfold.ai/careers/job/563877691864743": {
       "title": "AstraZeneca Cell and Gene Therapy Intern",
@@ -2824,19 +2824,19 @@
       "title": "AstraZeneca Internship - Medical Intern (6 months/1 year)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://astrazeneca.eightfold.ai/careers/job/563877691777666": {
       "title": "AstraZeneca Internship - Marketing Intern (1 year)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://astrazeneca.eightfold.ai/careers/job/563877691777933": {
       "title": "AstraZeneca Internship - Insights & Business Excellence Intern (1 year)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://astrazeneca.eightfold.ai/careers/job/563877691849855": {
       "title": "AstraZeneca Summer 2027 Pharmaceutical Development Summer Intern PhD",
@@ -2848,139 +2848,139 @@
       "title": "AstraZeneca Cell Therapy Process Development Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://analystcareers-analysisgroup.icims.com/jobs/3021/summer-analyst-intern---accounting-%282027-start-date%29/job": {
       "title": "Analysis Group 3021 - Summer Analyst Intern - Accounting (2027 Start Date)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://analystcareers-analysisgroup.icims.com/jobs/3045/analyst-intern---generalist---brussels-%282027-start-date%29/job": {
       "title": "Analysis Group 3045 - Analyst Intern - Generalist - Brussels (2027 Start Date)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://analystcareers-analysisgroup.icims.com/jobs/3065/summer-research-professional-intern-health-care-%28heor%2c-epidemiology-%26-market-access%29--montreal-toronto-%282027-start-date%29-%7c-stage-d%e2%80%99%c3%a9t%c3%a9-professionnel-de-recherche-%c3%89conomie-de-la-sant%c3%a9%2c-biostatistique%2c-et-%c3%a9pid%c3%a9miologie---montr%c3%a9al-toronto-%28date-de-d%c3%a9but-2027%29/job": {
       "title": "Analysis Group 3065 - Summer Research Professional Intern-Health Care (HEOR, Epidemiology & Market Access) -Montreal/Toronto (2027 Start Date) | Stage d’été-Professionnel de recherche-Économie de la santé, biostatistique, et épidémiologie - Montréal/Toronto (Date de début 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://analystcareers-analysisgroup.icims.com/jobs/3008/analyst-intern---health-care-%28heor%2c-epidemiology-%26-market-access%29---beijing-%282027-start-date%29/job": {
       "title": "Analysis Group 3008 - Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) - Beijing (2027 Start Date)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://analystcareers-analysisgroup.icims.com/jobs/3068/analyst-intern---generalist---stage---analyste---g%c3%a9n%c3%a9raliste---paris-%282027-start-date%29/job": {
       "title": "Analysis Group 3068 - Analyst Intern - Generalist / Stage - Analyste - Généraliste - Paris (2027 Start Date)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://analystcareers-analysisgroup.icims.com/jobs/3069/analyst-intern---corporate-finance---stage---analyste---finance-d%27entreprise---paris-%282027-start-date%29/job": {
       "title": "Analysis Group 3069 - Analyst Intern - Corporate Finance / Stage - Analyste - Finance d'Entreprise - Paris (2027 Start Date)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://analystcareers-analysisgroup.icims.com/jobs/3014/analyst-intern---health-care-%28heor%2c-epidemiology-%26-market-access%29---stage---analyste---%c3%89conomie-de-la-sant%c3%a9-et-%c3%a9pid%c3%a9miologie---paris-%282027-start-date%29/job": {
       "title": "Analysis Group 3014 - Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) / Stage - Analyste - Économie de la santé et épidémiologie - Paris (2027 Start Date)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016235057": {
       "title": "Henry Ford Health (Detroit) Internship - Sustainability ",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990014831746": {
       "title": "Henry Ford Health (Detroit) Pharmacy Intern - Inpatient - Contingent - St. Johns",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990014748747": {
       "title": "Henry Ford Health (Detroit) Pharmacy Intern - Macomb Ambulatory Pharmacy",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990014719606": {
       "title": "Henry Ford Health (Detroit) Pharmacy Intern - Henry Ford Hospital Inpatient Pharmacy",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Singapore-Affiliate---Duo-Tower/Finance-Intern_R-253789": {
       "title": "Amgen Finance Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Singapore-Affiliate---Duo-Tower/Marketing-Intern_R-253791": {
       "title": "Amgen Marketing Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Singapore-Affiliate---Duo-Tower/Marketing-Intern_R-253795": {
       "title": "Amgen Marketing Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Singapore-Affiliate---Duo-Tower/VAP-Intern_R-253797": {
       "title": "Amgen VAP Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Malaysia---Kuala-Lumpur/Pharmaceutical-Marketing-Intern_R-253696": {
       "title": "Amgen Pharmaceutical Marketing Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Netherlands---Breda/Sales-Operations-Intern_R-261006": {
       "title": "Amgen Sales Operations Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Netherlands---Breda/Data---Analytics-Intern_R-261001": {
       "title": "Amgen Data & Analytics Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Singapore-Affiliate---Duo-Tower/SEA-Medical-Affairs-Intern_R-253798": {
       "title": "Amgen SEA Medical Affairs Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Netherlands---Breda/Global-Contracts---Pricing-Operations-Intern_R-260999": {
       "title": "Amgen Contracts & Pricing Operations Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Netherlands---Breda/Global-Transportation-Excellence-Intern_R-261004": {
       "title": "Amgen Global Transportation Excellence Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Grad-Intern---Pathology-Lab_R-260467": {
       "title": "Amgen Grad Intern - Pathology Lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---Amgen-Foundation--Summer-2027-_R-260402": {
       "title": "Amgen Undergrad Intern – Amgen Foundation (Summer 2027)",
@@ -2992,55 +2992,55 @@
       "title": "Amgen Grad Intern – Amgen Library (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Undergrad-Clinical-Immunology-Intern--Summer-2027-_R-259640": {
       "title": "Amgen Undergrad Clinical Immunology Intern (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532": {
       "title": "Amgen Translational Sciences undergrad intern (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261449": {
       "title": "Amgen Grad Intern - Computational Chemistry (summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Computational-Chemistry--summer-2027-_R-261445": {
       "title": "Amgen Grad Intern – Computational Chemistry (summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Grad-Intern---PKDM-BA--Summer-2027-_R-261206": {
       "title": "Amgen Grad Intern - PKDM-BA (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/MBA-Intern---Commercial-Leadership-Program--Summer-2027-_R-254479": {
       "title": "Amgen MBA Intern – Commercial Leadership Program (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---Massachusetts---Cambridge/Undergrad-Intern---Operations---Cambridge--MA--Summer-2027-_R-254515": {
       "title": "Amgen Undergrad Intern - Operations – Cambridge, MA (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Grad-Intern---Bioanalytical-Research-Associate--Summer-2027-_R-260097": {
       "title": "Amgen Grad Intern – Bioanalytical Research Associate (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---Global-Program-Management--Summer-2027-_R-260084": {
       "title": "Amgen Undergrad Intern – Global Program Management (Summer 2027)",
@@ -3052,13 +3052,13 @@
       "title": "Amgen MBA Intern – Finance & Strategy Leadership Development Program (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---Massachusetts---Cambridge/Undergrad-Co-op---Accelerating-Attribute-Sciences--Data-Compilation-Capabilities---Agility_R-258090": {
       "title": "Amgen Undergrad Co-op - Accelerating Attribute Sciences’ Data Compilation Capabilities & Agility",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Co-op---Finance-Accounting_R-258006": {
       "title": "Amgen Undergrad Co-op – Finance/Accounting",
@@ -3070,37 +3070,37 @@
       "title": "Amgen Undergrad Intern - Manufacturing and Clinical Supply - Process Development (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---R-D-Execution--Operations---Strategy--R-D-EOS---Summer-2027-_R-259859": {
       "title": "Amgen Grad Intern – R&D Execution, Operations & Strategy (R&D EOS) (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Knowledge-Management--Summer-2027-_R-259905": {
       "title": "Amgen Undergrad Intern – R&D Knowledge Management (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---R-D-Strategy---Performance-Excellence--SPx---Summer-2027-_R-259863": {
       "title": "Amgen Grad Intern – R&D Strategy & Performance Excellence (SPx) (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Graduate-Intern---R-D-Execution--Operations---Strategy--R-D-EOS---Summer-2027-_R-259574": {
       "title": "Amgen Graduate Intern – R&D Execution, Operations & Strategy (R&D EOS) (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Grad-Intern---R-D-Translational-Immunology--Summer-2027-_R-260620": {
       "title": "Amgen Grad Intern – R&D Translational Immunology (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---R-D-Execution--Strategy---Operations--Summer-2027-_R-259397": {
       "title": "Amgen Grad Intern – R&D Execution, Strategy & Operations (Summer 2027)",
@@ -3112,13 +3112,13 @@
       "title": "Amgen Graduate Intern – R&D Execution, Operations & Strategy (R&D EOS)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Undergraduate-Intern-R-D--Oncology-Research--Summer-2027-_R-260523": {
       "title": "Amgen Undergraduate Intern-R&D -Oncology Research (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Canada---Burnaby/Undergraduate---Graduate-Co-op-Student---Software-Engineer---Large-Molecule-Discovery---Technology_R-260920": {
       "title": "Amgen Undergraduate  Co-op Student – Software Engineer – Large Molecule Discovery - Technology",
@@ -3137,7 +3137,7 @@
       "title": "Amgen Undergrad Intern – R&D Execution, Operations & Strategy (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Computational-Toxicology-_202610-127395": {
       "title": "Genentech 2027 Summer Intern - Translational Safety (Computational Toxicology)",
@@ -3161,19 +3161,19 @@
       "title": "Genentech 2027 Summer Intern - Hillsboro Technical Operations",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Postdoctoral-Fellow---Discovery-Oncology--West-Lab_202605-113743": {
       "title": "Genentech Postdoctoral Fellow - Discovery Oncology, West Lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Neuroscience-Intern_R1608055": {
       "title": "Bristol Myers Squibb Neuroscience Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/San-Diego---CA---US/Global-Discovery-Chemistry-Intern_R1608184": {
       "title": "Bristol Myers Squibb Global Discovery Chemistry Intern",
@@ -3185,7 +3185,7 @@
       "title": "Bristol Myers Squibb Intern, Commercial MBA Leadership Development Program Internship (Summer 2027)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Summit-West---NJ---US/Manufacturing-Science-and-Technology-Process-Engineering-Co-Op_R1608131": {
       "title": "Bristol Myers Squibb Manufacturing Science and Technology Process Engineering Co-Op",
@@ -3197,25 +3197,25 @@
       "title": "Bristol Myers Squibb Neuroscience TRC Co-op (PhD Candidates)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Neuroscience-Discovery-Biology-Spring-2027-Co-op--Undergrad-or-Master-s-_R1608178": {
       "title": "Bristol Myers Squibb Neuroscience Discovery Biology Spring 2027 Co-op (Undergrad or Master's)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Medicinal-Chemistry-Fall-2027-Co-op--Undergrad-_R1608181": {
       "title": "Bristol Myers Squibb Medicinal Chemistry Fall 2027 Co-op (Undergrad)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/XMLNAME-2027-Summer-Internship--Law---Leadership-Program_R1608267": {
       "title": "Bristol Myers Squibb 2027 Summer Internship: Law & Leadership Program",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/MBA-Marketing-Summer-Associate_4960967": {
       "title": "Pfizer MBA Marketing Summer Associate",
@@ -3245,25 +3245,25 @@
       "title": "Pfizer Associate Research Fellow, Early Formulation Science & Drug Delivery",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Malaysia--Selangor--Imazium-No-8-Jalan-SS-2137/IT-Intern_31149049-1": {
       "title": "Abbott IT Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Illinois---Waukegan/XMLNAME-2027-IT-Intern_31159432": {
       "title": "Abbott 2027 IT Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Mexico---Cuidad-de-Mexico---Cuidad-de-Mexico/Commercial-Excellence-Intern_31165075": {
       "title": "Abbott Commercial Excellence Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Mexico---Cuidad-de-Mexico---Cuidad-de-Mexico/Business-Intelligence-Intern_31165640": {
       "title": "Abbott Business Intelligence Intern",
@@ -3275,31 +3275,31 @@
       "title": "Abbott E-commerce Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-Sales-Cancer-Diagnostics-Intern_31161558": {
       "title": "Abbott 2027 Sales Cancer Diagnostics Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Colombia---Bogota/INTERNS-2027-I_31159714": {
       "title": "Abbott INTERNS 2027-I",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Illinois---Abbott-Park/CRM-Clinical-Field-Intern---Summer-2027_31160750": {
       "title": "Abbott CRM Clinical Field Intern - Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Netherlands---Weesp/Internship--QA-Supplier-to-Customer-at-Abbott-Olst_31164975": {
       "title": "Abbott Digital Process Improvement & Automation (QA) Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Peru---Lima/INTERNS-2027--Feria-1_31165568": {
       "title": "Abbott INTERNS 2027- Feria I",
@@ -3311,19 +3311,19 @@
       "title": "Abbott INTERNS 2027- Feria II",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Portugal---Remote/Internship_31157132": {
       "title": "Abbott Internship",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Netherlands---Hoofddorp/Sales-Force-Effectiveness-Intern-at-Abbott-Hoofddorp_31162746": {
       "title": "Abbott Sales Force Effectiveness Intern at Abbott Hoofddorp",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Clonmel/Internship---Engineering_31155780": {
       "title": "Abbott Internship - Engineering",
@@ -3335,19 +3335,19 @@
       "title": "Abbott Internship Statistician",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Dublin/Internship---IT_31155903": {
       "title": "Abbott Internship - IT",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Longford/Internship-IT_31166440": {
       "title": "Abbott Internship IT",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Galway/Internship-Supply-Chain_31155783": {
       "title": "Abbott Internship Supply Chain",
@@ -3359,7 +3359,7 @@
       "title": "Abbott 2027 Abbott MBA Internship",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-General-Business-Cancer-Diagnostics-Internship_31163482": {
       "title": "Abbott 2027 General Business Cancer Diagnostics Internship",
@@ -3371,13 +3371,13 @@
       "title": "Abbott Qualification and Validation Internship: Simplifying Packaging Materials",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Ohio---Columbus/Nutrition-Brand-Management-Intern---Infant-and-Adult---Summer-2027_31160729": {
       "title": "Abbott Nutrition Brand Management Intern - Infant and Adult - Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Netherlands---Zwolle/Internship-Operator-Customs---Trade-Compliance-at-Abbott-Zwolle_31164513": {
       "title": "Abbott Internship Operator Customs & Trade Compliance at Abbott Zwolle",
@@ -3401,7 +3401,7 @@
       "title": "Abbott 2027 Winter Engineering Co-Op",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/Brooklin-Sao-Paulo-BR/Regulatory-Affairs-Intern_JR_054245": {
       "title": "ResMed Regulatory Affairs Intern",
@@ -3413,25 +3413,25 @@
       "title": "ResMed Intern, Manufacturing Engineering",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Digital-Transformation_JR_054269": {
       "title": "ResMed Intern, Manufacturing Digital Transformation",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/Singapore-Singapore/Intern--Manufacturing-Project-Lead_JR_053375-2": {
       "title": "ResMed Intern, Manufacturing Project Lead",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/Brooklin-Sao-Paulo-BR/Technical-Service---Support-Intern-LATAM_JR_047268-1": {
       "title": "ResMed Technical Service & Support Intern LATAM",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/Kuala-Lumpur-Malaysia/People-Shared-Service-Intern_JR_053502": {
       "title": "ResMed People Shared Service Intern (November Intake - Preferably 6-Month Duration)",
@@ -3443,13 +3443,13 @@
       "title": "IQVIA Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Tel-Aviv-Israel/Intern_R1275825": {
       "title": "IQVIA Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Mexico-City-Mexico/Intern_R1556959": {
       "title": "IQVIA Consulting Intern",
@@ -3467,7 +3467,7 @@
       "title": "IQVIA China Clinical Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Guangzhou-China/China-Clinical-Intern_R1535883": {
       "title": "IQVIA China Clinical Intern",
@@ -3479,85 +3479,85 @@
       "title": "IQVIA Intern - Clinical Coding",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Beijing-China/CRA-Intern-_R1554563": {
       "title": "IQVIA CRA Intern-KunTuo",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Beijing-China/CTA-Intern----_R1554584": {
       "title": "IQVIA CTA Intern-KunTuo",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Beijing-China/CRC-Intern-_R1554392": {
       "title": "IQVIA CRC Intern-Avacare",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/TA-Intern-KunTuo_R1554605": {
       "title": "IQVIA TA Intern-KunTuo",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Beijing-China/DM-Intern-KunTuo_R1554593": {
       "title": "IQVIA DM Intern-KunTuo",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/Business-Operation-Intern_R1567855": {
       "title": "IQVIA Business Operation Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/Contracts-Intern-KunTuo_R1554603": {
       "title": "IQVIA Contracts Intern-KunTuo",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/Project-Management-Intern_R1565378": {
       "title": "IQVIA Project Management Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Beijing-China/PV-Intern-KunTuo_R1554590": {
       "title": "IQVIA PV Intern-KunTuo",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Athens-Greece/BI-Intern--EMEA-Tech_R1211502": {
       "title": "IQVIA BI Intern, EMEA Tech",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/CTA-Intern--Admin-function-_R1323639": {
       "title": "IQVIA CTA Intern （Admin function）",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Bratislava-Slovakia/Intern-in-the-Accounting-Department_R1323476": {
       "title": "IQVIA Intern in the Accounting Department",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Sofia-Bulgaria/Accounting-Associate-Intern-Bulgarian-student-eligible_R1427959": {
       "title": "IQVIA Accounting Associate Intern, Student, hybrid",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/HRBP-Intern---_R1565088": {
       "title": "IQVIA HRBP Intern (见习生）",
@@ -3569,7 +3569,7 @@
       "title": "IQVIA Market Research Intern (Healthcare/Pharmaceutical)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Budapest-Hungary/Intern-in-Site-Management-department---Hungary_R1560688": {
       "title": "IQVIA Intern in Site Management department - Hungary",
@@ -3581,19 +3581,19 @@
       "title": "IQVIA Clinical Operations Intern, Site Management - Romania",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/-BD-Intern_R1510004": {
       "title": "IQVIA 商务实习生 BD Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/China-Clinical-Intern-_R1498115": {
       "title": "IQVIA China Clinical Intern 政府见习生",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Milan-Italy/Health-Economics-internship_R1572642": {
       "title": "IQVIA Health Economics internship",
@@ -3611,7 +3611,7 @@
       "title": "IQVIA 市场洞察实习生 Medtech Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Paris-France/Country-Site-Activation-Internship---6-months_R1546279": {
       "title": "IQVIA Country Site Activation Internship - 6 months",
@@ -3623,31 +3623,31 @@
       "title": "IQVIA 管理咨询实习生 Management Consulting Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Centurion-South-Africa/Graduate-Analyst-Internship-Programme--12-Months----Life-Sciences-Consulting_R1572220": {
       "title": "IQVIA Graduate Analyst Internship Programme (12 Months) - Life Sciences Consulting",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/-Tech-Intern_R1521335": {
       "title": "IQVIA 商业科技咨询实习生 Tech Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/-Primary-Intelligence-Intern_R1522152": {
       "title": "IQVIA 上海 - 市场洞察实习生 SH - Primary Intelligence Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Beijing-China/----BJ---Primary-Intelligence-Intern_R1567455-1": {
       "title": "IQVIA 北京 - 市场洞察实习生 BJ - Primary Intelligence Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/-Real-World-Evidence-Intern_R1535888": {
       "title": "IQVIA 真实世界证据实习生 Real World Evidence Intern",
@@ -3659,25 +3659,25 @@
       "title": "IQVIA 医学事务解决方案实习生 Medical Affairs Solutions Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Shanghai-China/-Health-Economics---Real-World-Insights-Intern_R1535897": {
       "title": "IQVIA 卫生经济与真实世界洞察实习生 Health Economics & Real World Insights Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Dalian-Liaoning-China/XMLNAME-2023-Campus-Hiring--BIOS--GZ-DL-SH-_R1320679-1": {
       "title": "IQVIA 2023 Campus Hiring--BIOS (GZ/DL/SH)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://edwards.wd5.myworkdayjobs.com/en-US/EdwardsCareers/job/Malaysia-Kuala-Lumpur-BSC/Intern--JAPAC-Indirect-Sourcing_Req-51834": {
       "title": "Edwards Lifesciences Intern, JAPAC Indirect Sourcing",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://edwards.wd5.myworkdayjobs.com/en-US/EdwardsCareers/job/Germany-Field/Clinical-Graduate-Program_Req-51322": {
       "title": "Edwards Lifesciences Clinical Graduate Program",
@@ -3689,7 +3689,7 @@
       "title": "Edwards Lifesciences Business Operations Governance & Portfolio Management Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Sydney-Australia/Marketing-Intern_REQ-30557-1": {
       "title": "Vertex Marketing Intern",
@@ -3737,13 +3737,13 @@
       "title": "Vertex Summer Intern 2027, Drug Metabolism & Pharmacokinetics",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-Intern-2027--Process-Chemistry--MSAT---PhD_REQ-31313-1": {
       "title": "Vertex Summer Intern 2027, Process Chemistry, MSAT - PhD",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-Intern-2027--OSD-Process-Data-Analytics_REQ-31312": {
       "title": "Vertex Summer Intern 2027, OSD Process Data Analytics",
@@ -3755,7 +3755,7 @@
       "title": "Vertex Summer Intern 2027, Process Chemistry - San Diego",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Paddington-United-Kingdom/Vertex-Summer-Intern--Health-Economics---Outcomes-Research--10-weeks-_REQ-30593": {
       "title": "Vertex Vertex Summer Intern, Health Economics & Outcomes Research (10 weeks)",
@@ -3779,7 +3779,7 @@
       "title": "Vertex Spring 2027 Co-Op, General Ledger Accounting",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/XMLNAME-2027-MBA-Summer-Associate---Commercial_REQ-30196-1": {
       "title": "Vertex 2027 MBA Summer Associate - Commercial",
@@ -3809,61 +3809,61 @@
       "title": "Vertex Spring Co-Op 2027, Supply Chain Master Data Management",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Spring-2027-Co-op--Environmental--Social-and-Governance_REQ-28612-1": {
       "title": "Vertex Spring 2027 Co-op, Environmental, Social and Governance",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/Spring-2027-Co-Op--Protein-Sciences_REQ-31303": {
       "title": "Vertex Spring 2027 Co-Op, Protein Sciences",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Spring-2027-Co-op-Business-Process-Excellence--HR-Transformation_REQ-31104-1": {
       "title": "Vertex Spring 2027 Co-op, Business Process Excellence, HR Transformation",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Spring-2027-Co-Op--Cost-Accounting_REQ-31304-1": {
       "title": "Vertex Spring 2027 Co-Op, Cost Accounting",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Spring-2027-Co-Op--Structural-Biology---Biophysics_REQ-31300-2": {
       "title": "Vertex Spring 2027 Co-Op, Structural Biology & Biophysics",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Scientific-Fellow--Agentic-AI--AI-Co-Scientist-Lead-_REQ-29996": {
       "title": "Vertex Scientific Fellow, Agentic AI (AI Co-Scientist Lead)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/intern-financiero-in-madrid-md-jid-35844": {
       "title": "AbbVie / Allergan Intern Financiero",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-formulation-sciences-intern-phd-in-north-chicago-il-jid-34812": {
       "title": "AbbVie / Allergan 2027 Formulation Sciences Intern (PhD)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-synthetic-chemistry-intern-phd-in-north-chicago-il-jid-34808": {
       "title": "AbbVie / Allergan 2027 Synthetic Chemistry Intern (PhD)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/motion-designer-intern-in-boulogne-billancourt-idf-jid-33406": {
       "title": "AbbVie / Allergan Motion Designer Intern",
@@ -3875,139 +3875,139 @@
       "title": "AbbVie / Allergan 2027 Drug Substance Engineering Intern (PhD)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/veteran-skillbridge-program-intern-in-north-chicago-il-jid-2680": {
       "title": "AbbVie / Allergan Veteran SkillBridge Program Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/engineering-intern-6-months-internship-in-campoverde-lazio-jid-7175": {
       "title": "AbbVie / Allergan Engineering Intern (6 months internship)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-product-development-science-and-technology-intern-undergraduate-in-north-chicago-il-jid-34909": {
       "title": "AbbVie / Allergan 2027 Product Development, Science, and Technology Intern (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-pds-and-t-cell-line-development-co-op-june-dec-in-worcester-ma-jid-34907": {
       "title": "AbbVie / Allergan 2027 PDS&T Cell Line Development Co-Op (June - Dec)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-pds-and-t-bioassay-scientist-co-op-june-dec-in-irvine-ca-jid-34906": {
       "title": "AbbVie / Allergan 2027 PDS&T Bioassay Scientist Co-Op (June - Dec)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-biologics-analytical-development-co-op-july-dec-in-waltham-ma-jid-34905": {
       "title": "AbbVie / Allergan 2027 Biologics Analytical Development Co-Op (July-Dec)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-automation-and-process-analytics-technology-co-op-june-dec-in-worcester-ma-jid-34902": {
       "title": "AbbVie / Allergan 2027 Automation & Process Analytics Technology Co-Op (June - Dec)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-packaging-co-op-july-dec-in-north-chicago-il-jid-30763": {
       "title": "AbbVie / Allergan 2027 Packaging Co-Op (July - Dec)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-validation-engineer-co-op-july-dec-undergraduate-in-worcester-ma-jid-34797": {
       "title": "AbbVie / Allergan 2027 Validation Engineer Co-Op (July - Dec) (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-project-engineering-co-op-jan-july-undergraduate-in-worcester-ma-jid-34791": {
       "title": "AbbVie / Allergan 2027 Project Engineering Co-op (Jan - July) (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-validation-engineering-co-op-jan-july-undergraduate-in-worcester-ma-jid-34792": {
       "title": "AbbVie / Allergan 2027 Validation Engineering Co-Op (Jan-July) (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-mechanical-reliability-co-op-july-dec-undergraduate-in-worcester-ma-jid-34790": {
       "title": "AbbVie / Allergan 2027 Mechanical Reliability Co-Op (July - Dec) (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-mechanical-reliability-co-op-jan-july-undergraduate-in-worcester-ma-jid-34788": {
       "title": "AbbVie / Allergan 2027 Mechanical Reliability Co-Op (Jan - July) (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-1l-summer-associate-in-north-chicago-il-jid-34787": {
       "title": "AbbVie / Allergan 2027 1L Summer Associate",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/pasadena/consulting-bachelor-s-intern/641/103232041456": {
       "title": "Kaiser Permanente R&E Consulting Bachelor's Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/pasadena/cybersecurity-master-s-intern/641/103276809584": {
       "title": "Kaiser Permanente R&E Cybersecurity Master's Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/los-angeles/intern-pharmacist/641/98719524864": {
       "title": "Kaiser Permanente R&E Intern Pharmacist",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/panorama-city/intern-pharmacist/641/102658456928": {
       "title": "Kaiser Permanente R&E Intern Pharmacist",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/ontario/intern-pharmacist/641/102168622080": {
       "title": "Kaiser Permanente R&E Intern Pharmacist",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/los-angeles/intern-pharmacist-pt24/641/99721284064": {
       "title": "Kaiser Permanente R&E Intern Pharmacist PT24",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/los-angeles/intern-pharmacist-pt24/641/99414237648": {
       "title": "Kaiser Permanente R&E Intern Pharmacist PT24",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/san-rafael/speech-clinical-fellows-year-intern-pediatrics/641/102818032512": {
       "title": "Kaiser Permanente R&E Speech Clinical Fellows Year Intern, Pediatrics",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040169": {
       "title": "Molina Customer Experience & Analytics Internship (Remote) – Summer 2027 (Undergraduate)",
@@ -4049,7 +4049,7 @@
       "title": "Molina Pharmacy Operations Internship (Remote) – Summer 2027 (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040154": {
       "title": "Molina Healthcare Quality Analytics Internship (Massachusetts)  – Summer 2027 (Undergraduate)",
@@ -4061,13 +4061,13 @@
       "title": "Molina Healthcare Services Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040141": {
       "title": "Molina Healthcare Quality Analytics Internship (Michigan Health Plan)  – Summer 2027 (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040139": {
       "title": "Molina Healthcare Quality Analytics Internship (Kentucky Health Plan) – Summer 2027 (Undergraduate)",
@@ -4079,7 +4079,7 @@
       "title": "Molina Healthcare Growth & Community Engagement Internship (Nebraska Health Plan) – Summer 2027 (Undergraduate)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040153": {
       "title": "Molina Healthcare Growth & Community Engagement Internship (New York Health Plan) – Summer 2027 (Undergraduate)",
@@ -4091,13 +4091,13 @@
       "title": "Cedars-Sinai Research Intern (Academic Credit) - Karsh Division of Gastroenterology and Hepatology - Per Diem (On-site)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21589": {
       "title": "Cedars-Sinai Research Intern (Academic Credit) - Simpkins Lab - Department of Neurology - Per Diem (On-site)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19832": {
       "title": "Cedars-Sinai Registered Nurse - Labor and Delivery Internship January 4, 2027 Start Date - 12 Hours Nights",
@@ -4109,25 +4109,25 @@
       "title": "Cedars-Sinai 2027-2028 Clinical Psychology Postdoctoral Fellow - Obstetrics & Gynecology - Reproductive Psychology Program - Full-time, Hybrid",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6234846004": {
       "title": "Precision for Medicine Medical Writing Intern, Medical Communications ",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/strategy-intern/33647/103165285184": {
       "title": "Mayo Clinic Arizona Strategy Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/healthcare-administrative-graduate-intern/33647/101585097744": {
       "title": "Mayo Clinic Arizona Healthcare Administrative Graduate Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/undergraduate-engineering-intern-innovation/33647/102511808784": {
       "title": "Mayo Clinic Arizona Undergraduate Engineering Intern - Innovation",
@@ -4139,37 +4139,37 @@
       "title": "Mayo Clinic Arizona Graduate Engineering Intern - Electronics",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/mankato/intern-pharmacy/33647/95020688016": {
       "title": "Mayo Clinic Arizona Intern - Pharmacy",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/graduate-engineering-intern-quality/33647/102511812272": {
       "title": "Mayo Clinic Arizona Graduate Engineering Intern - Quality",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/undergraduate-engineering-intern-quality/33647/102511812288": {
       "title": "Mayo Clinic Arizona Undergraduate Engineering Intern - Quality",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/summer-surgical-tech-intern/33647/102762671712": {
       "title": "Mayo Clinic Arizona Summer Surgical Tech Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/undergraduate-engineering-intern-microfabrication/33647/102769541488": {
       "title": "Mayo Clinic Arizona Undergraduate Engineering Intern - Microfabrication",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/undergraduate-engineering-intern-project-management/33647/102511808768": {
       "title": "Mayo Clinic Arizona Undergraduate Engineering Intern - Project Management",
@@ -4181,31 +4181,31 @@
       "title": "Mayo Clinic Arizona Undergraduate Engineering Intern - Mechanical Design",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/undergraduate-engineering-intern-additive-manufacturing/33647/102769541456": {
       "title": "Mayo Clinic Arizona Undergraduate Engineering Intern - Additive Manufacturing",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/graduate-engineering-intern-software-development/33647/102511819760": {
       "title": "Mayo Clinic Arizona Graduate Engineering Intern - Software Development",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/mankato/summer-surgical-tech-intern/33647/103398276320": {
       "title": "Mayo Clinic Arizona Summer Surgical Tech Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/ai-ml-intern-radiation-oncology/33647/96924204752": {
       "title": "Mayo Clinic Arizona AI/ML Intern - Radiation Oncology",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/construction-management-intern-facilities/33647/103477125264": {
       "title": "Mayo Clinic Arizona Construction Management Intern - Facilities",
@@ -4217,79 +4217,79 @@
       "title": "Mayo Clinic Arizona Graduate Intern - Biomedical Ethics - Temporary",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/construction-manager-intern-facilities-project/33647/101701809936": {
       "title": "Mayo Clinic Arizona Construction Manager Intern - Facilities Project",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/biomedical-ethics-undergraduate-intern-rochester-temporary/33647/101951613504": {
       "title": "Mayo Clinic Arizona Biomedical Ethics Undergraduate Intern - Rochester - Temporary",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/summer-iii-student-nurse-internship/33647/102769551472": {
       "title": "Mayo Clinic Arizona Summer III Student Nurse Internship",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/mankato/swmn-summer-student-nurse-internship-sni/33647/102769551728": {
       "title": "Mayo Clinic Arizona SWMN Summer Student Nurse Internship - SNI",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/austin/semn-summer-student-nurse-internship-sni/33647/102769548368": {
       "title": "Mayo Clinic Arizona SEMN Summer Student Nurse Internship - SNI",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/cannon-falls/semn-summer-student-nurse-internship-sni/33647/102769540320": {
       "title": "Mayo Clinic Arizona SEMN Summer Student Nurse Internship - SNI",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/eau-claire/nwwi-summer-student-nurse-internship-sni/33647/102769543360": {
       "title": "Mayo Clinic Arizona NWWI Summer Student Nurse Internship - SNI",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/surgical-technologist-2026-surgical-tech-interns/33647/97913975552": {
       "title": "Mayo Clinic Arizona Surgical Technologist- 2026 Surgical Tech Interns",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/la-crosse/swwi-summer-student-nurse-internship-sni/33647/102769546848": {
       "title": "Mayo Clinic Arizona SWWI - Summer Student Nurse Internship - SNI",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-education-and-simulation-rivera-lab/33647/102986413392": {
       "title": "Mayo Clinic Arizona Research Fellow - Education and Simulation - Rivera lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-surgery-rivera-lab/33647/103225297616": {
       "title": "Mayo Clinic Arizona Research Fellow - Surgery - Rivera lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-nuclear-medicine-pandey-lab/33647/102297542768": {
       "title": "Mayo Clinic Arizona Research Fellow - Nuclear Medicine - Pandey lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-dlmp-han-lab/33647/102000784544": {
       "title": "Mayo Clinic Arizona Research Fellow - DLMP - Han lab",
@@ -4307,73 +4307,73 @@
       "title": "Mayo Clinic Arizona Research Fellow - Part-Time - Dermatology",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-radiology/33647/92921453664": {
       "title": "Mayo Clinic Arizona Research Fellow - Radiology",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-neurology/33647/92313395040": {
       "title": "Mayo Clinic Arizona Research Fellow - Neurology",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-lab-medicine-and-pathology/33647/103256629856": {
       "title": "Mayo Clinic Arizona Research Fellow - Lab Medicine and Pathology",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-structural-biology-dr-mer/33647/90630904464": {
       "title": "Mayo Clinic Arizona Research Fellow - Structural Biology - Dr Mer",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-neurology-multiple-sclerosis/33647/87266125616": {
       "title": "Mayo Clinic Arizona Research Fellow - Neurology - Multiple Sclerosis",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-gastroenterology/33647/99176225424": {
       "title": "Mayo Clinic Arizona Research Fellow - Gastroenterology",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-ls-dr-kun-ling-bmb/33647/94828110576": {
       "title": "Mayo Clinic Arizona Research Fellow-LS-Dr Kun Ling-BMB",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/phoenix/research-fellow-obstetrics-and-gynecology/33647/103125712368": {
       "title": "Mayo Clinic Arizona Research Fellow - Obstetrics & Gynecology",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-genomics-jabs-lab/33647/101715476496": {
       "title": "Mayo Clinic Arizona Research Fellow- Genomics - Jabs lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-biochemistry-and-molecular-biology-xu-lab/33647/99866905696": {
       "title": "Mayo Clinic Arizona Research Fellow - Biochemistry & Molecular Biology - Xu lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/postdoctoral-research-fellow-heart-rhythm-services/33647/102597589536": {
       "title": "Mayo Clinic Arizona Postdoctoral Research Fellow – Heart Rhythm Services",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-in-surgical-ai/33647/92856889248": {
       "title": "Mayo Clinic Arizona Research Fellow in Surgical AI",
@@ -4385,7 +4385,7 @@
       "title": "Mayo Clinic Arizona Research Fellow - DLMP - Algeciras-Schimnich lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/jacksonville/research-fellow-neuroscience/33647/101882001904": {
       "title": "Mayo Clinic Arizona Research Fellow-Neuroscience",
@@ -4397,31 +4397,31 @@
       "title": "Mayo Clinic Arizona Research Fellow -PC - Healthy Longevity and Aesthetic Medicine",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-physical-medicine-and-rehabilitation-scarisbrick-lab/33647/100827218672": {
       "title": "Mayo Clinic Arizona Research Fellow - Physical Medicine & Rehabilitation - Scarisbrick lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/jacksonville/research-fellow-pc-physical-medicine-and-rehabilitation-korupolu-lab/33647/102967141904": {
       "title": "Mayo Clinic Arizona Research Fellow-PC Physical Medicine & Rehabilitation - Korupolu lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-cardiovascular-medicine-cardiovascular-ai/33647/102597585280": {
       "title": "Mayo Clinic Arizona Research Fellow - Cardiovascular Medicine - Cardiovascular AI",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/jacksonville/research-fellow-neuroscience-grinberg-lab/33647/101315244736": {
       "title": "Mayo Clinic Arizona Research Fellow-Neuroscience-Grinberg lab",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/463870": {
       "title": "Providence Pharmacist Intern",
@@ -4433,25 +4433,25 @@
       "title": "Providence Pharmacist Intern - Per Diem Variable",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.commonspirit.careers/job/centennial/intern/35300/102914767456": {
       "title": "Dignity Health / CommonSpirit Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.commonspirit.careers/job/garden-city/intern/35300/96492788576": {
       "title": "Dignity Health / CommonSpirit Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.commonspirit.careers/job/durango/intern/35300/102914767408": {
       "title": "Dignity Health / CommonSpirit Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.commonspirit.careers/job/lincoln/intern-surgical/35300/102600250880": {
       "title": "Dignity Health / CommonSpirit Intern Surgical",
@@ -4463,7 +4463,7 @@
       "title": "Dignity Health / CommonSpirit Pharmacy Student Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.commonspirit.careers/job/lexington/intern-respiratory-care/35300/103399002128": {
       "title": "Dignity Health / CommonSpirit Intern Respiratory Care",
@@ -4481,13 +4481,13 @@
       "title": "Dignity Health / CommonSpirit Intern Respiratory Care",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://www.commonspirit.careers/job/phoenix/knowledge-donor-intern/35300/103180819664": {
       "title": "Dignity Health / CommonSpirit Knowledge Donor Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/13022": {
       "title": "Medpace Patient Recruitment Intern - Spring 2027",
@@ -4499,25 +4499,25 @@
       "title": "Medpace Strategy and Insights Intern - Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12729": {
       "title": "Medpace AI Engineering Intern - Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12944": {
       "title": "Medpace Quality Assurance (QA) Intern - Spring 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12841": {
       "title": "Medpace Site Contracts Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12858": {
       "title": "Medpace Clinical Logistics Intern",
@@ -4529,67 +4529,67 @@
       "title": "Medpace Clinical Data Intern - Spring 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12863": {
       "title": "Medpace AI Engineering Intern (12 months)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12969": {
       "title": "Medpace Patient Concierge Intern - Spring 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12958": {
       "title": "Medpace Site Payments Intern- Spring 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/13064": {
       "title": "Medpace Quality Assurance (QA) Intern - Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12926": {
       "title": "Medpace Information Security Intern- Spring 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/13027": {
       "title": "Medpace Spring 2027- Imaging Intern - Biomedical Engineering",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12921": {
       "title": "Medpace Data Engineer Intern - Spring 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12923": {
       "title": "Medpace Software QA Test Engineer Intern - Spring 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/13053": {
       "title": "Medpace Spring 2027 Clinical Trial Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12955": {
       "title": "Medpace Spring 2027 Clinical Trials Feasibility & Proposals Internship",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/13129": {
       "title": "Medpace Clinical Monitoring Intern (Summer 2027)",
@@ -4601,37 +4601,37 @@
       "title": "Medpace Internal Audit Intern- Spring 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12818": {
       "title": "Medpace Finance & Accounting Internship Program - Spring 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12957": {
       "title": "Medpace Account Management Internship - Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/13016": {
       "title": "Medpace Feasibility & Proposals Internship (12-months) London",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12922": {
       "title": "Medpace Software Development Co-Op - Spring 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/13128": {
       "title": "Medpace Business Systems Analyst Internship - Summer 2027",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/12801": {
       "title": "Medpace Clinical Informatics Internship/Co-op - Spring 2027",
@@ -4643,7 +4643,7 @@
       "title": "Certara Junior Software Developer (Student Intern)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.certara.com/jobs/2627": {
       "title": "Certara Junior Software Developer (Student Intern)",
@@ -4661,19 +4661,19 @@
       "title": "Syneos Health Intern (APAC Operations)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/SRB-Belgrade/Site-Identification-Intern--12-month-contract--Hybrid--or-Office-based_25109002": {
       "title": "Syneos Health Site Identification Intern, 12 month contract, Hybrid- or Office based",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.fortrea.com/us/en/job/FOMFORUS266046EXTERNALENUS": {
       "title": "Fortrea University Student Internship – Global Proposals",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.fortrea.com/us/en/job/FOMFORUS266361EXTERNALENUS": {
       "title": "Fortrea Clinical Intern",
@@ -4685,19 +4685,19 @@
       "title": "Fortrea University Student Internship - Pricing team",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.fortrea.com/us/en/job/FOMFORUS266356EXTERNALENUS": {
       "title": "Fortrea Clinical Payment Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.fortrea.com/us/en/job/FOMFORUS265099EXTERNALENUS": {
       "title": "Fortrea Clinical Network Intern",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.fortrea.com/us/en/job/FOMFORUS266170EXTERNALENUS": {
       "title": "Fortrea Inside Sales Intern",
@@ -4709,7 +4709,7 @@
       "title": "Fortrea Strategic Pricing Intern (Leeds, United Kingdom)",
       "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-01"
     },
     "https://careers.fortrea.com/us/en/job/FOMFORUS266202EXTERNALENUS": {
       "title": "Fortrea Clinical Research Intern - Portugal",
@@ -4754,14 +4754,14 @@
       "title": "2027 Summer Intern - AI for Drug Discovery (AIDD)",
       "status": "not-a-fit",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20"
+      "last_seen": "2026-12-01"
     },
     "https://careers.fortrea.com/us/en/job/FOMFORUS266832EXTERNALENUS": {
       "company": "Fortrea",
       "title": "Digital Health & Innovation Intern",
       "status": "not-a-fit",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-20"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology_202611-129581": {
       "company": "Genentech",
@@ -4778,7 +4778,7 @@
       "req": "R1608752",
       "status": "not-a-fit",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21"
+      "last_seen": "2026-12-01"
     },
     "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Portfolio-Strategy---Intelligence_R53282": {
       "company": "Regeneron",
@@ -4794,7 +4794,7 @@
       "req": "R1580897",
       "status": "not-a-fit",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21"
+      "last_seen": "2026-12-01"
     },
     "https://careers.fortrea.com/us/en/job/FOMFORUS266865EXTERNALENUS": {
       "company": "Fortrea",
@@ -4816,7 +4816,7 @@
       "title": "Monash University 2027 Internship - Regulatory Submissions intern",
       "status": "not-a-fit",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22"
+      "last_seen": "2026-12-01"
     },
     "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/Campus---MS-Statistics-Intern_R-110151": {
       "company": "Eli Lilly",
@@ -4866,14 +4866,14 @@
       "title": "Graduate Intern R&D EOS",
       "status": "not-a-fit",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine-Oncology_202611-129408": {
       "company": "Genentech",
       "title": "Translational Medicine Oncology (PhD)",
       "status": "not-a-fit",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.takeda.com/job/boston/2027-summer-internship-program-statistics-clinical-data-science-intern/1113/103712653232": {
       "company": "Takeda",
@@ -4943,7 +4943,7 @@
       "title": "Translational PKPD intern (wet lab, ODE)",
       "status": "not-a-fit",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202611-129909": {
       "company": "Genentech",
@@ -4958,7 +4958,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Gent-East-Flanders-Belgium/Technical-Fellow_R-112799-1": {
       "company": "J&J MedTech",
@@ -4966,7 +4966,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Beerse-Antwerp-Belgium/Oncology-Discovery-Scientist-Summer-Intern_R-112149": {
       "company": "J&J MedTech",
@@ -4974,7 +4974,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Eindhoven-Noord-Brabant-Netherlands/NextGen-Academy-Intern--Sales_R71339-1": {
       "company": "Medtronic",
@@ -4982,7 +4982,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/State-of-Minnesota-United-States-of-America/Associate-Mapping-Specialist--Winter-2026---Spring-2027-Biomedical-Engineering-Undergraduates_R77885-2": {
       "company": "Medtronic",
@@ -4990,7 +4990,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Changzhou-Jiangsu-China/Swiss-Intern_R82402-1": {
       "company": "Medtronic",
@@ -5006,7 +5006,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Tijuana-Baja-California-Mexico/Intern--Engineering_R81809-1": {
       "company": "Medtronic",
@@ -5014,7 +5014,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Brampton-Ontario-Canada/Marketing-Intern---OR-ICU---Indigenous-Stream_R82563-1": {
       "company": "Medtronic",
@@ -5022,7 +5022,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Changzhou-Jiangsu-China/Swiss-Intern-2_R82694-1": {
       "company": "Medtronic",
@@ -5030,7 +5030,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Tijuana-Baja-California-Mexico/Intern-Maintenance_R81927-1": {
       "company": "Medtronic",
@@ -5038,7 +5038,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Turate-Lombardia-Italy/Tirocinio-extracurriculare--Procurement-Intern_R81956-1": {
       "company": "Medtronic",
@@ -5046,7 +5046,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Warsaw-Mazowieckie-Poland/Intern-Contracting-Team-Support_R82344-1": {
       "company": "Medtronic",
@@ -5054,7 +5054,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Gurgaon-Haryana-India/Co-op-Apprentice--Non-Tech-_R82584": {
       "company": "Medtronic",
@@ -5086,7 +5086,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Bangalore-India/Apprentice---Global-Device-Vigilance_R-2026-51060": {
       "company": "Alcon",
@@ -5126,7 +5126,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://astrazeneca.eightfold.ai/careers/job/563877691470924": {
       "company": "AstraZeneca",
@@ -5142,7 +5142,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Grad-Intern---Biophysical-Assay-Technology-Development--Summer-2027-_R-261996": {
       "company": "Amgen",
@@ -5150,7 +5150,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/Denmark---Copenhagen/Student-worker-at-Amgen-Research-Copenhagen_R-262261": {
       "company": "Amgen",
@@ -5166,7 +5166,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Global-Medical-Program-Management--Summer-2027-_R-261947": {
       "company": "Amgen",
@@ -5174,7 +5174,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Grad-Intern---siRNA-Stability-and-Data-Science--Summer-2027-_R-261404": {
       "company": "Amgen",
@@ -5182,7 +5182,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Postdoctoral-Fellow-Computational-Biology-and-Machine-Learning--Jhunjhunwala-Lab_202611-130067-1": {
       "company": "Genentech",
@@ -5190,7 +5190,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-1-Year-Post-PharmD-Early-Talent-Development-Intern-Program--Summer-2027-2028----US-Medical-Medical-Operations---Education---Communication_202611-128901": {
       "company": "Genentech",
@@ -5198,7 +5198,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Intern_202611-129908": {
       "company": "Genentech",
@@ -5206,7 +5206,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832": {
       "company": "Genentech",
@@ -5214,7 +5214,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine---Ophthalmology_202611-129928": {
       "company": "Genentech",
@@ -5222,7 +5222,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Summer-2027---Genentech-Community-College-Internship-Program---Commercial--Public-Affairs---Access_202611-129559": {
       "company": "Genentech",
@@ -5230,7 +5230,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Summer-2027---Genentech-Community-College-Internship-Program---Informatics_202611-129553": {
       "company": "Genentech",
@@ -5238,7 +5238,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Summer-2027---Genentech-Community-College-Internship-Program---Laboratory_202611-129552": {
       "company": "Genentech",
@@ -5246,7 +5246,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/Oceanside/Summer-2027---Genentech-Community-College-Internship-Program---Manufacturing_202611-129555": {
       "company": "Genentech",
@@ -5254,7 +5254,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Summer-2027---Genentech-Community-College-Internship-Program---Operations_202611-129554": {
       "company": "Genentech",
@@ -5262,7 +5262,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Synthetic-Molecule-Analytical-Chemistry--SMAC---Synthetic-Molecule-Pharmaceutical-Sciences--SMPS---gRED_202611-129534": {
       "company": "Genentech",
@@ -5270,7 +5270,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/India---Bengaluru---Manyata/Apprentice_43667-JOB": {
       "company": "Illumina",
@@ -5326,7 +5326,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Oncology-Research-Co-op--Undergraduate-or-Graduate-_R1608777": {
       "company": "Bristol Myers Squibb",
@@ -5334,7 +5334,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Remote---United-States---US/Director-Project-Services--ILC-Campus-Program---Global-Engineering-and-Project-Delivery_R1608704": {
       "company": "Bristol Myers Squibb",
@@ -5342,7 +5342,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Colombia---Cali/INTERN_31168359": {
       "company": "Abbott",
@@ -5358,7 +5358,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-IT-Cancer-Diagnostics-Intern_31162235": {
       "company": "Abbott",
@@ -5366,7 +5366,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Seoul-Republic-of-Korea/Pharmacy-Student-Internship_R1577505": {
       "company": "IQVIA",
@@ -5374,7 +5374,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Centurion-South-Africa/Graduate-Analyst-Internship-Programme--12-Months----Life-Sciences-Consulting_R1574432": {
       "company": "IQVIA",
@@ -5390,7 +5390,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Vertex-Fellow-Boston_REQ-30683-1": {
       "company": "Vertex",
@@ -5398,7 +5398,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Seattle-WA/Vertex-Fellow-Seattle--WA_REQ-30687-1": {
       "company": "Vertex",
@@ -5406,7 +5406,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/San-Diego-CA/Vertex-Fellow-San-Diego_REQ-30686-1": {
       "company": "Vertex",
@@ -5414,7 +5414,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-pharmacometrics-intern-phd-in-north-chicago-il-jid-36159": {
       "company": "AbbVie / Allergan",
@@ -5422,7 +5422,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/2027-clinical-pharmacology-intern-phd-in-north-chicago-il-jid-36162": {
       "company": "AbbVie / Allergan",
@@ -5430,7 +5430,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://careers.abbvie.com/en/job/motion-designer-internship-in-boulogne-billancourt-idf-jid-33406": {
       "company": "AbbVie / Allergan",
@@ -5438,7 +5438,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/san-jose/pharmacy-intern/641/103704297264": {
       "company": "Kaiser Permanente R&E",
@@ -5446,7 +5446,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/vacaville/pharmacy-intern/641/103704296672": {
       "company": "Kaiser Permanente R&E",
@@ -5454,7 +5454,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/sacramento/pharmacy-intern/641/103576516784": {
       "company": "Kaiser Permanente R&E",
@@ -5462,7 +5462,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22277": {
       "company": "Cedars-Sinai",
@@ -5470,7 +5470,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://aa067.taleo.net/careersection/in/jobdetail.ftl?job=10036480&lang=en": {
       "company": "City of Hope",
@@ -5478,7 +5478,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://jobsearch.grifols.com/job/Montreal-Stagiaire%2C-Ing%C3%A9nierie-des-proc%C3%A9d%C3%A9s-et-installations-Intern%2C-Process-and-Utility-Engineering-QC/1442889633/": {
       "company": "Grifols",
@@ -5510,7 +5510,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/administrative-internship-program-undergraduate-temporary/33647/103696558272": {
       "company": "Mayo Clinic Arizona",
@@ -5518,7 +5518,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/473135": {
       "company": "Providence",
@@ -5526,7 +5526,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://careers.certara.com/jobs/2608": {
       "company": "Certara",
@@ -5534,7 +5534,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-01"
     },
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-NCES-statistician-expert-in-AI-Cambridge-MA_R2865668": {
       "company": "Sanofi",
@@ -5550,7 +5550,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Istanbul-Istanbul-Trkiye/Training---Education-Intern_R82184-1": {
       "company": "Medtronic",
@@ -5574,7 +5574,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://bannerhealth.wd108.myworkdayjobs.com/en-US/Careers/job/Remote-Arizona/Accounting-and-Finance-Intern_R4458595": {
       "company": "Banner Health (PHX)",
@@ -5606,7 +5606,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://astrazeneca.eightfold.ai/careers/job/563877691777567": {
       "company": "AstraZeneca",
@@ -5614,7 +5614,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://astrazeneca.eightfold.ai/careers/job/563877691907522": {
       "company": "AstraZeneca",
@@ -5622,7 +5622,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://astrazeneca.eightfold.ai/careers/job/563877691906963": {
       "company": "AstraZeneca",
@@ -5630,7 +5630,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---Global-Patient-Safety--Summer-2027-_R-260144": {
       "company": "Amgen",
@@ -5638,7 +5638,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---South-San-Francisco/Grad-Intern---DPS-Cell-Free-Expression--Summer-2027-_R-262561": {
       "company": "Amgen",
@@ -5646,7 +5646,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---Commercialization-Technology-and-Decision-Support--Summer-2027-_R-261663": {
       "company": "Amgen",
@@ -5654,7 +5654,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology_202611-129678": {
       "company": "Genentech",
@@ -5670,7 +5670,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Costa-Rica---Alajuela/Engineering-Internship-II_31154412": {
       "company": "Abbott",
@@ -5678,7 +5678,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Bangalore-India/Intern_R1581771": {
       "company": "IQVIA",
@@ -5702,7 +5702,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/473349": {
       "company": "Providence",
@@ -5710,7 +5710,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-01"
     },
     "https://careers.medpace.com/jobs/13558": {
       "company": "Medpace",
@@ -5758,7 +5758,7 @@
       "status": "not-a-fit",
       "note": "medical affairs lit reviews",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Analytic-Enablement-Graduate-Intern_J288341": {
       "company": "Highmark",
@@ -5790,7 +5790,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Shanghai-Shanghai-China/Intern--Undergrad_R82273-1": {
       "company": "Medtronic",
@@ -5798,7 +5798,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Local-Safety-Officer--Summer-2027-_R-261779": {
       "company": "Amgen",
@@ -5806,7 +5806,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Digital-Pathology-_202611-129137": {
       "company": "Genentech",
@@ -5814,7 +5814,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Digital-Pathology-_202611-129223-1": {
       "company": "Genentech",
@@ -5822,7 +5822,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Purification-Automation-Intern_R1608943": {
       "company": "Bristol Myers Squibb",
@@ -5830,7 +5830,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Biochemistry-Fall-2027-Co-op_R1608945": {
       "company": "Bristol Myers Squibb",
@@ -5838,7 +5838,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Brisbane---CA---US/Protein-Engineering-Yeast-Display--Fall-2027-Co-op_R1608947": {
       "company": "Bristol Myers Squibb",
@@ -5846,7 +5846,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Medicinal-Chemistry--Synthetic-Methodology-Fall-2027-Co-op_R1608948": {
       "company": "Bristol Myers Squibb",
@@ -5854,7 +5854,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Discovery-Chemistry-Undergraduate-Internship_R1608941": {
       "company": "Bristol Myers Squibb",
@@ -5862,7 +5862,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Brisbane---CA---US/Undergraduate-Summer-Intern---Discovery-Biotherapeutics--Phage-Display-and-Functional-Sciences-_R1608939": {
       "company": "Bristol Myers Squibb",
@@ -5870,7 +5870,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Undergraduate-Summer-Intern---Chemical-Biology--DNA-Encoded-Library-Screening-and-Pharmacological-Science---Screening-Technologies_R1608935": {
       "company": "Bristol Myers Squibb",
@@ -5878,7 +5878,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Undergraduate-Summer-Intern---Structural-Biology-and-ADC-Bioanalysis_R1608940": {
       "company": "Bristol Myers Squibb",
@@ -5886,7 +5886,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/San-Diego---CA---US/Undergraduate-Summer-Intern---Protein-Engineering-and-Structural-Biology_R1608938": {
       "company": "Bristol Myers Squibb",
@@ -5894,7 +5894,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Undergraduate-Fall-2027-Co-op--Biophysics_R1608946": {
       "company": "Bristol Myers Squibb",
@@ -5902,7 +5902,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1": {
       "company": "Vertex",
@@ -5910,7 +5910,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/jacksonville/research-fellow-neuroscience-grinberg-lab/33647/103800770240": {
       "company": "Mayo Clinic Arizona",
@@ -5926,7 +5926,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/475147": {
       "company": "Providence",
@@ -5934,7 +5934,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://www.commonspirit.careers/job/london/intern-respiratory-care/35300/103782192064": {
       "company": "Dignity Health / CommonSpirit",
@@ -5942,7 +5942,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26"
+      "last_seen": "2026-12-01"
     },
     "https://dnli.wd1.myworkdayjobs.com/Internships/job/South-San-Francisco/Intern--Regulatory-Affairs-CMC-Data-Digital_R-1750": {
       "company": "Denali",
@@ -6070,7 +6070,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland--Cootehill--Dromore-West/Internship---Engineering_31155780": {
       "company": "Abbott",
@@ -6078,7 +6078,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland--Cootehill--Dromore-West/Internship-Supply-Chain_31155783": {
       "company": "Abbott",
@@ -6086,7 +6086,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Canada---Ontario---Remote/Field-Service-Coop-Student---Core-Lab--Mississauga-_31168551": {
       "company": "Abbott",
@@ -6166,7 +6166,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-01"
     },
     "https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/Singapore---Woodlands---NorthCoast/Research-Lab-Assistant-Intern_43910-JOB": {
       "company": "Illumina",
@@ -6174,7 +6174,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-01"
     },
     "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Netherlands---Zwolle/Internship-Operator-Customs---Trade-Compliance_31168524-1": {
       "company": "Abbott",
@@ -6182,7 +6182,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Mexico-City-Mexico/Intern_R1556962": {
       "company": "IQVIA",
@@ -6198,7 +6198,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Dalian-Liaoning-China/Safety-Operations-Intern-DL-2027_R1565896": {
       "company": "IQVIA",
@@ -6206,7 +6206,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Mexico-City-Mexico/Strategy-Consulting-Trainee_R1571335": {
       "company": "IQVIA",
@@ -6214,7 +6214,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-01"
     },
     "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Milan-Italy-ITALY01-40/Implementation-Science-Intern_R1575050": {
       "company": "IQVIA",
@@ -6222,7 +6222,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/manteca/pharmacy-intern/641/103892092992": {
       "company": "Kaiser Permanente R&E",
@@ -6230,7 +6230,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-01"
     },
     "https://www.kaiserpermanentejobs.org/job/san-francisco/pharmacy-intern/641/103892091248": {
       "company": "Kaiser Permanente R&E",
@@ -6238,7 +6238,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.mayoclinic.org/job/rochester/research-fellow-ortho-surgery/33647/103866231936": {
       "company": "Mayo Clinic Arizona",
@@ -6246,7 +6246,7 @@
       "status": "not-a-fit",
       "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-01"
     },
     "https://jobs.servier.com/job/Boston-Global-Biometrics-Intern-KY-40107/1340270755": {
       "company": "Servier",
@@ -6285,6 +6285,126 @@
       "title": "2027 Summer Intern - Translational Medicine (oncology lab)",
       "status": "not-a-fit",
       "note": "PhD, wet lab; closes 12-14",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Paris-le-de-France-France/Co-op-Apprentice--Non-Tech-_R82943-1": {
+      "company": "Medtronic",
+      "title": "Co-op/Apprentice (Non-Tech)",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Trevoux-Rhne-Alpes-France/Stage-Ingnieur-e--Amlioration-Continue---Operational-Excellence-F-H_R82438-1": {
+      "company": "Medtronic",
+      "title": "Intern: Graduate( Non-Tech)",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Mumbai-Maharashtra-India/Co-op-Apprentice--Non-Tech-_R81379-2": {
+      "company": "Medtronic",
+      "title": "Co-op/Apprentice (Non-Tech)",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://sharp.wd1.myworkdayjobs.com/en-US/External/job/STCMC-Tri-City-MedicalCenter-Main-Campus---4002-Vista-Way/Sterile-Processing-Tech-Intern---Sharp-Tri-City---Evening-Shift---Full-Time_JR212311-1": {
+      "company": "Sharp HealthCare",
+      "title": "Sterile Processing Tech Intern - Sharp Tri-City - Evening Shift - Full Time",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Netherlands---Zwolle/Internship-Junior-Specialist-Record-To-Report_31168343": {
+      "company": "Abbott",
+      "title": "Internship Junior Specialist Record To Report",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Netherlands---Weesp/Apprentice--Jr-Maintenance-Contract-Specialist-bij-Abbott-Weesp_31168770": {
+      "company": "Abbott",
+      "title": "Apprentice: Jr Maintenance Contract Specialist bij Abbott Weesp",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Beijing-China/-Real-World-Digital---Tech-Intern_R1582938": {
+      "company": "IQVIA",
+      "title": "真实世界数字化技术实习生 Real World Digital & Tech Intern",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-Intern-2027--Pathobiology--Preclinical-Safety-Assessment_REQ-31422-1": {
+      "company": "Vertex",
+      "title": "Summer Intern 2027, Pathobiology, Preclinical Safety Assessment",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://careers.abbvie.com/en/job/2027-tissue-materials-science-intern-in-irvine-ca-jid-36433": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 Tissue Materials Science Intern",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://careers.abbvie.com/en/job/2027-bio-cmc-chemistry-manufacturing-and-control-drug-substance-intern-in-south-san-francisco-ca-jid-36439": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://www.kaiserpermanentejobs.org/job/fontana/intern-pharmacist/641/104010787616": {
+      "company": "Kaiser Permanente R&E",
+      "title": "Intern Pharmacist",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://jobs.mayoclinic.org/job/rochester/research-fellow-cardiovascular-diseases/33647/104010692800": {
+      "company": "Mayo Clinic Arizona",
+      "title": "Research Fellow - Cardiovascular Diseases",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://jobs.mayoclinic.org/job/jacksonville/rtp-research-fellow-eng-pc-gubatan/33647/104010715840": {
+      "company": "Mayo Clinic Arizona",
+      "title": "RTP Research Fellow-ENG-PC Gubatan",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/475624": {
+      "company": "Providence",
+      "title": "Pharmacist Intern - Pharmacy",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/ESP-Barcelona/Partnership-office-analyst-intern_25111096": {
+      "company": "Syneos Health",
+      "title": "Partnership Office Analyst INTERN (6-12 months)",
+      "status": "not-a-fit",
+      "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01"
     }
@@ -8871,7 +8991,7 @@
     },
     "sweep-1201": {
       "query": "sweep_boards.py --who Z",
-      "result": "484 intern rows, 0 new, 0 fit. 63 of 67 boards read; no unseen intern row.",
+      "result": "471 intern rows, 15 new, 0 fit. 63 of 67 boards read; new rows overseas (Medtronic FR/IN, Abbott NL, IQVIA Beijing, Syneos Barcelona), lab (Vertex pathobiology, AbbVie materials/CMC), pharmacy (Kaiser, Providence), Sharp sterile processing, Mayo research fellows.",
       "status": "open",
       "last_run": "2026-12-01"
     },
@@ -8913,7 +9033,7 @@
     }
   },
   "total": {
-    "postings": 876,
+    "postings": 891,
     "people": 5,
     "news": 0,
     "searches": 392
