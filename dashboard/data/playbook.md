@@ -27,7 +27,7 @@ Do not reuse: self-dating, BMS batch, early-sends-convert, fast-no slow-yes, mas
 - `wd.py host tenant site "q"` nightly for 12 tenants via `wdall.sh`; diff against last run's `wdall.txt`. Kite times out sometimes: retry once.
 - `live.py` on the previous `kenzie.json`: 32/33 on 12-01 (BMS R1608944 gone; confirm 403s in the browser); diff against last `live.txt`.
 - Browser for St. Jude (curl gets 490 bytes), Xencor Dayforce (wait 3 s), CHLA.
-- Sweep in background (25+ min, silent). Write scripts meanwhile with the Write tool. fetch_posting_text to scratch `pt/`, copy non-stubs only.
+- Sweep in background (25+ min, silent). Never copy old `sweep.log` forward; wait for the task notice (12-01 misread). Write scripts meanwhile with the Write tool. fetch_posting_text to scratch `pt/`, copy non-stubs only.
 
 ## What is not working
 
@@ -67,7 +67,7 @@ Do not reuse: self-dating, BMS batch, early-sends-convert, fast-no slow-yes, mas
 - Interviews lead `start` item 2: Kite Fri Dec 4 5:30 pm, then AG, until she records an outcome.
 - Grep the ledger (`searches` by id; `postings` by URL) before any search.
 - Board keys (new 11-29): Merck `msd.wd5` `SearchJobs`; GSK `gsk.wd5` `GSKCareers`; Pfizer `pfizer.wd1` `PfizerCareers`; Servier `jobs.servier.com/search/?q=intern&locale=en_US` (SuccessFactors). Earlier: Veristat `veristat.wd503` `Veristatcareers`; Advocate `aah.wd115` `External`; Quanticate Workable `quanticate`; Denali `dnli.wd1` `Internships`; Emmes iCIMS `careers.emmes.com/jobs`; Highmark `highmarkhealth.wd1` `highmark`; Humana `humana.wd5` `Humana_External_Career_Site`; Parexel `parexel.wd1` `Parexel_External_Careers`; Dexcom `dexcom.wd1` `Dexcom`; Lilly `lilly.wd115` `CMP`; Kite `gilead.wd1` `kitepharmacareers`; BMS `bristolmyerssquibb.wd5` `BMS`; Sanofi `sanofi.wd3` `SanofiCareers`; Regeneron `regeneron.wd1` `Careers`; Genentech `roche.wd3` `ROG-A2O-GENE`.
-- Helper scripts live in the latest session scratchpad; copy forward. `py -3`; LF, indent 2.
+- Helpers: latest scratchpad with build*.py; copy forward. `py -3`; LF, indent 2.
 
 ## Proposed core changes
 
