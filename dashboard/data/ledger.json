@@ -1,19 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
   "runs": [
-    {
-      "date": "2026-11-03",
-      "ok": true,
-      "new_postings": 0,
-      "searches_run": 6,
-      "searches_dry": 4,
-      "boards_read_in_browser": 5,
-      "pushed": true,
-      "playbook_change": "v34: diagnosis moves to send rate (1 in 7 days, 8 of 10 rows out of metro); Ultragenyx Jan to Mar window added; H19",
-      "notes": "Single run. Sweep 507 rows, 38 new, 0 fit. /api/apps unchanged: 18 sent, nothing new since 10-28. All 10 Open now rows live. Ultragenyx program page read in browser (Cloudflare blocks curl). fetch_posting_text skipped (no new ranked rows)."
-    },
     {
       "date": "2026-11-04",
       "ok": true,
@@ -332,6 +321,17 @@
       "pushed": true,
       "playbook_change": "v63: StatTrak queue item closed (already read 11-23); H11 killed; United Therapeutics to January watch; BMS twin-seat removal noted",
       "notes": "/api/apps byte-identical (last send 11-23, 8 days). Sweep 63 ok, 4 blocked, 471 intern rows, 15 new, 0 fit (all overseas, lab, pharmacy or ops). Liveness 32/33: BMS PMx platform R1608944 came down (dropped). Genentech CP 129678 read: UCSF AICD3 only. National: United Therapeutics (no 2027 post). Explore: Worldwide Clinical Trials (none); StatTrak 2027 item was stale (read 11-23), closed. H11 killed. Diagnosis: watch only (figures updated). Sweep finished after the first push; sweep-latest.json and these figures pushed in a second commit."
+    },
+    {
+      "date": "2026-12-02",
+      "ok": true,
+      "new_postings": 0,
+      "searches_run": 9,
+      "searches_dry": 8,
+      "boards_read_in_browser": 5,
+      "pushed": true,
+      "playbook_change": "v64: H34 killed; H33 kept (1 of 2 Genentech sent); new H36 deadline-driven sends; Astellas and Mayo board keys; queue item 4 closed",
+      "notes": "/api/apps changed: Genentech CP obesity ticked 12-01 (first send since 11-23); Amgen grad DS rejected. Sweep 63 ok, 4 blocked, 477 intern rows, 22 new, 0 fit. New: Sanofi Swiftwater manufacturing, Fortrea Durham analytics (undergrad only), Cedars lab interns, CommonSpirit nurse interns, overseas Abbott/IQVIA/Pfizer/Alcon/Medtronic, AbbVie CMC. Liveness 32/32. New Workday US rows: Sanofi Swiftwater manufacturing x6, Genentech finance (no fit). National: Mayo Clinic, Medpace (dry). Explore: Astellas board found (astellascareers.jobs), no intern. H34 killed (send 12-01 in interview week); H33 half-confirmed. Diagnosis: deadline-driven sends; date the undated rows."
     }
   ],
   "postings": {
@@ -786,7 +786,7 @@
       "id": "kz-henryford-biostat",
       "title": "Henry Ford Health: Division of Biostatistics Intern (Public Health Sciences form)",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open",
       "note": "same form previously carried CEPC (first_seen 2026-10-05, closed 2026-10-16, sent 10-14); on 11-16 the program list reads Division of Biostatistics / Other. No close date."
     },
@@ -1222,7 +1222,7 @@
       "status": "open",
       "note": "remote, MS/MPH eligible, closes 2027-01-08, posted 2026-09-30; missed by sweep, found by phrase pass",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Titusville-New-Jersey-United-States-of-America/RWE---Modeling-Summer-Intern_R-103932": {
       "id": "kz-nf-jnj-oct21",
@@ -1278,7 +1278,7 @@
       "status": "open",
       "note": "Maple Grove MN hybrid, urology RWE, MS biostat/epi/data science, grad Fall 2027-Spring 2030, R/Python+SQL, req 635655, no close date, term not stated",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Spring-Intern---Data-Science---Machine-Learning_202609-124657": {
       "id": "kz-nf-genentech-spring-ds",
@@ -1352,14 +1352,14 @@
       "id": "kz-jefferson-biostat",
       "title": "Jefferson: Biostatistics & Bioinformatics Intern",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open"
     },
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865": {
       "id": "kz-moderna-biometrics",
       "title": "Moderna: Intern, Biometrics",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open"
     },
     "https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Biostatistics---Statistical-Programming_R52558-1": {
@@ -1422,7 +1422,7 @@
       "id": "kz-amgen-target-safety",
       "title": "Amgen: Grad Intern, Target Safety Risk Weighting",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "apply-now",
       "note": "remote, omics-heavy, genomics tag"
     },
@@ -1470,28 +1470,28 @@
       "id": "kz-ferguson-rise-summer",
       "title": "Ferguson RISE: Summer Graduate Fellowship",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open"
     },
     "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Clinical---Statistical-Programming-Intern_R18173": {
       "id": "kz-genmab-csp",
       "title": "Genmab: Clinical & Statistical Programming Intern",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open"
     },
     "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Biostatistics-Intern_R18257": {
       "id": "kz-genmab-biostat",
       "title": "Genmab: Biostatistics Intern",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open"
     },
     "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Clinical-Development-Data-Science-Intern_R18165": {
       "id": "kz-genmab-cdds",
       "title": "Genmab: Clinical Development Data Science Intern",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open"
     },
     "https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Biostatistics_R3881": {
@@ -1538,7 +1538,7 @@
       "id": "kz-highmark-eval-analytics",
       "title": "Highmark Health: Evaluation Analytics Graduate Intern",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open",
       "note": "found through Simplify tracker; body read on employer board"
     },
@@ -1546,7 +1546,7 @@
       "id": "kz-cvs-grad-ds",
       "title": "CVS Health: Data Science Graduate Intern",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open",
       "note": "found through Simplify tracker; body read on employer board"
     },
@@ -1624,7 +1624,7 @@
       "id": "kz-msk-gems",
       "title": "Memorial Sloan Kettering: GEMS Master's Program",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "apply-now",
       "note": "genomics; due 2027-01-25"
     },
@@ -1656,7 +1656,7 @@
       "id": "kz-sanofi-cambridge-pool",
       "title": "Sanofi: 2027 Summer Internships, Cambridge (pool)",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "apply-now",
       "note": "closes 2026-12-11"
     },
@@ -1680,7 +1680,7 @@
       "id": "kz-daiichi-r-innovation",
       "title": "Daiichi Sankyo: R Innovation Initiatives Intern",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "apply-now",
       "note": "no close date; req 2501"
     },
@@ -1688,7 +1688,7 @@
       "id": "kz-daiichi-aiml-pipelines",
       "title": "Daiichi Sankyo: AI/ML Automation Pipelines Intern",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "apply-now",
       "note": "no close date; req 2502"
     },
@@ -1760,7 +1760,7 @@
       "id": "kz-stjude-biostat-ds",
       "title": "St. Jude: Biostatistics and Data Science Intern",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open",
       "note": "new 11-12"
     },
@@ -1936,7 +1936,7 @@
       "id": "kz-nm-is-analytics",
       "title": "Northwestern Medicine: Information Services Intern (analytics track)",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "open",
       "note": "closes 2026-12-31, REF91169Z, low fit (IT)"
     },
@@ -1983,7 +1983,7 @@
     "https://astrazeneca.eightfold.ai/careers/job/563877691872138": {
       "title": "AstraZeneca Statistics Summer Intern R-264440",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "note": "fit; MS ok, R required; closes 2027-01-14; apply-now"
     },
     "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Scientific-Data-Support-Analyst-Vaccines-Waltham-MA_R2865210": {
@@ -2104,7 +2104,7 @@
       "title": "Amgen Grad Intern - Product Quality / Global Chemistry Manufacturing & Controls Statistician (Summer 2027)",
       "note": "FIT: listed kz-amgen-cmc-statistician, no close date",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Bioinformatics-_202611-129409": {
       "title": "Genentech 2027 Summer Intern – Translational Safety (Bioinformatics)",
@@ -2120,9 +2120,10 @@
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Intern_202611-129404": {
       "title": "Genentech 2027 Summer Intern - Clinical Pharmacology Department",
-      "note": "FIT: listed kz-genentech-clin-pharm, closes Dec 2",
+      "note": "ticked 12-01 per /api/apps",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02",
+      "status": "sent"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Complex-In-Vitro-Systems-_202611-129214": {
       "title": "Genentech 2027 Summer Intern - Translational Safety (Complex In Vitro Systems)",
@@ -2254,13 +2255,13 @@
       "title": "Amgen Intern Global Patient Safety (CPMS modeling)",
       "note": "listed: remote, master's eligible, PhD preferred",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Internship-Opportunities-Swiftwater-PA_R2871183": {
       "title": "Sanofi 2027 Summer Internships Swiftwater PA pool",
       "note": "listed low: manufacturing site, pharmacovigilance track, closes 2026-12-11",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine-OMNI_202611-129132-2": {
       "title": "Genentech Translational Medicine OMNI",
@@ -3130,7 +3131,7 @@
       "title": "Amgen Grad Intern - Clinical Science, Late Stage Oncology (Summer 2027)",
       "note": "listed 11-25 after reading body: trial data review, master's eligible, pharmacy preferred",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "listed"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Execution--Operations---Strategy--Summer-2027-_R-259964": {
@@ -3153,9 +3154,10 @@
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Finance-Summer-Associate_202610-126855": {
       "title": "Genentech 2027 Summer Intern - Finance Summer Associate",
-      "note": "not a fit (overseas, undergraduate, PhD, lab, IT or facilities)",
+      "note": "finance MBA",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-02",
+      "status": "not-a-fit"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/Hillsboro/XMLNAME-2027-Summer-Intern---Hillsboro-Technical-Operations_202610-125110": {
       "title": "Genentech 2027 Summer Intern - Hillsboro Technical Operations",
@@ -4770,7 +4772,7 @@
       "status": "apply-now",
       "close": "2026-12-05",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Technology-Rotational-Development-Program-Intern-Summer-2027_R1608752": {
       "company": "Bristol Myers Squibb",
@@ -4809,7 +4811,7 @@
       "req": "26009344",
       "status": "apply-now",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://careers.medpace.com/jobs/13104": {
       "company": "Medpace",
@@ -5718,7 +5720,7 @@
       "status": "listed",
       "note": "listed 11-25: Power BI/SQL reporting, master's eligible, Cincinnati",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/AUS-Remote/Intern_25113628": {
       "company": "Syneos Health",
@@ -5734,7 +5736,7 @@
       "status": "listed",
       "note": "remote, MS/PhD stats, SAS or R; posted 11-09",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608952": {
       "company": "BMS",
@@ -5742,7 +5744,7 @@
       "status": "listed",
       "note": "MS ok, closes 12-31",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608944": {
       "company": "BMS",
@@ -5950,7 +5952,7 @@
       "status": "listed",
       "note": "grad degree incl stats/DS/public health; $30/hr MS; posted 11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-02"
     },
     "https://dnli.wd1.myworkdayjobs.com/Internships/job/South-San-Francisco/Intern--Global-Business-Insights---Operations_R-1755": {
       "company": "Denali",
@@ -6407,6 +6409,214 @@
       "note": "not a fit (overseas, lab, pharmacy, sterile processing, research fellow or ops)",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01"
+    },
+    "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-DS-Manufacturing-Swiftwater-PA_R2865200": {
+      "company": "Sanofi",
+      "title": "2027 Summer Intern DS Manufacturing Swiftwater (x4: R2865200/202/208/537)",
+      "status": "not-a-fit",
+      "note": "plant manufacturing",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1": {
+      "company": "Sanofi",
+      "title": "2027 Summer Intern MSAT Swiftwater",
+      "status": "not-a-fit",
+      "note": "process engineering",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Co-op-Manufacturing-Technology-and-Analytical-Technology-Swiftwater-PA_R2865055": {
+      "company": "Sanofi",
+      "title": "2027 Summer Co-op Manufacturing/Analytical Technology Swiftwater",
+      "status": "not-a-fit",
+      "note": "plant co-op",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://careers.fortrea.com/us/en/job/FOMFORUS267080EXTERNALENUS": {
+      "company": "Fortrea",
+      "title": "Business Operations & Analytics Intern Summer 2027 (Durham)",
+      "status": "not-a-fit",
+      "note": "undergraduate only",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1": {
+      "company": "Medtronic",
+      "title": "Intern: Customer Analytics & Digital Demand Generation",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://sharp.wd1.myworkdayjobs.com/en-US/External/job/STCMC-Tri-City-MedicalCenter-Main-Campus---4002-Vista-Way/Special-Procedures-Technologist---Interventional-Radiology---Sharp-Tri-City-Medical-Center-Main-Campus---Day-Shift---Full-Time_JR208830-1": {
+      "company": "Sharp HealthCare",
+      "title": "Special Procedures Technologist - Interventional Radiology - Sharp Tri-City Medical Center Main Campus - Day Shift - Full Time",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Cork-Ireland/Intern---R-D_R-2026-50952": {
+      "company": "Alcon",
+      "title": "Intern – R&D",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://bostonscientific.eightfold.ai/careers/job/563602813673975": {
+      "company": "Boston Scientific",
+      "title": "Commercial Sales & Marketing Intern - Endoscopy",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://astrazeneca.eightfold.ai/careers/job/563877691947004": {
+      "company": "AstraZeneca",
+      "title": "Summer 2027 Upstream Intern, Viral Vector Product Development",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/India---Chennai/Intern_4968674": {
+      "company": "Pfizer",
+      "title": "Intern",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-Kingdom---Maidenhead/Marketing-Internship--ADC-Commercial-_31168853": {
+      "company": "Abbott",
+      "title": "Marketing Internship (ADC Commercial)",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Italy---Milan/Internship---AlinIQ-Informatics-Technical-Specialist_31168834": {
+      "company": "Abbott",
+      "title": "Internship - AlinIQ Informatics Technical Specialist",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Illinois---Abbott-Park/HVAC-Apprentice_31165279": {
+      "company": "Abbott",
+      "title": "HVAC Apprentice",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Beijing-China/China-Clinical-Intern_R1498101": {
+      "company": "IQVIA",
+      "title": "China Clinical Intern",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Mississauga-Ontario-Canada/Analyste---Stagiaire-coop---Analyst--Co-Op-Student--Hybrid-_R1568429": {
+      "company": "IQVIA",
+      "title": "Analyste – Stagiaire coop / Analyst, Co-Op Student (Hybrid)",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Spring-2027-Co-op--People-Research-and-Analytics--Human-Resources_REQ-31103-1": {
+      "company": "Vertex",
+      "title": "Spring 2027 Co-op, People Research and Analytics, Human Resources",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://careers.abbvie.com/en/job/2027-aims-bioard-intern-in-north-chicago-il-jid-36470": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 AIMS BioARD Intern",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://careers.abbvie.com/en/job/2027-biocmc-chemistry-manufacturing-and-control-developability-intern-in-north-chicago-il-jid-36462": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22492": {
+      "company": "Cedars-Sinai",
+      "title": "Research Intern, Grivennikov Lab",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22472": {
+      "company": "Cedars-Sinai",
+      "title": "Research Intern, Atkins Lab",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22493": {
+      "company": "Cedars-Sinai",
+      "title": "Research Intern - Grivennikov Lab",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://jobs.mayoclinic.org/job/jacksonville/rtp-research-fellow/33647/104052888208": {
+      "company": "Mayo Clinic Arizona",
+      "title": "RTP - Research Fellow",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://www.commonspirit.careers/job/kearney/summer-nurse-intern-kearney/35300/104035477680": {
+      "company": "Dignity Health / CommonSpirit",
+      "title": "Summer Nurse Intern Kearney",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://www.commonspirit.careers/job/lincoln/summer-nurse-intern-lincoln/35300/104035477584": {
+      "company": "Dignity Health / CommonSpirit",
+      "title": "Summer Nurse Intern Lincoln",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://www.commonspirit.careers/job/omaha/summer-nurse-intern-omaha/35300/104035477568": {
+      "company": "Dignity Health / CommonSpirit",
+      "title": "Summer Nurse Intern Omaha",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    "https://www.commonspirit.careers/job/grand-island/summer-nurse-intern-grand-island/35300/104035477664": {
+      "company": "Dignity Health / CommonSpirit",
+      "title": "Summer Nurse Intern Grand Island",
+      "status": "not-a-fit",
+      "note": "not a fit (lab, undergraduate, overseas, nursing/pharmacy, PhD or ops)",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
     }
   },
   "people": {
@@ -9030,12 +9240,66 @@
       "result": "Xencor (Dayforce, no intern), CHLA (none), Denali (careers page, seats on Workday), St. Jude (dates unchanged); TGen not retried",
       "status": "open",
       "last_run": "2026-12-01"
+    },
+    "sweep-1202": {
+      "query": "sweep_boards.py --who Z",
+      "result": "477 intern rows, 22 new, 0 fit. New: Sanofi Swiftwater manufacturing, Fortrea Durham analytics (undergrad only), Cedars lab interns, CommonSpirit nurse interns, overseas Abbott/IQVIA/Pfizer/Alcon/Medtronic, AbbVie CMC.",
+      "status": "open",
+      "last_run": "2026-12-02"
+    },
+    "liveness-1202": {
+      "query": "live.py on 12-01 kenzie.json",
+      "result": "32/32 listed rows live (BMS platform R1608944 still 403, already dropped)",
+      "status": "open",
+      "last_run": "2026-12-02"
+    },
+    "api-apps-1202": {
+      "query": "GET /api/apps",
+      "result": "changed: Genentech CP obesity ticked 12-01 (waiting); Amgen grad DS marked rejected 12-01. 30 sent, 21 waiting, 2 interviews, 7 rejected",
+      "status": "open",
+      "last_run": "2026-12-02"
+    },
+    "wd-pharma-1202": {
+      "query": "wd.py 12 tenants \"intern\"",
+      "result": "new US paths: Sanofi Swiftwater manufacturing x6, Genentech Finance Summer Associate; no fit",
+      "status": "open",
+      "last_run": "2026-12-02"
+    },
+    "national-mayo-1202": {
+      "query": "browser: jobs.mayoclinic.org/search-jobs/intern statistics",
+      "result": "no statistics intern; engineering, pharmacy, surgical tech, admin, AI/ML radiation oncology (PhD-type) only",
+      "status": "open",
+      "last_run": "2026-12-02"
+    },
+    "national-medpace-1202": {
+      "query": "web: Medpace biostatistics intern summer 2027",
+      "result": "no 2027 biostatistics intern; Medpace board already swept nightly (Clinical Intelligence listed)",
+      "status": "open",
+      "last_run": "2026-12-02"
+    },
+    "explore-astellas-board-1202": {
+      "query": "browser: astellas.com careers -> astellascareers.jobs",
+      "result": "board key astellascareers.jobs/jobs/?q=intern (also myjobs.adp.com/astellas/cx); 9 hits, none intern (matches Internal)",
+      "status": "answered",
+      "last_run": "2026-12-02"
+    },
+    "web-nj-boston-biostat-1202": {
+      "query": "web: 2027 summer intern biostatistics master pharma NJ/Boston",
+      "result": "all hits already in ledger (J&J SDS sent, Merck biostat gone, Moderna onc rejected, Servier later)",
+      "status": "open",
+      "last_run": "2026-12-02"
+    },
+    "blocked-boards-1202": {
+      "query": "browser on sweep BLOCKED rows",
+      "result": "Xencor (2 openings, no intern), CHLA (search: none), St. Jude (same dates), Astellas board (none), Mayo (none). TGen not retried.",
+      "status": "open",
+      "last_run": "2026-12-02"
     }
   },
   "total": {
-    "postings": 891,
+    "postings": 917,
     "people": 5,
     "news": 0,
-    "searches": 392
+    "searches": 401
   }
 }
