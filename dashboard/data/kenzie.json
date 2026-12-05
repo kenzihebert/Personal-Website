@@ -1,16 +1,11 @@
 {
   "title": "Your search",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "generatedBy": "nightly research",
   "deadlines": [
     {
-      "date": "2026-12-04",
-      "label": "Kite interview, Friday 5:30 pm (your note)",
-      "status": "critical"
-    },
-    {
       "date": "2026-12-05",
-      "label": "Genentech Clinical Pharmacology intern, oncology dosing, closes (South San Francisco)",
+      "label": "Genentech Clinical Pharmacology intern, oncology dosing, closes today (South San Francisco)",
       "status": "critical"
     },
     {
@@ -95,20 +90,24 @@
       "items": [
         {
           "id": "kz-start-diagnosis",
-          "title": "Close dates are not promises",
+          "title": "Kite: you passed, final round next week",
           "tags": [
             {
-              "label": "Kite interview today, 5:30 pm",
+              "label": "Kite final round",
               "status": "critical"
+            },
+            {
+              "label": "Offers by mid-December (your note)",
+              "status": "warning"
             }
           ],
-          "detail": "Two rows came down tonight weeks before their listed dates: J&J's Global Market Access Summer Associate (listed to close January 8; it was the oldest row on this page, here since October 22) and Northwestern Medicine's Information Services intern (listed to close December 31). Neither had been sent.\n\n**Your numbers:** 30 sent: 21 waiting, 1 interview (Kite, today), 8 rejected. Sent in the last 7 days: 1; last 14 days: 5. Open rows not yet sent: 32. Closing within 30 days and not sent: 9. Oldest unsent row now: Boston Scientific Graduate Clinical Insights, listed since October 23.\n\n**A likely reason:** large employers often pull a posting once they have enough applicants, whatever date it shows. Treat any row you mean to send as due this week.\n\n**One small change:** after Kite tonight, send the two rows that fit your interview pattern best: Genentech's new obesity combination-modeling seat (closes December 17) and, if not sent yet, Boston Scientific Clinical Insights (no date shown, the oldest row here)."
+          "detail": "From your note: Kite's recruiter is recommending you for the final round, 30 minutes with the hiring manager and a teammate. The link comes next week and offers go out by mid-December. [Kite Clinical Development Data Management posting](https://gilead.wd1.myworkdayjobs.com/en-US/kitepharmacareers/job/United-States---California---El-Segundo/Intern---Kite-Development---Clinical-Development--Data-Management-_R0054782) Re-read the posting before the call and have one example ready for each duty it lists.\n\n**Your numbers:** 30 sent: 21 waiting, 1 interview (Kite, final round), 8 rejected. Sent in the last 7 days: 1; last 14 days: 3. Last send December 1. Open rows not yet sent: 32. Closing within 30 days and not sent: 9. Oldest unsent row: Boston Scientific Graduate Clinical Insights, listed since October 23.\n\n**What it means:** sends slowed once interviews started, which is the right trade this week. A final round is worth more than any single row here. The cost is one row: Genentech's oncology dosing seat closes today, December 5.\n\n**One small change:** give Kite prep the week, and send one row only: Genentech's obesity combination-modeling seat (closes December 17). It is the same team and the same skills as the Genentech obesity seat you sent December 1, so the cover letter is mostly written."
         },
         {
           "id": "kz-start-this-week",
           "title": "The next two weeks",
           "tags": [],
-          "detail": "**Today, Friday, December 4, 5:30 pm:** Kite interview (from your note). Afterward, put the next step in Kite's note on this page.\n\n**Saturday, December 5:** Genentech Clinical Pharmacology, oncology dosing [Genentech](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology_202611-129581).\n\n**New tonight:** Genentech Clinical Pharmacology, obesity combination modeling (closes December 17) [Genentech](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711); two UNC Health master's seats in its summer Administrative Internship Program, Strategy Analytics in Morrisville and Unified Quality in Chapel Hill (close January 5) [Strategy Analytics](https://jobs.unchealthcare.org/jobs/18508344-grad-student-strategy-analytics). You have a personal contact at UNC who can pass your resume along. GSK's US board shows no statistics or data summer seat yet; your GSK contact can still pass your resume to recruiters now.\n\n**By Friday, December 11:** Sanofi Cambridge and Swiftwater pools, and if not sent yet, [Emmes Biostatistics](https://careers.emmes.com/jobs/4347?lang=en-us) and [Cigna Health & Clinical Outcomes Research](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Health-and-Clinical-Outcomes-Research-Intern--Master-s-PhD-Students-_26009344). **By Friday, December 18:** St. Jude Biostatistics and Data Science (Memphis; re-read tonight, same dates).\n\n**By Thursday, December 31:** BMS Pharmacometrics, models seat [BMS](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608952), Henry Ford Health Division of Biostatistics (Detroit), Manatt Health Summer Consultant, and Kaplan Life Care Planning (by email).\n\n**Later:** UNC Health (January 5); AstraZeneca Statistics Summer Intern (Gaithersburg, until January 14); GEMS (New York, until January 25); Ferguson RISE (Los Angeles site, until January 31; also needs both transcripts); Jefferson Biostatistics & Bioinformatics (Philadelphia, until February 15). St. Jude, Ferguson RISE and GEMS each want reference letters.\n\n**Records:** your 30 sent applications and the Kite interview live in this page's own store; the hand-kept record file still lists none of them. If you want them kept there too, ask for them to be copied over."
+          "detail": "**Next week:** Kite final round (link to come, from your note). Afterward, put the next step in Kite's note on this page.\n\n**Today, Saturday, December 5:** Genentech Clinical Pharmacology, oncology dosing, closes [Genentech](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology_202611-129581). Skip it if Kite prep comes first.\n\n**By Friday, December 11:** Sanofi Cambridge and Swiftwater pools, and if not sent yet, [Emmes Biostatistics](https://careers.emmes.com/jobs/4347?lang=en-us) and [Cigna Health & Clinical Outcomes Research](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Health-and-Clinical-Outcomes-Research-Intern--Master-s-PhD-Students-_26009344).\n\n**By Thursday, December 17:** Genentech Clinical Pharmacology, obesity combination modeling [Genentech](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711). **By Friday, December 18:** St. Jude Biostatistics and Data Science (Memphis).\n\n**By Thursday, December 31:** BMS Pharmacometrics, models seat [BMS](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608952), Henry Ford Health Division of Biostatistics (Detroit), Manatt Health Summer Consultant, and Kaplan Life Care Planning (by email).\n\n**Later:** UNC Health Strategy Analytics and Unified Quality (January 5; you have a personal contact at UNC who can pass your resume along); AstraZeneca Statistics Summer Intern (Gaithersburg, until January 14); GEMS (New York, until January 25); Ferguson RISE (Los Angeles site, until January 31; also needs both transcripts); Jefferson Biostatistics & Bioinformatics (Philadelphia, until February 15). GSK's US board still shows no statistics or data summer seat; your GSK contact can pass your resume to recruiters now.\n\n**Records:** your 30 sent applications and the Kite interview live in this page's own store; the hand-kept record file still lists none of them. If you want them kept there too, ask for them to be copied over."
         },
         {
           "id": "kz-start-howhiring",
@@ -123,7 +122,7 @@
       "title": "Open now",
       "layout": "table",
       "checkable": true,
-      "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. Every row was re-checked on its board on December 4: J&J Global Market Access and Northwestern Medicine Information Services came down early and were removed; no other close date moved. Ranked by fit with trials, devices and health analytics, then by close date. Location does not affect the order; it shows in its own column. Genomics rows sit last.",
+      "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. Every row was re-checked on its board on December 5; no row came down and no close date moved. No new fit tonight. Ranked by fit with trials, devices and health analytics, then by close date. Location does not affect the order; it shows in its own column. Genomics rows sit last.",
       "items": [
         {
           "id": "kz-manatt-summer-consultant",
@@ -167,8 +166,8 @@
               "status": "critical"
             },
             {
-              "label": "Closes Dec 5",
-              "status": "warning"
+              "label": "Closes today, Dec 5",
+              "status": "critical"
             }
           ],
           "detail": "A second Clinical Pharmacology seat, separate from the obesity-trials one you sent on December 1. Build modeling and simulation frameworks for dose optimization and futility decisions: exposure-response, tumor growth inhibition, *survival analysis*, and how trial design (sample size, scan frequency, decision thresholds) changes the decision. Open to anyone *pursuing a Master's Degree*; required majors include *Statistics/Biostatistics*; *Proficiency in R* required. It also asks for *Foundational knowledge of pharmacokinetics*, so name any PK coursework or say you are reading up. $41 to $52 an hour, 12 weeks. Posted November 20, closes December 5, req 202611-129581. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology_202611-129581)"
@@ -935,7 +934,7 @@
               "label": "Pharma"
             }
           ],
-          "detail": "GSK's US board (Research Triangle Park, Philadelphia, Collegeville, Upper Providence) shows no 2027 statistics, data or clinical summer seat on December 4; the only US summer posting is an MBA Finance internship. It is checked every night. You have a personal contact at GSK who can pass your resume to recruiters, which does not depend on a posting. [GSK careers](https://gsk.wd5.myworkdayjobs.com/GSKCareers)"
+          "detail": "GSK's US board (Research Triangle Park, Philadelphia, Collegeville, Upper Providence) shows no 2027 statistics, data or clinical summer seat on December 5; the only US summer posting is an MBA Finance internship. It is checked every night. You have a personal contact at GSK who can pass your resume to recruiters, which does not depend on a posting. [GSK careers](https://gsk.wd5.myworkdayjobs.com/GSKCareers)"
         }
       ]
     },
@@ -1040,6 +1039,11 @@
       "id": "not-a-fit",
       "title": "Checked and not a fit",
       "items": [
+        {
+          "id": "kz-nf-dec05",
+          "title": "Dec 5: Genentech tPKPD, Precision AQ, Elevance, CVS",
+          "detail": "Genentech's new Translational PK/PD summer intern (QSP modeling in cardiovascular, renal and metabolic disease) says *Must be pursuing a PhD*. [Posting](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD---QSP-Modeling-in-Cardiovascular--Renal-and-Metabolic-Diseases_202611-129010) Precision AQ's Summer 2027 Market Access Consulting intern (New York, $32 an hour) is pricing and access strategy research in PowerPoint and Excel, with no statistics. [Posting](https://job-boards.greenhouse.io/precisionaq/jobs/6205781004) Elevance Health's Engineering Graduate Intern is hardware and software engineering. CVS Health's new Analytics Consulting Services intern (Northbrook) is for undergraduates. Lilly's new imaging foundation-model intern is PhD only. IQVIA's interns are all outside the US; Sutter Health lists no student seat."
+        },
         {
           "id": "kz-nf-dec04",
           "title": "Dec 4: J&J, Northwestern (closed); Sanofi, BD, MGB",
@@ -1644,7 +1648,7 @@
           "id": "kz-blocked-browser",
           "title": "Read in the browser",
           "tags": [],
-          "detail": "Read on December 4 in the browser: St. Jude's Biostatistics and Data Science internship page (same dates: apply by December 18 for full consideration; after January 4 unlikely to be reviewed), Xencor's Dayforce board (same two openings, intellectual property and supply chain; no intern), Children's Hospital Los Angeles job search for intern (22 results, none an intern or student seat), and UNC Health's job site and its Administrative Internship Program page, which block scripted reads (two master's seats added to Open now). TGen still sits behind a bot check and was not retried; its Helios program is genomics."
+          "detail": "Read on December 5 in the browser: St. Jude's Biostatistics and Data Science internship page (same dates: May 24 to July 30, 2027; apply by December 18 for full consideration; after January 4 unlikely to be reviewed), Xencor's Dayforce board (same two openings, intellectual property and supply chain; no intern), Children's Hospital Los Angeles job search for intern (no intern or student seat), and UNC Health's job site, which blocks scripted reads (the same two master's seats are listed; the other Grad Student seats are operations and administration). Denali is covered through its Workday internship site (no new seat). TGen still sits behind a bot check and was not retried; its Helios program is genomics."
         },
         {
           "id": "kz-blocked-unread",
