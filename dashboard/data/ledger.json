@@ -1,19 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
   "runs": [
-    {
-      "date": "2026-11-08",
-      "ok": true,
-      "new_postings": 0,
-      "searches_run": 8,
-      "searches_dry": 7,
-      "boards_read_in_browser": 7,
-      "pushed": true,
-      "playbook_change": "v39: Sunday review; diagnosis moves to no interview from the late-September batch (watch to Nov 20); SCAN Health Plan added to Coming up; Simplify and compbiojobs both dry",
-      "notes": "Single run. Sweep 520 rows, 11 not in yesterday's sweep (Analysis Group overseas rows back, Mayo fellow), 0 fit. /api/apps unchanged: 20 sent, 16 waiting, 4 rejected, no interview. All 20 Open now rows live; no date moved. fetch_posting_text skipped (no new ranked rows)."
-    },
     {
       "date": "2026-11-09",
       "ok": true,
@@ -332,6 +321,17 @@
       "pushed": true,
       "playbook_change": "v68: Sunday review; kill nightly national big-pharma boards (proposed); H38 warm-contact pool send; 3 Workday keys added",
       "notes": "/api/apps: no change. Sweep 63 ok, 4 blocked, 478 intern rows, 0 new, 0 fit. No intern row is new tonight. Liveness 31/32 (Genentech CP onc closed 12-05, dropped). No new fits. GSK/Sanofi/UNC: no new fit. National: GE HealthCare, Intermountain, Thermo Fisher/PPD (dry). Explore: DCRI, web search RWE (stale). Sunday review done. Diagnosis: Sanofi pools close 12-11 with a warm contact."
+    },
+    {
+      "date": "2026-12-07",
+      "ok": true,
+      "new_postings": 0,
+      "searches_run": 8,
+      "searches_dry": 8,
+      "boards_read_in_browser": 5,
+      "pushed": true,
+      "playbook_change": "v69: Sanofi escalated once (cost), then drop; UNC legal-employer check done (Unified Quality STATE); 4 board keys added",
+      "notes": "/api/apps: no change since 12-04. Sweep 63 ok, 4 blocked, 479 intern rows, 1 new (Amgen undergrad), 0 fit. Liveness 31/31. GSK/Sanofi/UNC: no new fit; 15 UNC AIP admin seats logged not-a-fit. National: McKesson, Houston Methodist, Advarra (dry). Explore: Avalere, Novo Nordisk (dry). Diagnosis: Sanofi pools close 12-11, escalated once with cost."
     }
   ],
   "postings": {
@@ -786,7 +786,7 @@
       "id": "kz-henryford-biostat",
       "title": "Henry Ford Health: Division of Biostatistics Intern (Public Health Sciences form)",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "open",
       "note": "same form previously carried CEPC (first_seen 2026-10-05, closed 2026-10-16, sent 10-14); on 11-16 the program list reads Division of Biostatistics / Other. No close date."
     },
@@ -1278,7 +1278,7 @@
       "status": "open",
       "note": "Maple Grove MN hybrid, urology RWE, MS biostat/epi/data science, grad Fall 2027-Spring 2030, R/Python+SQL, req 635655, no close date, term not stated",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Spring-Intern---Data-Science---Machine-Learning_202609-124657": {
       "id": "kz-nf-genentech-spring-ds",
@@ -1352,14 +1352,14 @@
       "id": "kz-jefferson-biostat",
       "title": "Jefferson: Biostatistics & Bioinformatics Intern",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "open"
     },
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865": {
       "id": "kz-moderna-biometrics",
       "title": "Moderna: Intern, Biometrics",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "open"
     },
     "https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Biostatistics---Statistical-Programming_R52558-1": {
@@ -1422,7 +1422,7 @@
       "id": "kz-amgen-target-safety",
       "title": "Amgen: Grad Intern, Target Safety Risk Weighting",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "apply-now",
       "note": "remote, omics-heavy, genomics tag"
     },
@@ -1470,28 +1470,28 @@
       "id": "kz-ferguson-rise-summer",
       "title": "Ferguson RISE: Summer Graduate Fellowship",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "open"
     },
     "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Clinical---Statistical-Programming-Intern_R18173": {
       "id": "kz-genmab-csp",
       "title": "Genmab: Clinical & Statistical Programming Intern",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "open"
     },
     "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Biostatistics-Intern_R18257": {
       "id": "kz-genmab-biostat",
       "title": "Genmab: Biostatistics Intern",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "open"
     },
     "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Clinical-Development-Data-Science-Intern_R18165": {
       "id": "kz-genmab-cdds",
       "title": "Genmab: Clinical Development Data Science Intern",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "open"
     },
     "https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Biostatistics_R3881": {
@@ -1538,7 +1538,7 @@
       "id": "kz-highmark-eval-analytics",
       "title": "Highmark Health: Evaluation Analytics Graduate Intern",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "open",
       "note": "found through Simplify tracker; body read on employer board"
     },
@@ -1546,7 +1546,7 @@
       "id": "kz-cvs-grad-ds",
       "title": "CVS Health: Data Science Graduate Intern",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "open",
       "note": "found through Simplify tracker; body read on employer board"
     },
@@ -1624,7 +1624,7 @@
       "id": "kz-msk-gems",
       "title": "Memorial Sloan Kettering: GEMS Master's Program",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "apply-now",
       "note": "genomics; due 2027-01-25"
     },
@@ -1656,7 +1656,7 @@
       "id": "kz-sanofi-cambridge-pool",
       "title": "Sanofi: 2027 Summer Internships, Cambridge (pool)",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "apply-now",
       "note": "closes 2026-12-11"
     },
@@ -1680,7 +1680,7 @@
       "id": "kz-daiichi-r-innovation",
       "title": "Daiichi Sankyo: R Innovation Initiatives Intern",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "apply-now",
       "note": "no close date; req 2501"
     },
@@ -1688,7 +1688,7 @@
       "id": "kz-daiichi-aiml-pipelines",
       "title": "Daiichi Sankyo: AI/ML Automation Pipelines Intern",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "apply-now",
       "note": "no close date; req 2502"
     },
@@ -1760,7 +1760,7 @@
       "id": "kz-stjude-biostat-ds",
       "title": "St. Jude: Biostatistics and Data Science Intern",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "open",
       "note": "new 11-12"
     },
@@ -1983,7 +1983,7 @@
     "https://astrazeneca.eightfold.ai/careers/job/563877691872138": {
       "title": "AstraZeneca Statistics Summer Intern R-264440",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "note": "fit; MS ok, R required; closes 2027-01-14; apply-now"
     },
     "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Scientific-Data-Support-Analyst-Vaccines-Waltham-MA_R2865210": {
@@ -2104,7 +2104,7 @@
       "title": "Amgen Grad Intern - Product Quality / Global Chemistry Manufacturing & Controls Statistician (Summer 2027)",
       "note": "FIT: listed kz-amgen-cmc-statistician, no close date",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Bioinformatics-_202611-129409": {
       "title": "Genentech 2027 Summer Intern – Translational Safety (Bioinformatics)",
@@ -2255,13 +2255,13 @@
       "title": "Amgen Intern Global Patient Safety (CPMS modeling)",
       "note": "listed: remote, master's eligible, PhD preferred",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Internship-Opportunities-Swiftwater-PA_R2871183": {
       "title": "Sanofi 2027 Summer Internships Swiftwater PA pool",
       "note": "listed low: manufacturing site, pharmacovigilance track, closes 2026-12-11",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine-OMNI_202611-129132-2": {
       "title": "Genentech Translational Medicine OMNI",
@@ -3131,7 +3131,7 @@
       "title": "Amgen Grad Intern - Clinical Science, Late Stage Oncology (Summer 2027)",
       "note": "listed 11-25 after reading body: trial data review, master's eligible, pharmacy preferred",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "listed"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Execution--Operations---Strategy--Summer-2027-_R-259964": {
@@ -4811,7 +4811,7 @@
       "req": "26009344",
       "status": "apply-now",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://careers.medpace.com/jobs/13104": {
       "company": "Medpace",
@@ -5720,7 +5720,7 @@
       "status": "listed",
       "note": "listed 11-25: Power BI/SQL reporting, master's eligible, Cincinnati",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/AUS-Remote/Intern_25113628": {
       "company": "Syneos Health",
@@ -5736,7 +5736,7 @@
       "status": "listed",
       "note": "remote, MS/PhD stats, SAS or R; posted 11-09",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608952": {
       "company": "BMS",
@@ -5744,7 +5744,7 @@
       "status": "listed",
       "note": "MS ok, closes 12-31",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608944": {
       "company": "BMS",
@@ -5952,7 +5952,7 @@
       "status": "listed",
       "note": "grad degree incl stats/DS/public health; $30/hr MS; posted 11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://dnli.wd1.myworkdayjobs.com/Internships/job/South-San-Francisco/Intern--Global-Business-Insights---Operations_R-1755": {
       "company": "Denali",
@@ -6840,7 +6840,7 @@
       "status": "apply-now",
       "note": "kz-genentech-clin-pharm-obesity-combo",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://jobs.unchealthcare.org/jobs/18508344-grad-student-strategy-analytics": {
       "company": "UNC Health",
@@ -6848,7 +6848,7 @@
       "status": "apply-now",
       "note": "kz-unchealth-strategy-analytics",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://jobs.unchealthcare.org/jobs/18508345-grad-student-unified-quality-medical-center-ses": {
       "company": "UNC Health",
@@ -6856,7 +6856,7 @@
       "status": "apply-now",
       "note": "kz-unchealth-unified-quality",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Analytical-Sciences-Swiftwater-PA_R2865057": {
       "company": "Sanofi",
@@ -7361,6 +7361,134 @@
       "note": "from web search; not on stryker.wd1 StrykerCareers 12-06; page JS-only",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06"
+    },
+    "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---CPSO-AI-Enabled-Staff-Allocation--Summer-2027-_R-261851": {
+      "company": "Amgen",
+      "title": "Undergrad Intern - CPSO AI-Enabled Staff Allocation",
+      "status": "not-a-fit",
+      "note": "undergraduate",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508336-grad-student-psychiatry-services": {
+      "company": "UNC Health",
+      "title": "Grad Student - Psychiatry Services",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508339-grad-student-womens-services": {
+      "company": "UNC Health",
+      "title": "Grad Student - Women's Services",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508335-grad-student-perioperative-services": {
+      "company": "UNC Health",
+      "title": "Grad Student - Perioperative Services",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18517706-grad-student-obgyn-admin": {
+      "company": "UNC Health",
+      "title": "Grad Student - OBGYN Admin",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508340-grad-student-inpatient-medicine": {
+      "company": "UNC Health",
+      "title": "Grad Student - Inpatient Medicine",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508330-grad-student-childrens-services-admin": {
+      "company": "UNC Health",
+      "title": "Grad Student - Children's Services Admin",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508341-grad-student-hbo-campus-administration": {
+      "company": "UNC Health",
+      "title": "Grad Student - HBO Campus Administration",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508349-grad-student-som-deans-office": {
+      "company": "UNC Health",
+      "title": "Grad Student - SOM Dean's Office",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508332-grad-student-nutrition-and-food-services": {
+      "company": "UNC Health",
+      "title": "Grad Student - Nutrition and Food Services",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508338-grad-student-hcs-childrens-service-line": {
+      "company": "UNC Health",
+      "title": "Grad Student - HCS Children's Service Line",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508337-grad-student-heart-and-vascular-administration": {
+      "company": "UNC Health",
+      "title": "Grad Student - Heart and Vascular Administration",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508331-grad-student-center-for-nursing-excellence": {
+      "company": "UNC Health",
+      "title": "Grad Student - Center for Nursing Excellence",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508334-grad-student-patient-and-employee-engagement-program": {
+      "company": "UNC Health",
+      "title": "Grad Student - Patient & Employee Engagement",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508347-grad-student-real-estate-development-and-facilities": {
+      "company": "UNC Health",
+      "title": "Grad Student - Real Estate, Development and Facilities",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://jobs.unchealthcare.org/jobs/18508342-grad-student-unc-health-chatham-and-rockingham-admin": {
+      "company": "UNC Health",
+      "title": "Grad Student - Chatham and Rockingham Admin",
+      "status": "not-a-fit",
+      "note": "AIP administrative seat; legal employer State",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     }
   },
   "people": {
@@ -10260,6 +10388,54 @@
       "result": "St. Jude, Xencor, CHLA, UNC Health read in browser; TGen not retried (bot check, genomics)",
       "status": "open",
       "last_run": "2026-12-06"
+    },
+    "sweep-1207": {
+      "query": "sweep_boards.py --who Z",
+      "result": "63 ok, 4 blocked, 479 intern rows, 1 new (Amgen undergrad), 0 fit",
+      "status": "open",
+      "last_run": "2026-12-07"
+    },
+    "live-1207": {
+      "query": "live.py (curl) on 31 apply-now rows",
+      "result": "31/31 live; Workday dates unchanged; UNC Health via browser",
+      "status": "open",
+      "last_run": "2026-12-07"
+    },
+    "leads-gsk-sanofi-unc-1207": {
+      "query": "wd.py GSK, Sanofi; browser UNC Health q=grad+student",
+      "result": "GSK no US stats seat; Sanofi nothing new; UNC Health 15 more AIP admin seats, all STATE employer; Strategy Analytics = NCHEALTH, Unified Quality = STATE",
+      "status": "open",
+      "last_run": "2026-12-07"
+    },
+    "national-mckesson-hmethodist-advarra-1207": {
+      "query": "wd.py mckesson.wd3 External_Careers; houstonmethodist.wd12 GTI; Advarra UltiPro",
+      "result": "no fit (finance/ops; respiratory student; no intern)",
+      "status": "open",
+      "last_run": "2026-12-07"
+    },
+    "explore-avalere-novo-1207": {
+      "query": "Lever avalerehealth; browser Novo Nordisk US intern",
+      "result": "Avalere 69 jobs no intern; Novo no US intern",
+      "status": "open",
+      "last_run": "2026-12-07"
+    },
+    "explore-clario-wcg-ats-1207": {
+      "query": "find ATS for Clario, WCG",
+      "result": "not found (Workday guesses 422, no ATS link on careers pages)",
+      "status": "open",
+      "last_run": "2026-12-07"
+    },
+    "blocked-boards-1207": {
+      "query": "browser on sweep BLOCKED rows",
+      "result": "St. Jude same dates, Xencor same 2, CHLA no intern; Denali via Workday; TGen not retried",
+      "status": "open",
+      "last_run": "2026-12-07"
+    },
+    "umich-exam-calendar-1207": {
+      "query": "ro.umich.edu final exams Fall 2026",
+      "result": "dates in a Google Doc only; not used",
+      "status": "open",
+      "last_run": "2026-12-07"
     }
   },
   "total": {
