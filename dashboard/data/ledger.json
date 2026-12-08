@@ -1,19 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
   "runs": [
-    {
-      "date": "2026-11-09",
-      "ok": true,
-      "new_postings": 1,
-      "searches_run": 6,
-      "searches_dry": 4,
-      "boards_read_in_browser": 5,
-      "pushed": true,
-      "playbook_change": "v40: St. Jude added; diagnosis moves to a faculty-matched seat; Providence closed in exploration",
-      "notes": "Single run. Sweep 516 rows, 3 new, 0 fit. /api/apps unchanged: 20 sent, 16 waiting, 4 rejected. J&J C&SP closed Nov 9 unsent. St. Jude found by web search and read at source. TGen returned a bot check; not retried."
-    },
     {
       "date": "2026-11-10",
       "ok": true,
@@ -332,6 +321,17 @@
       "pushed": true,
       "playbook_change": "v69: Sanofi escalated once (cost), then drop; UNC legal-employer check done (Unified Quality STATE); 4 board keys added",
       "notes": "/api/apps: no change since 12-04. Sweep 63 ok, 4 blocked, 479 intern rows, 1 new (Amgen undergrad), 0 fit. Liveness 31/31. GSK/Sanofi/UNC: no new fit; 15 UNC AIP admin seats logged not-a-fit. National: McKesson, Houston Methodist, Advarra (dry). Explore: Avalere, Novo Nordisk (dry). Diagnosis: Sanofi pools close 12-11, escalated once with cost."
+    },
+    {
+      "date": "2026-12-08",
+      "ok": true,
+      "new_postings": 1,
+      "searches_run": 9,
+      "searches_dry": 5,
+      "boards_read_in_browser": 5,
+      "pushed": true,
+      "playbook_change": "v70: Dexcom interview via YUPRO answered in start; H38 supported (Sanofi Cambridge sent 12-07); H39 St. Jude mentor letter; H12b December second wave; Vertex key",
+      "notes": "/api/apps changed: Sanofi Cambridge pool ticked 12-07; Dexcom Biostatistician Intern II (hand row) moved to interview, note asks whether YUPRO is legit (answered: real staffing firm, Dexcom link unconfirmed). Sweep 63 ok, 4 blocked, 528 intern rows, 66 new, 1 fit: Vertex Statistical Programming (Boston, Jan 15). Liveness 28/31: Highmark Evaluation Analytics and Denali RA CMC came down unsent. GSK/Sanofi/UNC: no new fit. National: Lumanity, Hackensack Meridian, Tandem (dry). Explore: Oscar (dry). Regeneron board zero rows. Diagnosis: St. Jude Dec 18 cover letter, named Selukar."
     }
   ],
   "postings": {
@@ -786,7 +786,7 @@
       "id": "kz-henryford-biostat",
       "title": "Henry Ford Health: Division of Biostatistics Intern (Public Health Sciences form)",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "open",
       "note": "same form previously carried CEPC (first_seen 2026-10-05, closed 2026-10-16, sent 10-14); on 11-16 the program list reads Division of Biostatistics / Other. No close date."
     },
@@ -1278,7 +1278,7 @@
       "status": "open",
       "note": "Maple Grove MN hybrid, urology RWE, MS biostat/epi/data science, grad Fall 2027-Spring 2030, R/Python+SQL, req 635655, no close date, term not stated",
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Spring-Intern---Data-Science---Machine-Learning_202609-124657": {
       "id": "kz-nf-genentech-spring-ds",
@@ -1352,14 +1352,14 @@
       "id": "kz-jefferson-biostat",
       "title": "Jefferson: Biostatistics & Bioinformatics Intern",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "open"
     },
     "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865": {
       "id": "kz-moderna-biometrics",
       "title": "Moderna: Intern, Biometrics",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "open"
     },
     "https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Biostatistics---Statistical-Programming_R52558-1": {
@@ -1422,7 +1422,7 @@
       "id": "kz-amgen-target-safety",
       "title": "Amgen: Grad Intern, Target Safety Risk Weighting",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "apply-now",
       "note": "remote, omics-heavy, genomics tag"
     },
@@ -1470,28 +1470,28 @@
       "id": "kz-ferguson-rise-summer",
       "title": "Ferguson RISE: Summer Graduate Fellowship",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "open"
     },
     "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Clinical---Statistical-Programming-Intern_R18173": {
       "id": "kz-genmab-csp",
       "title": "Genmab: Clinical & Statistical Programming Intern",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "open"
     },
     "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Biostatistics-Intern_R18257": {
       "id": "kz-genmab-biostat",
       "title": "Genmab: Biostatistics Intern",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "open"
     },
     "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Clinical-Development-Data-Science-Intern_R18165": {
       "id": "kz-genmab-cdds",
       "title": "Genmab: Clinical Development Data Science Intern",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "open"
     },
     "https://insmed.wd504.myworkdayjobs.com/EXTERNAL/job/NJ-Corporate-Headquarters/Summer-Intern---Biostatistics_R3881": {
@@ -1538,15 +1538,15 @@
       "id": "kz-highmark-eval-analytics",
       "title": "Highmark Health: Evaluation Analytics Graduate Intern",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-07",
-      "status": "open",
-      "note": "found through Simplify tracker; body read on employer board"
+      "last_seen": "2026-12-08",
+      "status": "closed",
+      "note": "gone 12-08 (403), unsent"
     },
     "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038": {
       "id": "kz-cvs-grad-ds",
       "title": "CVS Health: Data Science Graduate Intern",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "open",
       "note": "found through Simplify tracker; body read on employer board"
     },
@@ -1624,7 +1624,7 @@
       "id": "kz-msk-gems",
       "title": "Memorial Sloan Kettering: GEMS Master's Program",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "apply-now",
       "note": "genomics; due 2027-01-25"
     },
@@ -1656,9 +1656,9 @@
       "id": "kz-sanofi-cambridge-pool",
       "title": "Sanofi: 2027 Summer Internships, Cambridge (pool)",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-07",
-      "status": "apply-now",
-      "note": "closes 2026-12-11"
+      "last_seen": "2026-12-08",
+      "status": "sent",
+      "note": "ticked 12-07 per /api/apps"
     },
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Morristown-NJ/XMLNAME-2027-Summer-Intern-EGDS-Morristown-NJ_R2870002": {
       "id": "kz-nf-sanofi-nov10",
@@ -1680,7 +1680,7 @@
       "id": "kz-daiichi-r-innovation",
       "title": "Daiichi Sankyo: R Innovation Initiatives Intern",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "apply-now",
       "note": "no close date; req 2501"
     },
@@ -1688,7 +1688,7 @@
       "id": "kz-daiichi-aiml-pipelines",
       "title": "Daiichi Sankyo: AI/ML Automation Pipelines Intern",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "apply-now",
       "note": "no close date; req 2502"
     },
@@ -1760,7 +1760,7 @@
       "id": "kz-stjude-biostat-ds",
       "title": "St. Jude: Biostatistics and Data Science Intern",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "open",
       "note": "new 11-12"
     },
@@ -1983,7 +1983,7 @@
     "https://astrazeneca.eightfold.ai/careers/job/563877691872138": {
       "title": "AstraZeneca Statistics Summer Intern R-264440",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "note": "fit; MS ok, R required; closes 2027-01-14; apply-now"
     },
     "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Scientific-Data-Support-Analyst-Vaccines-Waltham-MA_R2865210": {
@@ -2104,7 +2104,7 @@
       "title": "Amgen Grad Intern - Product Quality / Global Chemistry Manufacturing & Controls Statistician (Summer 2027)",
       "note": "FIT: listed kz-amgen-cmc-statistician, no close date",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Bioinformatics-_202611-129409": {
       "title": "Genentech 2027 Summer Intern – Translational Safety (Bioinformatics)",
@@ -2255,13 +2255,13 @@
       "title": "Amgen Intern Global Patient Safety (CPMS modeling)",
       "note": "listed: remote, master's eligible, PhD preferred",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Internship-Opportunities-Swiftwater-PA_R2871183": {
       "title": "Sanofi 2027 Summer Internships Swiftwater PA pool",
       "note": "listed low: manufacturing site, pharmacovigilance track, closes 2026-12-11",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine-OMNI_202611-129132-2": {
       "title": "Genentech Translational Medicine OMNI",
@@ -3131,7 +3131,7 @@
       "title": "Amgen Grad Intern - Clinical Science, Late Stage Oncology (Summer 2027)",
       "note": "listed 11-25 after reading body: trial data review, master's eligible, pharmacy preferred",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "status": "listed"
     },
     "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Execution--Operations---Strategy--Summer-2027-_R-259964": {
@@ -4811,7 +4811,7 @@
       "req": "26009344",
       "status": "apply-now",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://careers.medpace.com/jobs/13104": {
       "company": "Medpace",
@@ -5720,7 +5720,7 @@
       "status": "listed",
       "note": "listed 11-25: Power BI/SQL reporting, master's eligible, Cincinnati",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/AUS-Remote/Intern_25113628": {
       "company": "Syneos Health",
@@ -5736,7 +5736,7 @@
       "status": "listed",
       "note": "remote, MS/PhD stats, SAS or R; posted 11-09",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608952": {
       "company": "BMS",
@@ -5744,7 +5744,7 @@
       "status": "listed",
       "note": "MS ok, closes 12-31",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608944": {
       "company": "BMS",
@@ -5949,10 +5949,10 @@
     "https://dnli.wd1.myworkdayjobs.com/Internships/job/South-San-Francisco/Intern--Regulatory-Affairs-CMC-Data-Digital_R-1750": {
       "company": "Denali",
       "title": "Intern, Regulatory Affairs CMC Data/Digital R-1750",
-      "status": "listed",
-      "note": "grad degree incl stats/DS/public health; $30/hr MS; posted 11-25",
+      "status": "closed",
+      "note": "gone 12-08 (404), unsent",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://dnli.wd1.myworkdayjobs.com/Internships/job/South-San-Francisco/Intern--Global-Business-Insights---Operations_R-1755": {
       "company": "Denali",
@@ -6840,7 +6840,7 @@
       "status": "apply-now",
       "note": "kz-genentech-clin-pharm-obesity-combo",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://jobs.unchealthcare.org/jobs/18508344-grad-student-strategy-analytics": {
       "company": "UNC Health",
@@ -6848,7 +6848,7 @@
       "status": "apply-now",
       "note": "kz-unchealth-strategy-analytics",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://jobs.unchealthcare.org/jobs/18508345-grad-student-unified-quality-medical-center-ses": {
       "company": "UNC Health",
@@ -6856,7 +6856,7 @@
       "status": "apply-now",
       "note": "kz-unchealth-unified-quality",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Analytical-Sciences-Swiftwater-PA_R2865057": {
       "company": "Sanofi",
@@ -7489,6 +7489,565 @@
       "note": "AIP administrative seat; legal employer State",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
+    },
+    "https://www.manatt.com/careers/current-opportunities/gh/4388707009?gh_jid=4388707009": {
+      "id": "kz-manatt-summer-consultant",
+      "title": "Manatt Health: Summer Consultant",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "open"
+    },
+    "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1": {
+      "id": "kz-vertex-stat-programming",
+      "title": "Vertex: Statistical Programming Intern",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "open"
+    },
+    "https://stattrak.amstat.org/2026/11/06/2027-internships/": {
+      "id": "kz-kaplan-life-expectancy",
+      "title": "Kaplan Life Care Planning: Statistics Intern",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "open"
+    },
+    "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Bogot-Bogota-Colombia/Intern-Tech-User-Support_R82612-2": {
+      "company": "Medtronic",
+      "title": "Intern Tech User Support",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Chia-Bogota-Colombia/Intern--Undergrad--Tech-_R83258": {
+      "company": "Medtronic",
+      "title": "Intern: Undergrad (Tech)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Bangalore-India/Apprentice---Design-Control_R-2026-51179": {
+      "company": "Alcon",
+      "title": "Apprentice - Design Control",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/Associate--Facilities-Engineering-Technical-Support_R-2026-51069-1": {
+      "company": "Alcon",
+      "title": "Campus Facilities Licensed Electrician",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Graduate-Intern-Computational-Biology--Summer-2027-_R-263478": {
+      "company": "Amgen",
+      "title": "Graduate Intern Computational Biology (Summer 2027)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/San-Diego---CA---US/Undergraduate-Intern--Computational-Sciences_R1609307": {
+      "company": "Bristol Myers Squibb",
+      "title": "Undergraduate Intern, Computational Sciences",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Bothell---WA---US/MSAT-Process-Support-Summer-Intern_R1609271": {
+      "company": "Bristol Myers Squibb",
+      "title": "MSAT Process Support Summer Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Multi-Omic-Spatial-Profiling-Intern_R1609304": {
+      "company": "Bristol Myers Squibb",
+      "title": "Multi-Omic Spatial Profiling Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Summer-Intern--Computational-Genomics---Bioinformatics_R1609292": {
+      "company": "Bristol Myers Squibb",
+      "title": "Summer Intern, Computational Genomics & Bioinformatics",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/San-Diego---CA---US/Agentic-AI---Knowledge-Graphs-Intern_R1609333": {
+      "company": "Bristol Myers Squibb",
+      "title": "Agentic AI & Knowledge Graphs Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Translational-Biomarker-Informatics-Intern--Neuroscience-_R1609330": {
+      "company": "Bristol Myers Squibb",
+      "title": "Translational Biomarker Informatics Intern (Neuroscience)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303": {
+      "company": "Bristol Myers Squibb",
+      "title": "Summer Intern, Data Science – Pharmacometric Programming",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Computational-Sciences-Intern--Protein-Ligand-Energetics_R1609332": {
+      "company": "Bristol Myers Squibb",
+      "title": "Computational Sciences Intern: Protein-Ligand Energetics",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336": {
+      "company": "Bristol Myers Squibb",
+      "title": "Agentic AI & Enterprise Workflow Automation Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297": {
+      "company": "Bristol Myers Squibb",
+      "title": "Deep Learning & Foundation Models for Drug Discovery Intern (PhD)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Seattle-400-Dexter---WA---US/Summer-Intern---AI-for-Single-Cell---Spatial-Genomics-in-Neurodegeneration_R1609308": {
+      "company": "Bristol Myers Squibb",
+      "title": "Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--iPSC-Derived-Neuronal-Models--Translational-Development-_R1609329": {
+      "company": "Bristol Myers Squibb",
+      "title": "Summer Intern, iPSC-Derived Neuronal Models (Translational Development)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Summer-Intern--Computational-Genetics-of-RNA-Binding-Proteins---Splicing_R1609295": {
+      "company": "Bristol Myers Squibb",
+      "title": "Summer Intern, Computational Genetics of RNA-Binding Proteins & Splicing",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Summer-Intern--Pancreatic-Cancer-Translational-Multi-Omics_R1609296": {
+      "company": "Bristol Myers Squibb",
+      "title": "Summer Intern, Pancreatic Cancer Translational Multi-Omics",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Spring-or-Fall-Co-op--Translational-Biomarker-Discovery--Neuroscience-_R1609338": {
+      "company": "Bristol Myers Squibb",
+      "title": "Spring or Fall Co-op, Translational Biomarker Discovery (Neuroscience)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Undergraduate-Intern--Computational-Sciences--Antibody-Antigen-Structure-Modeling_R1609301": {
+      "company": "Bristol Myers Squibb",
+      "title": "Undergraduate Intern, Computational Sciences: Antibody-Antigen Structure Modeling",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Discovery-Immunology-Co-op_R1609311": {
+      "company": "Bristol Myers Squibb",
+      "title": "Discovery Immunology Co-op",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/San-Diego---CA---US/Quantitative-Biology-Intern--Target-Discovery---Combination-Assessment_R1609334": {
+      "company": "Bristol Myers Squibb",
+      "title": "Quantitative Biology Intern: Target Discovery & Combination Assessment",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Neuroscience-Co-op--Assay-Development--Microfluidics-_R1609337": {
+      "company": "Bristol Myers Squibb",
+      "title": "Neuroscience Co-op: Assay Development (Microfluidics)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Undergraduate-Intern--CNS-Relevance-of-Blood-Based-Epigenetic-Biomarkers_R1609331": {
+      "company": "Bristol Myers Squibb",
+      "title": "Undergraduate Intern: CNS Relevance of Blood-Based Epigenetic Biomarkers",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335": {
+      "company": "Bristol Myers Squibb",
+      "title": "Spatial Omics Data Platform & AI Agents Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Colombia---Bogota/INTERN_31169341": {
+      "company": "Abbott",
+      "title": "INTERN",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Clonmel/Internship-Engineering_31168747": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Clonmel/Internship-Engineering_31168776": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Clonmel/Internship-Engineering_31168775": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Clonmel/Internship-Engineering_31168752": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Cootehill/Internship-Engineering_31168756": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Cootehill/Internship-Engineering_31168757": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Cootehill/Internship-Engineering_31168758": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Cootehill/Internship-Science_31168764": {
+      "company": "Abbott",
+      "title": "Internship Science",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Cootehill/Internship-Science_31168762": {
+      "company": "Abbott",
+      "title": "Internship Science",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Donegal-Town/Internship-Engineering_31168841": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Cootehill/Internship-Science_31168751": {
+      "company": "Abbott",
+      "title": "Internship Science",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Finisklin/Internship-Science_31168860": {
+      "company": "Abbott",
+      "title": "Internship Science",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Cootehill/Internship-Science_31168760": {
+      "company": "Abbott",
+      "title": "Internship Science",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Donegal-Town/Internship-Statistician_31168845": {
+      "company": "Abbott",
+      "title": "Internship Statistician",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Cootehill/Internship-Engineering_31168755": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Longford/Internship-Science_31168737": {
+      "company": "Abbott",
+      "title": "Internship Science",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Finisklin/Internship-Science_31168766": {
+      "company": "Abbott",
+      "title": "Internship Science",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Finisklin/Internship-Engineering_31168864": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Longford/Internship-Science_31168750": {
+      "company": "Abbott",
+      "title": "Internship Science",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Finisklin/Internship-Science_31168854": {
+      "company": "Abbott",
+      "title": "Internship Science",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Finisklin/Internship-Engineering_31168850": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Finisklin/Internship-Engineering_31168851": {
+      "company": "Abbott",
+      "title": "Internship Engineering",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Finisklin/Internship-Science_31168861": {
+      "company": "Abbott",
+      "title": "Internship Science",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Finisklin/Internship-Supply-Chain_31168765": {
+      "company": "Abbott",
+      "title": "Internship Supply Chain",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/Ireland---Cootehill/Internship-Supply-Chain_31168761": {
+      "company": "Abbott",
+      "title": "Internship Supply Chain",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414-1": {
+      "company": "Vertex",
+      "title": "Summer 2027 Intern, Clinical Monitoring",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Biometrics---Real-World-Evidence_REQ-31412": {
+      "company": "Vertex",
+      "title": "Summer 2027 Intern, Biometrics & Real World Evidence",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://careers.abbvie.com/en/job/2027-customer-solutions-specialist-css-intern-in-mettawa-il-jid-36767": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 Customer Solutions Specialist (CSS) Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://careers.abbvie.com/en/job/2027-rdqa-external-partner-oversight-intern-in-north-chicago-il-jid-36760": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 RDQA External Partner Oversight Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://careers.abbvie.com/en/job/2027-safety-pharmacology-neurobehavioral-intern-masters-in-north-chicago-il-jid-36758": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 Safety Pharmacology Neurobehavioral Intern (Masters)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://careers.abbvie.com/en/job/2027-r-and-d-process-engineering-intern-phd-in-north-chicago-il-jid-36764": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 R&D Process Engineering Intern (PhD)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://careers.abbvie.com/en/job/2027-human-factors-center-of-excellence-intern-in-north-chicago-il-jid-36749": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 Human Factors Center of Excellence Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://careers.abbvie.com/en/job/2027-drug-product-design-and-development-intern-phd-in-north-chicago-il-jid-36742": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 Drug Product Design and Development Intern (PhD)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://careers.abbvie.com/en/job/2027-investigative-toxicology-complex-in-vitro-models-intern-phd-in-north-chicago-il-jid-36754": {
+      "company": "AbbVie / Allergan",
+      "title": "2027 Investigative Toxicology Complex In Vitro Models Intern (PhD)",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22640": {
+      "company": "Cedars-Sinai",
+      "title": "Research Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22641": {
+      "company": "Cedars-Sinai",
+      "title": "Research Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22644": {
+      "company": "Cedars-Sinai",
+      "title": "Research Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://jobs.mayoclinic.org/job/rochester/htm-intern/33647/104308968064": {
+      "company": "Mayo Clinic Arizona",
+      "title": "HTM - Intern",
+      "status": "not-a-fit",
+      "note": "checked 12-08 (overseas, lab, undergrad, PhD, software or omics)",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Intern-Analytical-Development-Bioassay-and-Impurities-Framingham-MA_R2866252": {
+      "title": "Sanofi Bioassay intern (lab)",
+      "status": "not-a-fit",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-US-Coop-Analytical-Chemistry-AI-in-NMR-Cambridge_R2865706": {
+      "title": "Sanofi NMR co-op (chemistry)",
+      "status": "not-a-fit",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
+    },
+    "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---Pennsylvania---Philadelphia/MBA-Summer-Internship--Finance--US--2027_447206": {
+      "title": "GSK MBA finance intern",
+      "status": "not-a-fit",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
     }
   },
   "people": {
@@ -10436,12 +10995,66 @@
       "result": "dates in a Google Doc only; not used",
       "status": "open",
       "last_run": "2026-12-07"
+    },
+    "apps-store-1208": {
+      "query": "GET /api/apps",
+      "result": "Sanofi Cambridge ticked 12-07; Dexcom Biostatistician Intern II hand row to interview (YUPRO Placement call)",
+      "status": "open",
+      "last_run": "2026-12-08"
+    },
+    "yupro-legit-1208": {
+      "query": "web search YUPRO recruiting; yupro.com; learnworkecosystemlibrary",
+      "result": "real staffing PBC (Year Up affiliate, 2014); Dexcom link unconfirmed; Dexcom board has no biostat intern",
+      "status": "answered",
+      "last_run": "2026-12-08"
+    },
+    "liveness-1208": {
+      "query": "live.py on 12-07 kenzie.json",
+      "result": "28/31 live; Highmark J288013 and Denali R-1750 gone; Sanofi Cambridge sent",
+      "status": "open",
+      "last_run": "2026-12-08"
+    },
+    "sweep-1208": {
+      "query": "sweep_boards.py --who Z",
+      "result": "63 ok, 4 blocked, 528 intern rows, 66 new, 1 fit (Vertex SP REQ-31411); Regeneron zero rows",
+      "status": "open",
+      "last_run": "2026-12-08"
+    },
+    "gsk-sanofi-unc-1208": {
+      "query": "GSK/Sanofi Workday intern + 2027 summer; UNC Health browser; UNC-CH peopleadmin",
+      "result": "no new fit; Sanofi lab seats; GSK MBA finance only; UNC Health same two seats",
+      "status": "open",
+      "last_run": "2026-12-08"
+    },
+    "national-lumanity-hmh-tandem-1208": {
+      "query": "Lumanity iCIMS, Hackensack Meridian (browser), Tandem wd12",
+      "result": "none",
+      "status": "open",
+      "last_run": "2026-12-08"
+    },
+    "explore-oscar-1208": {
+      "query": "Oscar Health Greenhouse oscar",
+      "result": "M&A and SWE interns only",
+      "status": "open",
+      "last_run": "2026-12-08"
+    },
+    "blocked-boards-1208": {
+      "query": "browser on sweep BLOCKED rows + St. Jude",
+      "result": "St. Jude same dates; Xencor same 2; CHLA no intern; Denali via Workday; TGen not retried",
+      "status": "open",
+      "last_run": "2026-12-08"
+    },
+    "vertex-bms-amgen-new-1208": {
+      "query": "read bodies of new Vertex, BMS, Amgen, Cedars rows",
+      "result": "Vertex SP fits; Vertex RWE PhD; BMS PMx programming is web SWE; Amgen comp bio genomics",
+      "status": "answered",
+      "last_run": "2026-12-08"
     }
   },
   "total": {
-    "postings": 1010,
+    "postings": 1097,
     "people": 5,
     "news": 0,
-    "searches": 438
+    "searches": 455
   }
 }
