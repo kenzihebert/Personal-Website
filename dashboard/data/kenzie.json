@@ -1,13 +1,8 @@
 {
  "title": "Your search",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "generatedBy": "nightly research",
  "deadlines": [
-  {
-   "date": "2026-12-12",
-   "label": "Merck Quantitative Pharmacology & Pharmacometrics intern: posted close date (Rahway, New Jersey)",
-   "status": "warning"
-  },
   {
    "date": "2026-12-17",
    "label": "Genentech Clinical Pharmacology intern, obesity combination modeling, closes (South San Francisco)",
@@ -105,30 +100,30 @@
    "items": [
     {
      "id": "kz-start-diagnosis",
-     "title": "Three interviews; Merck closes Saturday",
+     "title": "Three interviews, then five applications",
      "tags": [
       {
        "label": "Three interviews",
        "status": "critical"
       },
       {
-       "label": "Closes Dec 12",
+       "label": "Five to send",
        "status": "warning"
       }
      ],
-     "detail": "**J&J Statistics & Decision Sciences:** your note says J&J sent an on-demand video interview. Record it inside the window in their email. Mackenzie Mueller (Contacts card) held this exact intern seat in 2025, so a short message asking what the interview covered is worth sending first. Have two-minute answers ready on the breast-cancer recurrence model (XGBoost, AUC 0.75, Brier 0.07, the R Shiny app) and the influenza SARIMA capstone, each ending on how you would apply it to trial data in R. **Kite:** final round from your note, offers by mid-December; put the outcome in Kite's note on this page. **Dexcom:** recruiter call through YUPRO Placement; ask for the Dexcom requisition number and who would employ and pay you. Never pay a fee, and keep your Social Security and bank details back until you hold a written offer.\n\n**Your numbers:** 31 sent: 20 waiting, 3 interviews (Kite, J&J, Dexcom), 8 rejected. Sent in the last 7 days: 1 (December 7); in the last 14 days: 2. Open rows not yet sent: 36. Closing by January 10 and not sent: 11. Oldest unsent row: Boston Scientific Graduate Clinical Insights, listed since October 23.\n\n**What it is costing:** all three interviews come from September and October sends, so a December send is a February interview. Since last night two rows came down unsent: Kaiser's Clinical Consulting Master's seat was up one day, and Sanofi's Swiftwater pool closed today. Merck's pharmacometrics seat closes Saturday; it is the only Merck seat on this page.\n\n**One small change:** send Merck before you start interview prep, using the December 1 Genentech Clinical Pharmacology letter with the company changed. [Merck posting](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Quantitative-Pharmacology---Pharmacometrics---Intern_R412399)"
+     "detail": "**Interviews first.** **J&J Statistics & Decision Sciences:** if the on-demand video is not recorded yet, do it inside the window in their email. Mackenzie Mueller (Contacts card) lists this intern role for summer 2025; a short message asking what the interview covered is worth sending. **Kite:** your note says offers come by mid-December, so watch your email and put the outcome in Kite's note. **Dexcom:** on the YUPRO call, ask for the Dexcom requisition number and who would employ and pay you. Never pay a fee, and hold back your Social Security and bank details until you have a written offer.\n\n**Your numbers:** 31 sent: 20 waiting, 3 interviews, 8 rejected. Sent in the last 7 days: 1 (December 7); in the last 14: 2. By month: 5 in September, 13 in October, 11 in November, 2 so far in December. Open rows not marked sent: 34. Closing by January 11: 10. Oldest: Boston Scientific Graduate Clinical Insights, listed since October 23.\n\n**What the numbers say:** this page is too long to act on. 27 of the 34 rows have sat here a week or more. At your recent pace of about one a week, you would send four or five by January 15. Your replies also show where to spend them: all four of your interviews (Kite, J&J, Dexcom, Analysis Group) came from trial, device or health economics seats, and the three health plans (Centene, Blue Cross Blue Shield of Michigan, Highmark) all said no. That is a small sample, but it is the best guide you have.\n\n**One small change:** until January 15, work from these five and treat the other 29 rows as optional.\n\n1. [BioMarin Clinical Science](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV): remote, no close date shown, so send it first\n2. [Genentech Clinical Pharmacology, obesity](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711): December 17\n3. [St. Jude Biostatistics and Data Science](https://www.applyweb.com/forms/STJUDEBI): December 18\n4. [AstraZeneca Statistics](https://astrazeneca.eightfold.ai/careers/job/563877691872138): January 14\n5. [Vertex Statistical Programming](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1): January 15, rolling review"
     },
     {
      "id": "kz-start-this-week",
-     "title": "The next three weeks",
+     "title": "This week, and the dates after it",
      "tags": [],
-     "detail": "**By Saturday, December 12:** Merck pharmacometrics (above). **By Thursday, December 17:** Genentech Clinical Pharmacology, obesity combination modeling [Genentech](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711). **By Friday, December 18:** St. Jude Biostatistics and Data Science (Memphis) [St. Jude](https://www.applyweb.com/forms/STJUDEBI); the cover letter names a faculty mentor, and Subodh Selukar (survival analysis, trial methods) is the closest match to your work.\n\n**By Thursday, December 24:** Genentech Perturb-seq & Statistical Modeling, only if you want single-cell genomics work. **By Thursday, December 31:** BMS Clinical Pharmacology & Pharmacometrics, Henry Ford Health Division of Biostatistics (Detroit), Manatt Health Summer Consultant, and Kaplan Life Care Planning (by email). **By Saturday, January 2:** NewYork-Presbyterian Graduate Internship, which now shows an end date.\n\n**New tonight and the closest match on this page:** BioMarin Clinical Science, a remote mixed-effects modeling project on trial data, open to a master's student with data analysis experience. No date shown, so send it this week. [BioMarin](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV)\n\n**No date shown, if not sent yet:** [Emmes Biostatistics](https://careers.emmes.com/jobs/4347?lang=en-us), [Cigna Health & Clinical Outcomes Research](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Health-and-Clinical-Outcomes-Research-Intern--Master-s-PhD-Students-_26009344) and the new [Blue Cross Blue Shield of Massachusetts health data analytics seat](https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112). Undated rows can come down any night; Kaiser's did.\n\n**Later:** UNC Health Strategy Analytics and Unified Quality (January 5; you have a personal contact at UNC who can pass your resume along); AstraZeneca Statistics Summer Intern (Gaithersburg, until January 14); Vertex Statistical Programming and Vertex Clinical Pharmacology (Boston, both until January 15, rolling review); GEMS (New York, until January 25); Ferguson RISE (Los Angeles site, until January 31; also needs both transcripts); Jefferson Biostatistics & Bioinformatics (Philadelphia, until February 15). GSK's US board still shows no statistics or data summer seat; your GSK contact can pass your resume to recruiters now.\n\n**Records:** your 31 sent applications and all three interviews live in this page's own store; the hand-kept record file still lists none of them. If you want them kept there too, ask for them to be copied over."
+     "detail": "**By Thursday, December 17:** Genentech. You sent a Genentech Clinical Pharmacology application on December 1, so start from that letter. **By Friday, December 18:** St. Jude. The cover letter has to name a faculty mentor; Subodh Selukar (survival analysis, trial methods) is the closest match to your work. The form needs an ApplyWeb account, so set that up before the last day.\n\n**If you have time for a sixth:** Henry Ford Health Division of Biostatistics, by December 31. It uses the same form you filled in on October 14. [Henry Ford form](https://redcap.hfhs.org/redcap/surveys/?s=AX83M7JKYHH7A8TJ)\n\n**Other dates, all optional:** Genentech Perturb-seq (December 24, genomics); BMS Pharmacometrics, Manatt Health and Kaplan (December 31); NewYork-Presbyterian (January 2); UNC Health, two seats (January 5; you have a personal contact at UNC who can pass your resume along); Vertex Clinical Pharmacology (January 15); GEMS (January 25); Ferguson RISE (January 31); Jefferson (February 15).\n\n**Your contacts:** GSK's US board still has no statistics or data summer seat; your GSK contact can pass your resume to recruiters now. Sanofi posted no new seat that fits.\n\n**Records:** your 31 applications and three interviews are saved in this page's own store. The hand-kept record file still lists none of them; if you want them there too, ask for them to be copied over."
     },
     {
      "id": "kz-start-how-hiring-works",
      "title": "How this field hires a master's student",
      "tags": [],
-     "detail": "Big pharma posts statistics seats from September to January, and many of its methods seats ask for a PhD; the master's openings are in programming, pharmacometrics, clinical data and real-world evidence. December brings short second-wave postings (this week: Merck, Vertex, BioMarin, and a Genentech batch on December 10 that is almost all PhD-only). CROs hire master's statisticians at volume but later, in spring. Hospital systems and research institutes (St. Jude, Jefferson, Kaiser) run their own calendars into February and March."
+     "detail": "Big pharma posts statistics seats from September to January, and many of its methods seats ask for a PhD. The master's openings are in programming, pharmacometrics, clinical data and real-world evidence. December brings a second wave, but much of it is closed to you: Genentech's latest AI seats and Vertex's Biostatistics and Real World Evidence seats all ask for PhD students. CROs hire master's statisticians at volume but later, in spring. Southern California device companies run their own cycles; Edwards' other tracks ran January to April last year. Hospital systems and research institutes run their own calendars into February and March."
     }
    ]
   },
@@ -137,56 +132,8 @@
    "title": "Open now",
    "layout": "table",
    "checkable": true,
-   "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. Every row was re-checked on December 11: Kaiser's Clinical Consulting Master's seat came down after one day and Sanofi's Swiftwater pool closed, both unsent; NewYork-Presbyterian now shows a January 2 close. Four new rows tonight (BioMarin Clinical Science, Blue Cross Blue Shield of Massachusetts, Northwell Health, Genentech Perturb-seq). Ranked by fit with trials, devices and health analytics, then by close date. Location does not affect the order; it shows in its own column. Genomics rows sit last.",
+   "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. Every row was re-checked on December 12. Two came down: Merck's pharmacometrics seat closed and Fortrea's AIML seat is marked filled. No new posting fit tonight. The first five rows are the ones to send first; after that the order is fit with trials, devices and health analytics, then close date. Location does not affect the order. Genomics rows sit last.",
    "items": [
-    {
-     "id": "kz-manatt-summer-consultant",
-     "title": "Manatt Health: Summer Consultant",
-     "location": "Boston, Chicago, New York, San Francisco or Washington, DC",
-     "tags": [
-      {
-       "label": "Health consulting",
-       "status": "good"
-      },
-      {
-       "label": "Closes Dec 31",
-       "status": "warning"
-      }
-     ],
-     "detail": "You asked for this one. A paid ten-week summer consulting program at Manatt Health, a firm that pairs health care consultants and lawyers. Clients are state Medicaid agencies, health plans, health systems and pharma; the work is strategy and policy, including *health care data and data strategy* and pharma market access, with research, quantitative analysis and slides. It is built for graduate students finishing in *winter 2027/spring 2028*, which matches your May 2028 date, and it names public health programs. It is a pathway to a full-time consultant role.\n\n**Pay:** $2,500 to $3,076 a week. **Apply by December 31**; interviews start in January. Lead with your modeling and data work, since the posting asks for complex data analysis and financial models. [Apply](https://www.manatt.com/careers/current-opportunities/gh/4388707009?gh_jid=4388707009)"
-    },
-    {
-     "id": "kz-henryford-biostat",
-     "title": "Henry Ford Health: Division of Biostatistics Intern",
-     "location": "Detroit, Michigan (at least 3 days a week on site)",
-     "tags": [
-      {
-       "label": "Biostatistics, hospital research",
-       "status": "critical"
-      },
-      {
-       "label": "Closes Dec 31",
-       "status": "warning"
-      }
-     ],
-     "detail": "A paid summer research internship in the Division of Biostatistics, written for students *currently pursuing a graduate-level degree in statistics, biostatistics, or a closely related field*, with *proficiency in SAS or R*, so your R is enough. The work: statistical analysis plans, sample size calculations, data cleaning, analysis, visualization and reports, with a named mentor and a presentation at the end. **Dates:** applications *accepted through December 31, 2026*; interviews in January; interns chosen by February 13, 2027; 12 weeks, May to August 2027, 40 hours a week. **Pay:** $18 an hour. It is the same Public Health Sciences form you used for the Cancer Epidemiology seat on October 14 (cover letter, resume, transcripts; put Statistics and Analysis first in the priority grid). [Apply](https://redcap.hfhs.org/redcap/surveys/?s=AX83M7JKYHH7A8TJ)"
-    },
-    {
-     "id": "kz-merck-qp2-pharmacometrics",
-     "title": "Merck: Quantitative Pharmacology & Pharmacometrics Intern",
-     "location": "Rahway, New Jersey; also Boston, Massachusetts, or West Point, Pennsylvania",
-     "tags": [
-      {
-       "label": "Pharmacometrics, trials",
-       "status": "critical"
-      },
-      {
-       "label": "Closes Dec 12",
-       "status": "warning"
-      }
-     ],
-     "detail": "New tonight, posted December 9 with a December 12 close, so it is a three-day window (the posting says it may close early or stay open longer). Merck's QP2 group does PK/PD modeling and simulation from preclinical work through late-stage trials; projects include population PK and exposure-response, *Interactive visualizations for modeling & simulation*, and *Machine learning and data science applications in clinical pharmacology*. Requires current enrollment in *a PhD or MS degree program* in fields that include Statistics, and 10 to 12 full-time weeks starting May or June 2027. R is the first tool it names; your R Shiny recurrence app fits the visualization project. Same family as the Genentech and BMS clinical pharmacology rows. Req R412399. [Apply](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Quantitative-Pharmacology---Pharmacometrics---Intern_R412399)"
-    },
     {
      "id": "kz-biomarin-clinical-science",
      "title": "BioMarin: Clinical Science Intern (growth trials)",
@@ -205,7 +152,7 @@
        "status": "warning"
       }
      ],
-     "detail": "New tonight. A 10 to 12-week remote summer project in BioMarin's Late Stage Clinical Development team (rare-disease biotech): *build multilevel (mixed-effects) models* on participant-level growth, dosing and lab data from vosoritide trials to find risk factors for overgrowth, working with clinical scientists and biostatisticians, then report and present it. Required: graduate training in biostatistics including *regression and longitudinal data analysis*, hands-on mixed-effects modeling, and R, SAS or Python. Open to a PhD student *or a Masters if have experience with data analysis*, which your Big Data Summer Institute and DESERT Aging Lab work show; time-to-event and risk prediction are listed as desired, which is your recurrence model. Name any mixed-models coursework. $24 to $50 an hour, May or June 2027 start. Req 29247, no close date shown. [Apply](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV)"
+     "detail": "Listed here since December 11. A 10 to 12-week remote summer project in BioMarin's Late Stage Clinical Development team (rare-disease biotech): *build multilevel (mixed-effects) models* on participant-level growth, dosing and lab data from vosoritide trials to find risk factors for overgrowth, working with clinical scientists and biostatisticians, then report and present it. Required: graduate training in biostatistics including *regression and longitudinal data analysis*, hands-on mixed-effects modeling, and R, SAS or Python. Open to a PhD student *or a Masters if have experience with data analysis*, which your Big Data Summer Institute and DESERT Aging Lab work show; time-to-event and risk prediction are listed as desired, which is your recurrence model. Name any mixed-models coursework. $24 to $50 an hour, May or June 2027 start. Req 29247, no close date shown. [Apply](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV)"
     },
     {
      "id": "kz-genentech-clin-pharm-obesity-combo",
@@ -224,40 +171,20 @@
      "detail": "A third Clinical Pharmacology seat, separate from the obesity-trials one you sent on December 1. Curate public trial data on body-weight change, adapt longitudinal models for single anti-obesity drugs, then build and compare models that predict combinations, with simulations across doses. Takes students *pursuing a Master's Degree*; majors include *Statistics*; asks for *Experience with R or Python* and familiarity with *longitudinal modeling concepts*. NONMEM or nlmixr2 is preferred, not required. $52 an hour, 12 weeks. Posted December 3, closes December 17, req 202611-130711. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711)"
     },
     {
-     "id": "kz-bms-pmx-mechanistic",
-     "title": "BMS: Clinical Pharmacology & Pharmacometrics Intern",
-     "location": "Princeton, New Jersey, or Cambridge, Massachusetts",
-     "tags": [
-      {
-       "label": "Pharmacometrics, trials",
-       "status": "critical"
-      },
-      {
-       "label": "Closes Dec 31",
-       "status": "warning"
-      }
-     ],
-     "detail": "Reposted December 7 under a new title, same req and same December 31 close. One posting, two projects, and you are matched to one: **Pharmacometrics** (population PK, exposure-response and PK/PD modeling, machine learning, ODE-based mechanistic models) takes M.S. students in *Data Sciences, Mathematics or Statistics*; **Clinical pharmacology** (literature review, exploratory clinical data analyses, working with the biostatistics team on analysis datasets) takes M.S. students in Statistics among other fields. Modeling tools named include *R, SAS, NONMEM, Monolix*, so your R counts. $24 to $45 an hour; no visa sponsorship. It sits beside the Genentech Clinical Pharmacology row: same skills, later date. Closes December 31, req R1608952. [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608952)"
-    },
-    {
-     "id": "kz-amgen-patient-safety-modeling",
-     "title": "Amgen: Intern, Global Patient Safety (modeling)",
-     "location": "Remote (US)",
+     "id": "kz-stjude-biostat-ds",
+     "title": "St. Jude: Biostatistics and Data Science Intern",
+     "location": "Memphis, Tennessee (on site)",
      "tags": [
       {
        "label": "Biostatistics, trials",
-       "status": "serious"
+       "status": "critical"
       },
       {
-       "label": "Remote",
-       "status": "good"
-      },
-      {
-       "label": "Close date not shown",
+       "label": "Apply by Dec 18",
        "status": "warning"
       }
      ],
-     "detail": "Work with Clinical Pharmacology Modeling and Simulation to *characterize clinical trial data* with statistical, pharmacometric or machine learning models, then write it up and present it. Open to a *Master's program for a Master's internship* once your first year is done, which it will be. A PhD is preferred, and so are mixed-effects and ODE modeling and NONMEM; your R and Python count, so name any mixed-models coursework. Ranks below Genentech Clinical Pharmacology for the same pharmacometrics gap. $35.34 to $41.20 an hour. Posted November 18, no deadline (Amgen reviews on a rolling basis), req R-260517. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/INTERN-Global-Patient-Safety--Summer-2027-_R-260517)"
+     "detail": "St. Jude Children's Research Hospital (private nonprofit), Department of Biostatistics and Office of Data Science. You are matched to one faculty mentor for a project in real-world data analysis, software or methods. Requires enrollment in *an accredited college/university graduate program* and a 3.0 GPA, so your degree qualifies. Listed mentors include Subodh Selukar (survival analysis, clinical trials methods), Sadie Mirzaei (survival analysis in a large observational study) and Haitao Pan (trial methods, causal inference). Full time May 24 to July 30, 2027, with a stipend; housing and travel are on you unless extra support is available. Your cover letter must say how this fits your goals and name the faculty who share your interests. Rolling review; *strongly encourage submitting before December 18, 2026*, and applications after January 4 are unlikely to be read. The page does not mention full-time conversion. [Program page](https://www.stjude.org/education-training/professional-development/internships/biostatistics.html) [Apply](https://www.applyweb.com/forms/STJUDEBI)"
     },
     {
      "id": "kz-astrazeneca-stats-summer",
@@ -292,6 +219,38 @@
      "detail": "You work with statistical programmers and biostatisticians on AI tools for clinical trials: an automated clinical study report QC agent, an R app that builds tables and listings, and dummy analysis datasets from the analysis plan. Takes students *Currently enrolled in a Master degree in* statistics or biostatistics; the role pairs LLM tools with *R-based analytics tools (shiny app)*, so your R Shiny app is the lead line. Python and NLP are preferred, not required. $33 to $50 an hour, 11 weeks, May to August 2027. Rolling review; interviews January to April. Posted December 7, closes January 15, req REQ-31411. [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1)"
     },
     {
+     "id": "kz-henryford-biostat",
+     "title": "Henry Ford Health: Division of Biostatistics Intern",
+     "location": "Detroit, Michigan (at least 3 days a week on site)",
+     "tags": [
+      {
+       "label": "Biostatistics, hospital research",
+       "status": "critical"
+      },
+      {
+       "label": "Closes Dec 31",
+       "status": "warning"
+      }
+     ],
+     "detail": "A paid summer research internship in the Division of Biostatistics, written for students *currently pursuing a graduate-level degree in statistics, biostatistics, or a closely related field*, with *proficiency in SAS or R*, so your R is enough. The work: statistical analysis plans, sample size calculations, data cleaning, analysis, visualization and reports, with a named mentor and a presentation at the end. **Dates:** applications *accepted through December 31, 2026*; interviews in January; interns chosen by February 13, 2027; 12 weeks, May to August 2027, 40 hours a week. **Pay:** $18 an hour. It is the same Public Health Sciences form you used for the Cancer Epidemiology seat on October 14 (cover letter, resume, transcripts; put Statistics and Analysis first in the priority grid). [Apply](https://redcap.hfhs.org/redcap/surveys/?s=AX83M7JKYHH7A8TJ)"
+    },
+    {
+     "id": "kz-bms-pmx-mechanistic",
+     "title": "BMS: Clinical Pharmacology & Pharmacometrics Intern",
+     "location": "Princeton, New Jersey, or Cambridge, Massachusetts",
+     "tags": [
+      {
+       "label": "Pharmacometrics, trials",
+       "status": "critical"
+      },
+      {
+       "label": "Closes Dec 31",
+       "status": "warning"
+      }
+     ],
+     "detail": "Reposted December 7 under a new title, same req and same December 31 close. One posting, two projects, and you are matched to one: **Pharmacometrics** (population PK, exposure-response and PK/PD modeling, machine learning, ODE-based mechanistic models) takes M.S. students in *Data Sciences, Mathematics or Statistics*; **Clinical pharmacology** (literature review, exploratory clinical data analyses, working with the biostatistics team on analysis datasets) takes M.S. students in Statistics among other fields. Modeling tools named include *R, SAS, NONMEM, Monolix*, so your R counts. $24 to $45 an hour; no visa sponsorship. It sits beside the Genentech Clinical Pharmacology row: same skills, later date. Closes December 31, req R1608952. [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608952)"
+    },
+    {
      "id": "kz-vertex-clin-pharm-pmx",
      "title": "Vertex: Clinical Pharmacology/Pharmacometrics Intern",
      "location": "Boston, Massachusetts",
@@ -305,7 +264,7 @@
        "status": "good"
       }
      ],
-     "detail": "New tonight. 11 weeks, May to August 2027, with Vertex's clinical pharmacologists and pharmacometricians: help design clinical studies, *Conduct analyses of clinical trial data*, and automate a pharmacometrics workflow or improve an existing model. Requires a finished bachelor's and *current enrollment in an MS or PhD program* in fields that include statistics and mathematics; tools named are *R, MATLAB, or Python*, plus NONMEM or Monolix, so your R and Python meet it. No visa sponsorship. Deadline January 15 with rolling review, so earlier is better. It sits beside the Vertex Statistical Programming row. Req REQ-31404. [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404-1)"
+     "detail": "11 weeks, May to August 2027, with Vertex's clinical pharmacologists and pharmacometricians: help design clinical studies, *Conduct analyses of clinical trial data*, and automate a pharmacometrics workflow or improve an existing model. Requires a finished bachelor's and *current enrollment in an MS or PhD program* in fields that include statistics and mathematics; tools named are *R, MATLAB, or Python*, plus NONMEM or Monolix, so your R and Python meet it. No visa sponsorship. Deadline January 15 with rolling review, so earlier is better. It sits beside the Vertex Statistical Programming row. Req REQ-31404. [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404-1)"
     },
     {
      "id": "kz-emmes-biostat",
@@ -328,38 +287,6 @@
      "detail": "Work beside biostatisticians on clinical research projects at a CRO: sample size and study design review, statistical analysis, summary reports and visualizations, QC of other statisticians' output, and analysis data sets. Open to a *currently enrolled Masters/PhD student in statistics or biostatistics* with *familiarity with SAS or R*, so your R is enough today. The posting names no summer or term and no pay; ask when you apply. Posted November 9, req 4347. [Apply](https://careers.emmes.com/jobs/4347?lang=en-us)"
     },
     {
-     "id": "kz-stjude-biostat-ds",
-     "title": "St. Jude: Biostatistics and Data Science Intern",
-     "location": "Memphis, Tennessee (on site)",
-     "tags": [
-      {
-       "label": "Biostatistics, trials",
-       "status": "critical"
-      },
-      {
-       "label": "Apply by Dec 18",
-       "status": "warning"
-      }
-     ],
-     "detail": "St. Jude Children's Research Hospital (private nonprofit), Department of Biostatistics and Office of Data Science. You are matched to one faculty mentor for a project in real-world data analysis, software or methods. Requires enrollment in *an accredited college/university graduate program* and a 3.0 GPA, so your degree qualifies. Listed mentors include Subodh Selukar (survival analysis, clinical trials methods), Sadie Mirzaei (survival analysis in a large observational study) and Haitao Pan (trial methods, causal inference). Full time May 24 to July 30, 2027, with a stipend; housing and travel are on you unless extra support is available. Your cover letter must say how this fits your goals and name the faculty who share your interests. Rolling review; *strongly encourage submitting before December 18, 2026*, and applications after January 4 are unlikely to be read. The page does not mention full-time conversion. [Program page](https://www.stjude.org/education-training/professional-development/internships/biostatistics.html) [Apply](https://www.applyweb.com/forms/STJUDEBI)"
-    },
-    {
-     "id": "kz-ferguson-rise-summer",
-     "title": "Ferguson RISE: Summer Graduate Fellowship",
-     "location": "Los Angeles (Olive View-UCLA), one of several placement sites",
-     "tags": [
-      {
-       "label": "Infectious disease research",
-       "status": "good"
-      },
-      {
-       "label": "Closes Jan 31",
-       "status": "warning"
-      }
-     ],
-     "detail": "A mentored summer research fellowship in infectious disease and public health, run by Kennedy Krieger and funded by the CDC. Fellows are placed at partner sites, and *Olive View-UCLA Education & Research Institute* in Los Angeles is one of them, so say that is the site you want. Research areas include wastewater surveillance and advanced molecular detection.\n\n**Eligible:** full-time graduate student in public health or a related program, US citizen, national or permanent resident, 3.0 GPA or higher.\n\n**To apply:** resume, unofficial undergraduate and graduate transcripts (PDFs named *last name_first name_resume*, *_ugtranscript*, *_gradtranscript*), and name, email and phone for at least two faculty references. Line those references up before you start. This is the one open, dated seat in Los Angeles on this page.\n\n**Dates:** applications for the summer program run November 2 to January 31; decisions in March. Orientation is in person the last week of May and the program runs about nine weeks, to late July. Stipend at federal rates; orientation housing is covered. [Program page](https://www.kennedykrieger.org/training/programs/center-for-excellence-in-public-health-leadership/ferguson-rise) [Apply](https://discover.kennedykrieger.org/jfe/form/SV_0GJKQJ1rt0mvjZY)"
-    },
-    {
      "id": "kz-daiichi-r-innovation",
      "title": "Daiichi Sankyo: R Innovation Initiatives Intern",
      "location": "Basking Ridge, New Jersey",
@@ -373,116 +300,6 @@
       }
      ],
      "detail": "Work with Daiichi Sankyo's R core team and statistical programmers: enhance existing R Shiny apps, build an exploratory visualization app for clinical study data, and help generate Clinical Study Report submissions from R Markdown templates. Your R Shiny recurrence app is the same work on trial data. Open to students *currently pursuing Masters or PhD in Biostatistics*; it lists R, R Shiny, Python and AI/ML as required. Summer 2027, about 37.5 hours a week, $17.23 to $58.15 an hour by level. Posted November 6, requisition 2501. [Apply](https://careers.daiichisankyo.com/job/R-Innovation-Initiatives-Intern/2501-en_US)"
-    },
-    {
-     "id": "kz-cvs-grad-ds",
-     "title": "CVS Health: Data Science Graduate Intern",
-     "location": "New York, New York (hybrid, 3 days in office)",
-     "tags": [
-      {
-       "label": "Health analytics",
-       "status": "critical"
-      },
-      {
-       "label": "Close date not shown"
-      }
-     ],
-     "detail": "Predictive models, machine learning and experiments on health care data; focus areas include patient safety and clinical insights, and care management. Requires *Currently pursuing a Master's degree with an expected graduation date between December 2027 and June 2028*, so May 2028 fits, with Biostatistics named as a preferred field. Requires Python or R, SQL, and exposure to A/B testing or causal analysis; scikit-learn is preferred, which you have. May 24 to August 4, 2027, $51.60 an hour, relocation help beyond 50 miles. Posted October 22, req R1081038. [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038)"
-    },
-    {
-     "id": "kz-unchealth-strategy-analytics",
-     "title": "UNC Health: Grad Student, Strategy Analytics",
-     "location": "Morrisville (Raleigh-Durham), on site",
-     "tags": [
-      {
-       "label": "Health analytics",
-       "status": "serious"
-      },
-      {
-       "label": "Closes Jan 5",
-       "status": "good"
-      }
-     ],
-     "detail": "Part of UNC Health's summer Administrative Internship Program: analyze data, write reports and make recommendations in the system's Strategy Analytics team. *Must be currently enrolled in a Master's program*; graduate applicants need two semesters done by May, which you will have. May 17 to August 6, 2027, $22.51 an hour. Employed by NC Health, the system's private subsidiary. One combined PDF: cover letter to the *AIP Selection Committee*, resume and unofficial transcript. Applications close January 5 at 5 pm ET [program page](https://www.uncmedicalcenter.org/uncmc/careers/search-jobs/administrative-internship-program/). You have a personal contact at UNC who can pass your resume along; mention the posting to them when you apply. Job ID 254666. [Apply](https://jobs.unchealthcare.org/jobs/18508344-grad-student-strategy-analytics)"
-    },
-    {
-     "id": "kz-unchealth-unified-quality",
-     "title": "UNC Health: Grad Student, Unified Quality",
-     "location": "Chapel Hill, on site",
-     "tags": [
-      {
-       "label": "Health analytics, quality",
-       "status": "warning"
-      },
-      {
-       "label": "Closes Jan 5",
-       "status": "good"
-      }
-     ],
-     "detail": "Same program and terms as the Strategy Analytics seat, placed in the medical center's quality department: research, data analysis and recommendations to improve care. Master's students only, May 17 to August 6, 2027. A separate cover letter is needed for each posting. Ranked below Strategy Analytics because the posting leans on healthcare administration more than statistics. You have a personal contact at UNC who can pass your resume along; mention the posting to them when you apply. The posting names the State as legal employer, unlike the Strategy Analytics seat. Job ID 254677. [Apply](https://jobs.unchealthcare.org/jobs/18508345-grad-student-unified-quality-medical-center-ses)"
-    },
-    {
-     "id": "kz-nyp-grad-intern",
-     "title": "NewYork-Presbyterian: Summer 2027 Graduate Intern",
-     "location": "New York, New York (on site)",
-     "tags": [
-      {
-       "label": "Health analytics",
-       "status": "warning"
-      },
-      {
-       "label": "Closes Jan 2",
-       "status": "warning"
-      }
-     ],
-     "detail": "A 10-week paid program at NewYork-Presbyterian (private nonprofit academic health system), June 8 to August 13, 2027, $40 an hour. Interns are placed by department; one listed area is *Data Analytics & Business Intelligence* (dashboards, operational reporting, predictive analytics), so ask for that one. It requires *Completion of the first year of a graduate program by the start of the internship*, which you will have; preferred degrees are MPH, MHA, MBA and Business Analytics *or a related discipline*. Most placements are administration and strategy, so it ranks with the UNC Health seats, below the statistics rows. No relocation help. Job ID 00890753. Its Workday posting now shows an end date of January 2, 2027. [Apply](https://careers.nyp.org/us/en/job/00890753/Summer-2027-Graduate-Internship-Program)"
-    },
-    {
-     "id": "kz-northwell-strategic-planning-analytics",
-     "title": "Northwell Health: Strategic Planning and Analytics Intern",
-     "location": "Lake Success, New York (hybrid)",
-     "tags": [
-      {
-       "label": "Health analytics",
-       "status": "warning"
-      },
-      {
-       "label": "Close date not shown",
-       "status": "warning"
-      }
-     ],
-     "detail": "New tonight, posted December 1 by Northwell Health (private nonprofit system, New York). June to August 2027, full time, hybrid, $18 an hour, no housing or travel stipend. The office curates external market data and *analysis and interpret this data to make recommendations*; the posting takes graduate students majoring in Data Science among other fields. It is market strategy work with little statistics, so it ranks with the UNC Health and NewYork-Presbyterian seats. Requisition 201092. [Apply](https://jobs.northwell.edu/job-3/23936991/strategic-planning-and-analytics-intern-lake-success-ny/)"
-    },
-    {
-     "id": "kz-cigna-hcor",
-     "title": "Cigna: Health & Clinical Outcomes Research Intern",
-     "location": "Bloomfield, Connecticut; also Houston, Morris Plains (New Jersey), St. Louis, Raleigh or Charlotte",
-     "tags": [
-      {
-       "label": "Health outcomes research, RWE",
-       "status": "critical"
-      },
-      {
-       "label": "Close date not shown"
-      }
-     ],
-     "detail": "Evernorth Research Institute, the research arm of Cigna and Evernorth: real-world studies on claims data, from study design through statistical analysis to presenting results (past projects include GLP-1 adherence trajectories, Crohn's treatment patterns and ER utilization). Your sequence analysis in R at the DESERT Aging Lab sits close to one past project, a group-based trajectory model of GLP-1 adherence. Open to students *pursuing a Master's or Doctorate in* fields including *epidemiology, biostatistics*; it asks for *Proficiency in R, SPSS or similar*, with SQL and claims data preferred. The hard part is one line: *3+ year of applied healthcare research experience*. Count your DESERT Aging Lab work, the Big Data Summer Institute and the SARIMA capstone, and apply if you can make that case. 40 hours a week, 10 to 12 weeks from May 2027; no visa sponsorship; no pay figure listed. Posted November 5, req 26009344. [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Health-and-Clinical-Outcomes-Research-Intern--Master-s-PhD-Students-_26009344)"
-    },
-    {
-     "id": "kz-bcbsma-health-data-analytics",
-     "title": "BCBS Massachusetts: Health Data Analytics Intern",
-     "location": "Hingham or Boston, Massachusetts (hybrid)",
-     "tags": [
-      {
-       "label": "Health analytics, health plan",
-       "status": "serious"
-      },
-      {
-       "label": "Close date not shown",
-       "status": "warning"
-      }
-     ],
-     "detail": "New tonight, posted December 3 (Blue Cross Blue Shield of Massachusetts is a private nonprofit plan). Summer intern on the Cost, Trend and Reporting team: build a database tool for high-cost members, automated reports and *interactive dashboards, or BI visualizations (using Tableau, Power BI, or Excel)*, and analyze *clinical and financial data to pinpoint cost drivers*. Open to students *pursuing a Bachelor's or Master's degree* in data analytics or *a related quantitative field*; advanced Excel required, SQL and Tableau preferred, so your Tableau and SQL meet it. Claims-data health analytics, ranked with the health-plan rows. Req R09112. [Apply](https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112)"
     },
     {
      "id": "kz-genmab-csp",
@@ -515,6 +332,26 @@
      "detail": "Works with senior biostatisticians on clinical trial design and analysis methods. Requires a *Current student pursuing a PhD or other advanced degree in Statistics, Biostatistics, or a related field* and skills in *at least one of the two programming languages: SAS or R*, so your degree and R both meet it. The work leans toward methodology, which favors PhD students in practice. 10 weeks, June to August 2027. Posted October 23, req R18257. [Apply](https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Biostatistics-Intern_R18257)"
     },
     {
+     "id": "kz-amgen-patient-safety-modeling",
+     "title": "Amgen: Intern, Global Patient Safety (modeling)",
+     "location": "Remote (US)",
+     "tags": [
+      {
+       "label": "Biostatistics, trials",
+       "status": "serious"
+      },
+      {
+       "label": "Remote",
+       "status": "good"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "Work with Clinical Pharmacology Modeling and Simulation to *characterize clinical trial data* with statistical, pharmacometric or machine learning models, then write it up and present it. Open to a *Master's program for a Master's internship* once your first year is done, which it will be. A PhD is preferred, and so are mixed-effects and ODE modeling and NONMEM; your R and Python count, so name any mixed-models coursework. Ranks below Genentech Clinical Pharmacology for the same pharmacometrics gap. $35.34 to $41.20 an hour. Posted November 18, no deadline (Amgen reviews on a rolling basis), req R-260517. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/INTERN-Global-Patient-Safety--Summer-2027-_R-260517)"
+    },
+    {
      "id": "kz-bsc-clinical-insights",
      "title": "Boston Scientific: Graduate Clinical Insights Intern",
      "location": "Maple Grove, Minnesota (hybrid, 3 to 4 days in office)",
@@ -531,24 +368,50 @@
      "detail": "Urology real-world evidence for a device maker: study design on claims and EHR data, ICD-10 and CPT code sets, programming and statistical analysis, working beside Biostatistics. Requires a bachelor's and *current enrollment in a master's or doctoral program in Clinical Informatics, Epidemiology, Data science, or Biostatistics*, graduation between Fall 2027 and Spring 2030 (May 2028 fits), proficiency in R or Python and SQL, up to a year of coursework in retrospective research on claims or EHR data. Salary range listed $43,368 to $73,736; relocation assistance may be available. The posting names no term or close date, so confirm the summer dates before you count on it. Req 635655. [Apply](https://bostonscientific.eightfold.ai/careers/job/563602813700641)"
     },
     {
-     "id": "kz-amgen-clinsci-late-onc",
-     "title": "Amgen: Grad Intern, Clinical Science (oncology)",
-     "location": "Remote (US)",
+     "id": "kz-cigna-hcor",
+     "title": "Cigna: Health & Clinical Outcomes Research Intern",
+     "location": "Bloomfield, Connecticut; also Houston, Morris Plains (New Jersey), St. Louis, Raleigh or Charlotte",
      "tags": [
       {
-       "label": "Clinical research (data), trials",
-       "status": "warning"
+       "label": "Health outcomes research, RWE",
+       "status": "critical"
       },
       {
-       "label": "Remote",
+       "label": "Close date not shown"
+      }
+     ],
+     "detail": "Evernorth Research Institute, the research arm of Cigna and Evernorth: real-world studies on claims data, from study design through statistical analysis to presenting results (past projects include GLP-1 adherence trajectories, Crohn's treatment patterns and ER utilization). Your sequence analysis in R at the DESERT Aging Lab sits close to one past project, a group-based trajectory model of GLP-1 adherence. Open to students *pursuing a Master's or Doctorate in* fields including *epidemiology, biostatistics*; it asks for *Proficiency in R, SPSS or similar*, with SQL and claims data preferred. The hard part is one line: *3+ year of applied healthcare research experience*. Count your DESERT Aging Lab work, the Big Data Summer Institute and the SARIMA capstone, and apply if you can make that case. 40 hours a week, 10 to 12 weeks from May 2027; no visa sponsorship; no pay figure listed. Posted November 5, req 26009344. [Apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Health-and-Clinical-Outcomes-Research-Intern--Master-s-PhD-Students-_26009344)"
+    },
+    {
+     "id": "kz-cvs-grad-ds",
+     "title": "CVS Health: Data Science Graduate Intern",
+     "location": "New York, New York (hybrid, 3 days in office)",
+     "tags": [
+      {
+       "label": "Health analytics",
+       "status": "critical"
+      },
+      {
+       "label": "Close date not shown"
+      }
+     ],
+     "detail": "Predictive models, machine learning and experiments on health care data; focus areas include patient safety and clinical insights, and care management. Requires *Currently pursuing a Master's degree with an expected graduation date between December 2027 and June 2028*, so May 2028 fits, with Biostatistics named as a preferred field. Requires Python or R, SQL, and exposure to A/B testing or causal analysis; scikit-learn is preferred, which you have. May 24 to August 4, 2027, $51.60 an hour, relocation help beyond 50 miles. Posted October 22, req R1081038. [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038)"
+    },
+    {
+     "id": "kz-manatt-summer-consultant",
+     "title": "Manatt Health: Summer Consultant",
+     "location": "Boston, Chicago, New York, San Francisco or Washington, DC",
+     "tags": [
+      {
+       "label": "Health consulting",
        "status": "good"
       },
       {
-       "label": "Close date not shown",
+       "label": "Closes Dec 31",
        "status": "warning"
       }
      ],
-     "detail": "Support Late-Stage Oncology clinical trials with a focus on *data quality*: clinical data review, finding clinical signals in study data, and working with the statistics and data management teams. Open to a *Master's program for a Master's internship* once your first year is done. The preferred concentration is *Pharmacy*, and much of the work is study conduct (literature reviews, slide decks, tracking), so it ranks below the statistics seats; your DESERT Aging Lab research and the breast-cancer recurrence model are the experience to name. $35.34 to $41.20 an hour. Posted November 17, no deadline (Amgen reviews on a rolling basis), req R-260757. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Global-Patient-Safety--Summer-2027-_R-260757)"
+     "detail": "You asked for this one. A paid ten-week summer consulting program at Manatt Health, a firm that pairs health care consultants and lawyers. Clients are state Medicaid agencies, health plans, health systems and pharma; the work is strategy and policy, including *health care data and data strategy* and pharma market access, with research, quantitative analysis and slides. It is built for graduate students finishing in *winter 2027/spring 2028*, which matches your May 2028 date, and it names public health programs. It is a pathway to a full-time consultant role.\n\n**Pay:** $2,500 to $3,076 a week. **Apply by December 31**; interviews start in January. Lead with your modeling and data work, since the posting asks for complex data analysis and financial models. [Apply](https://www.manatt.com/careers/current-opportunities/gh/4388707009?gh_jid=4388707009)"
     },
     {
      "id": "kz-jefferson-biostat",
@@ -583,58 +446,20 @@
      "detail": "From the ASA list. A small private medico-legal firm wants one MS or PhD student to validate its web-based life expectancy calculator, with a possible paper and book. It asks for *Survival analysis and survival curves*, life-table methods, competing-risk models, epidemiology or population-health data, and *R and/or Python*. Apply by email to the physician named on the listing with your resume and a short note; no pay figure or dates given. Listed deadline December 31, 2026. [Apply](https://stattrak.amstat.org/2026/11/06/2027-internships/)"
     },
     {
-     "id": "kz-amgen-cmc-statistician",
-     "title": "Amgen: Grad Intern, Product Quality Statistician",
-     "location": "Remote (US)",
+     "id": "kz-ferguson-rise-summer",
+     "title": "Ferguson RISE: Summer Graduate Fellowship",
+     "location": "Los Angeles (Olive View-UCLA), one of several placement sites",
      "tags": [
       {
-       "label": "Statistics, manufacturing quality",
+       "label": "Infectious disease research",
        "status": "good"
       },
       {
-       "label": "Remote"
-      },
-      {
-       "label": "Close date not shown",
+       "label": "Closes Jan 31",
        "status": "warning"
       }
      ],
-     "detail": "A remote statistics seat in Amgen Operations, May to August 2027, *Guided by experienced statisticians* on Quality, Regulatory and Process Development questions and on automated analyses. It is a master's internship (you need one year of the master's done by May, which you will); preferred: a concentration in applied or *Non-clinical Biostatistics*, Data Science, and R, SAS, JMP or Minitab. Manufacturing data, not patients, so it ranks below the trial seats. $35.34 to $41.20 an hour. Posted November 17, no close date shown, req R-261900. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Product-Quality---Global-Chemistry-Manufacturing---Controls-Statistician--Summer-2027-_R-261900)"
-    },
-    {
-     "id": "kz-daiichi-aiml-pipelines",
-     "title": "Daiichi Sankyo: AI/ML Automation Pipelines Intern",
-     "location": "Basking Ridge, New Jersey",
-     "tags": [
-      {
-       "label": "Statistical programming, ML",
-       "status": "serious"
-      },
-      {
-       "label": "Close date not shown"
-      }
-     ],
-     "detail": "Build proof-of-concept Python and machine learning pipelines for clinical trial reporting: a code recommender for tables, listings and figures, metadata extraction from protocols and analysis plans, and a QC dashboard across studies. Fits your Python and scikit-learn work; it leans more on software than statistics. Open to master's or PhD students in biostatistics; R, R Shiny, Python and AI/ML listed as required. Summer 2027, about 37.5 hours a week, $17.23 to $58.15 an hour. Posted November 6, requisition 2502. [Apply](https://careers.daiichisankyo.com/job/Basking-Ridge-AIML-Automation-Pipelines-Intern-NJ-07920/61334244/)"
-    },
-    {
-     "id": "kz-fortrea-aiml-rds",
-     "title": "Fortrea: AIML Rapid Development Studio Intern",
-     "location": "Remote (US); team based in Durham, North Carolina",
-     "tags": [
-      {
-       "label": "CRO data science, ML",
-       "status": "serious"
-      },
-      {
-       "label": "Remote",
-       "status": "good"
-      },
-      {
-       "label": "Close date not shown",
-       "status": "warning"
-      }
-     ],
-     "detail": "A global CRO. Clean and explore real-world datasets, assess data quality, and build and tune machine learning models with the AI/ML studio for client projects. Requires *Currently pursuing a masters in Computer Science, Data Science, Artificial Intelligence, Statistics or a related field*, with Python and SQL; healthcare data and scikit-learn are listed as pluses, so your XGBoost recurrence model is the line to lead with. It sits in the IT team and leans toward software, so it ranks below the trial statistics seats. 12 weeks from May 2027, full time, remote, $21 an hour. Job ID 266655, no close date shown. [Apply](https://careers.fortrea.com/us/en/job/FOMFORUS266655EXTERNALENUS/AIML-Rapid-Development-Studio-Internship)"
+     "detail": "A mentored summer research fellowship in infectious disease and public health, run by Kennedy Krieger and funded by the CDC. Fellows are placed at partner sites, and *Olive View-UCLA Education & Research Institute* in Los Angeles is one of them, so say that is the site you want. Research areas include wastewater surveillance and advanced molecular detection.\n\n**Eligible:** full-time graduate student in public health or a related program, US citizen, national or permanent resident, 3.0 GPA or higher.\n\n**To apply:** resume, unofficial undergraduate and graduate transcripts (PDFs named *last name_first name_resume*, *_ugtranscript*, *_gradtranscript*), and name, email and phone for at least two faculty references. Line those references up before you start. This is the one open, dated seat in Los Angeles on this page.\n\n**Dates:** applications for the summer program run November 2 to January 31; decisions in March. Orientation is in person the last week of May and the program runs about nine weeks, to late July. Stipend at federal rates; orientation housing is covered. [Program page](https://www.kennedykrieger.org/training/programs/center-for-excellence-in-public-health-leadership/ferguson-rise) [Apply](https://discover.kennedykrieger.org/jfe/form/SV_0GJKQJ1rt0mvjZY)"
     },
     {
      "id": "kz-moderna-biometrics",
@@ -671,6 +496,140 @@
      "detail": "Machine learning and language processing on trial protocols, safety data and regulatory documents, including survival analysis. It is written for a PhD student, then adds *Master's students with strong applied experience may also be considered*, and it asks for strong Python with PyTorch or TensorFlow. Your XGBoost project is the applied experience to lead with. Lower odds than the other two Genmab seats. Posted October 19, req R18165. [Apply](https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Clinical-Development-Data-Science-Intern_R18165)"
     },
     {
+     "id": "kz-daiichi-aiml-pipelines",
+     "title": "Daiichi Sankyo: AI/ML Automation Pipelines Intern",
+     "location": "Basking Ridge, New Jersey",
+     "tags": [
+      {
+       "label": "Statistical programming, ML",
+       "status": "serious"
+      },
+      {
+       "label": "Close date not shown"
+      }
+     ],
+     "detail": "Build proof-of-concept Python and machine learning pipelines for clinical trial reporting: a code recommender for tables, listings and figures, metadata extraction from protocols and analysis plans, and a QC dashboard across studies. Fits your Python and scikit-learn work; it leans more on software than statistics. Open to master's or PhD students in biostatistics; R, R Shiny, Python and AI/ML listed as required. Summer 2027, about 37.5 hours a week, $17.23 to $58.15 an hour. Posted November 6, requisition 2502. [Apply](https://careers.daiichisankyo.com/job/Basking-Ridge-AIML-Automation-Pipelines-Intern-NJ-07920/61334244/)"
+    },
+    {
+     "id": "kz-amgen-cmc-statistician",
+     "title": "Amgen: Grad Intern, Product Quality Statistician",
+     "location": "Remote (US)",
+     "tags": [
+      {
+       "label": "Statistics, manufacturing quality",
+       "status": "good"
+      },
+      {
+       "label": "Remote"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "A remote statistics seat in Amgen Operations, May to August 2027, *Guided by experienced statisticians* on Quality, Regulatory and Process Development questions and on automated analyses. It is a master's internship (you need one year of the master's done by May, which you will); preferred: a concentration in applied or *Non-clinical Biostatistics*, Data Science, and R, SAS, JMP or Minitab. Manufacturing data, not patients, so it ranks below the trial seats. $35.34 to $41.20 an hour. Posted November 17, no close date shown, req R-261900. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Product-Quality---Global-Chemistry-Manufacturing---Controls-Statistician--Summer-2027-_R-261900)"
+    },
+    {
+     "id": "kz-amgen-clinsci-late-onc",
+     "title": "Amgen: Grad Intern, Clinical Science (oncology)",
+     "location": "Remote (US)",
+     "tags": [
+      {
+       "label": "Clinical research (data), trials",
+       "status": "warning"
+      },
+      {
+       "label": "Remote",
+       "status": "good"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "Support Late-Stage Oncology clinical trials with a focus on *data quality*: clinical data review, finding clinical signals in study data, and working with the statistics and data management teams. Open to a *Master's program for a Master's internship* once your first year is done. The preferred concentration is *Pharmacy*, and much of the work is study conduct (literature reviews, slide decks, tracking), so it ranks below the statistics seats; your DESERT Aging Lab research and the breast-cancer recurrence model are the experience to name. $35.34 to $41.20 an hour. Posted November 17, no deadline (Amgen reviews on a rolling basis), req R-260757. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Global-Patient-Safety--Summer-2027-_R-260757)"
+    },
+    {
+     "id": "kz-unchealth-strategy-analytics",
+     "title": "UNC Health: Grad Student, Strategy Analytics",
+     "location": "Morrisville (Raleigh-Durham), on site",
+     "tags": [
+      {
+       "label": "Health analytics",
+       "status": "serious"
+      },
+      {
+       "label": "Closes Jan 5",
+       "status": "good"
+      }
+     ],
+     "detail": "Part of UNC Health's summer Administrative Internship Program: analyze data, write reports and make recommendations in the system's Strategy Analytics team. *Must be currently enrolled in a Master's program*; graduate applicants need two semesters done by May, which you will have. May 17 to August 6, 2027, $22.51 an hour. Employed by NC Health, the system's private subsidiary. One combined PDF: cover letter to the *AIP Selection Committee*, resume and unofficial transcript. Applications close January 5 at 5 pm ET [program page](https://www.uncmedicalcenter.org/uncmc/careers/search-jobs/administrative-internship-program/). You have a personal contact at UNC who can pass your resume along; mention the posting to them when you apply. Job ID 254666. [Apply](https://jobs.unchealthcare.org/jobs/18508344-grad-student-strategy-analytics)"
+    },
+    {
+     "id": "kz-unchealth-unified-quality",
+     "title": "UNC Health: Grad Student, Unified Quality",
+     "location": "Chapel Hill, on site",
+     "tags": [
+      {
+       "label": "Health analytics, quality",
+       "status": "warning"
+      },
+      {
+       "label": "Closes Jan 5",
+       "status": "good"
+      }
+     ],
+     "detail": "Same program and terms as the Strategy Analytics seat, placed in the medical center's quality department: research, data analysis and recommendations to improve care. Master's students only, May 17 to August 6, 2027. A separate cover letter is needed for each posting. Ranked below Strategy Analytics because the posting leans on healthcare administration more than statistics. You have a personal contact at UNC who can pass your resume along; mention the posting to them when you apply. The posting names the State as legal employer, unlike the Strategy Analytics seat. Job ID 254677. [Apply](https://jobs.unchealthcare.org/jobs/18508345-grad-student-unified-quality-medical-center-ses)"
+    },
+    {
+     "id": "kz-bcbsma-health-data-analytics",
+     "title": "BCBS Massachusetts: Health Data Analytics Intern",
+     "location": "Hingham or Boston, Massachusetts (hybrid)",
+     "tags": [
+      {
+       "label": "Health analytics, health plan",
+       "status": "serious"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "Posted December 3 (Blue Cross Blue Shield of Massachusetts is a private nonprofit plan). Summer intern on the Cost, Trend and Reporting team: build a database tool for high-cost members, automated reports and *interactive dashboards, or BI visualizations (using Tableau, Power BI, or Excel)*, and analyze *clinical and financial data to pinpoint cost drivers*. Open to students *pursuing a Bachelor's or Master's degree* in data analytics or *a related quantitative field*; advanced Excel required, SQL and Tableau preferred, so your Tableau and SQL meet it. Claims-data health analytics, ranked with the health-plan rows. Req R09112. [Apply](https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112)"
+    },
+    {
+     "id": "kz-nyp-grad-intern",
+     "title": "NewYork-Presbyterian: Summer 2027 Graduate Intern",
+     "location": "New York, New York (on site)",
+     "tags": [
+      {
+       "label": "Health analytics",
+       "status": "warning"
+      },
+      {
+       "label": "Closes Jan 2",
+       "status": "warning"
+      }
+     ],
+     "detail": "A 10-week paid program at NewYork-Presbyterian (private nonprofit academic health system), June 8 to August 13, 2027, $40 an hour. Interns are placed by department; one listed area is *Data Analytics & Business Intelligence* (dashboards, operational reporting, predictive analytics), so ask for that one. It requires *Completion of the first year of a graduate program by the start of the internship*, which you will have; preferred degrees are MPH, MHA, MBA and Business Analytics *or a related discipline*. Most placements are administration and strategy, so it ranks with the UNC Health seats, below the statistics rows. No relocation help. Job ID 00890753. Its posting ends January 2, 2027. [Apply](https://careers.nyp.org/us/en/job/00890753/Summer-2027-Graduate-Internship-Program)"
+    },
+    {
+     "id": "kz-northwell-strategic-planning-analytics",
+     "title": "Northwell Health: Strategic Planning and Analytics Intern",
+     "location": "Lake Success, New York (hybrid)",
+     "tags": [
+      {
+       "label": "Health analytics",
+       "status": "warning"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "Posted December 1 by Northwell Health (private nonprofit system, New York). June to August 2027, full time, hybrid, $18 an hour, no housing or travel stipend. The office curates external market data and *analysis and interpret this data to make recommendations*; the posting takes graduate students majoring in Data Science among other fields. It is market strategy work with little statistics, so it ranks with the UNC Health and NewYork-Presbyterian seats. Requisition 201092. [Apply](https://jobs.northwell.edu/job-3/23936991/strategic-planning-and-analytics-intern-lake-success-ny/)"
+    },
+    {
      "id": "kz-medpace-clinical-intelligence",
      "title": "Medpace: Clinical Intelligence Intern",
      "location": "Cincinnati, Ohio (office based)",
@@ -700,7 +659,23 @@
        "status": "good"
       }
      ],
-     "detail": "Genomics Experience for Master's Students, in MSK's Department of Epidemiology & Biostatistics (private nonprofit cancer center). A 12-week paid summer program built for master's students: you must be *currently matriculated in a master level program (biostatistics, statistics or related field)*, so there is no PhD gate. Runs May 17 to August 6, 2027, with a stipend and a nominal housing payment. Listed last because the work is genomic team science. Needs a statement of interest (about 500 words), **three letters of recommendation** and a resume, all in one email to the address on the program page; due Monday, January 25, 2027. The page does not mention full-time conversion. [Apply](https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/gems)"
+     "detail": "Genomics Experience for Master's Students, in MSK's Department of Epidemiology & Biostatistics (private nonprofit cancer center). A 12-week paid summer program built for master's students: you must be *currently matriculated in a master level program (biostatistics, statistics or related field)*, so there is no PhD gate. Runs May 17 to August 6, 2027, with a stipend and a nominal housing payment. Listed last because the work is genomic team science. Needs a statement of interest (about 500 words), **letters of recommendation** (the page says two in one place and three in another, so line up three or email to ask) and a resume, all in one email to the address on the program page; due Monday, January 25, 2027. The page does not mention full-time conversion. [Apply](https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/gems)"
+    },
+    {
+     "id": "kz-genentech-perturbseq-stats",
+     "title": "Genentech: Perturb-seq & Statistical Modeling Intern",
+     "location": "South San Francisco (on site)",
+     "tags": [
+      {
+       "label": "Statistical modeling, genomics",
+       "status": "warning"
+      },
+      {
+       "label": "Closes Dec 24",
+       "status": "warning"
+      }
+     ],
+     "detail": "Posted December 10, closes December 24. 12 weeks from May or June 2027 in Genentech's AI for Biology and Translation group: build statistical models that estimate how strongly each cell was perturbed in single-cell CRISPR screens. Open to students *pursuing a Master's Degree*, Biostatistics is a listed major, and it asks for *Proficiency in Python or R* and a solid base in statistical modeling. It is single-cell genomics work, so it sits last with the other genomics rows. $41 to $52 an hour. Req 202612-131159. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Perturb-seq---Statistical-Modeling--AIBT-_202612-131159)"
     },
     {
      "id": "kz-amgen-target-safety",
@@ -720,22 +695,6 @@
       }
      ],
      "detail": "Safety-science tooling that combines *omics* data, clinical adverse-event data and real-world evidence into risk scores. Master's internships are open; preferred fields are *Toxicology, Computational Biology, Bioinformatics, Computer/Data Science*, with Python and R, and Shiny dashboards named as a plus. Listed last because the work leans genomic. Posted November 3, req R-259961. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Target-Safety-Risk-Weighting-and-Evaluation-Strategies--Summer-2027-_R-259961)"
-    },
-    {
-     "id": "kz-genentech-perturbseq-stats",
-     "title": "Genentech: Perturb-seq & Statistical Modeling Intern",
-     "location": "South San Francisco (on site)",
-     "tags": [
-      {
-       "label": "Statistical modeling, genomics",
-       "status": "warning"
-      },
-      {
-       "label": "Closes Dec 24",
-       "status": "warning"
-      }
-     ],
-     "detail": "New tonight, posted December 10, closes December 24. 12 weeks from May or June 2027 in Genentech's AI for Biology and Translation group: build statistical models that estimate how strongly each cell was perturbed in single-cell CRISPR screens. Open to students *pursuing a Master's Degree*, Biostatistics is a listed major, and it asks for *Proficiency in Python or R* and a solid base in statistical modeling. It is single-cell genomics work, so it sits last with the other genomics rows. $41 to $52 an hour. Req 202612-131159. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Perturb-seq---Statistical-Modeling--AIBT-_202612-131159)"
     }
    ]
   },
@@ -857,7 +816,7 @@
        "status": "warning"
       }
      ],
-     "detail": "Graduate-level summer interns, 10 to 12 weeks, paid, Southern California. Positions post February to March. Questions to RE-internships@kp.org. [Program page](https://www.kp-scalresearch.org/aboutus/join-our-team/summer-internship-program/)\n\nSeparate track: Kaiser's Pasadena offices also ran *Master's Intern* analytics seats last cycle. One, Data Reporting and Analytics Master's Intern, was posted February 9, 2026, hybrid in Pasadena, for master's students, with Python, R, SQL or SAS named and *Knowledge of SQL or SAS highly desirable*. The Pasadena master's round has started: a Consulting Master's Intern appeared November 13, though it is a strategy consulting seat (see Not a fit). Analytics seats like last cycle's may follow. [Last cycle's posting](https://simplify.jobs/p/cfbe723e-9302-407c-8916-161866239f71) A Clinical Consulting Master's Intern seat went up in Pasadena on December 10 and is in Open now."
+     "detail": "Graduate-level summer interns, 10 to 12 weeks, paid, Southern California. Positions post February to March. Questions to RE-internships@kp.org. [Program page](https://www.kp-scalresearch.org/aboutus/join-our-team/summer-internship-program/)\n\nSeparate track: Kaiser's Pasadena offices also ran *Master's Intern* analytics seats last cycle. One, Data Reporting and Analytics Master's Intern, was posted February 9, 2026, hybrid in Pasadena, for master's students, with Python, R, SQL or SAS named and *Knowledge of SQL or SAS highly desirable*. The Pasadena master's round has started: a Consulting Master's Intern appeared November 13, though it is a strategy consulting seat (see Not a fit). Analytics seats like last cycle's may follow. [Last cycle's posting](https://simplify.jobs/p/cfbe723e-9302-407c-8916-161866239f71) A Clinical Consulting Master's Intern seat went up in Pasadena on December 10 and came down the next day, so apply the day one appears."
     },
     {
      "id": "kz-later-mannkind",
@@ -1018,7 +977,7 @@
        "label": "Pharma"
       }
      ],
-     "detail": "GSK's US board (Research Triangle Park, Philadelphia, Collegeville, Upper Providence) shows no 2027 statistics, data or clinical summer seat on December 11; the only US summer posting is an MBA Finance internship. It is checked every night. You have a personal contact at GSK who can pass your resume to recruiters, which does not depend on a posting. [GSK careers](https://gsk.wd5.myworkdayjobs.com/GSKCareers)"
+     "detail": "GSK's US board (Research Triangle Park, Philadelphia, Collegeville, Upper Providence) shows no 2027 statistics, data or clinical summer seat on December 12; the only US summer posting is an MBA Finance internship. It is checked every night. You have a personal contact at GSK who can pass your resume to recruiters, which does not depend on a posting. [GSK careers](https://gsk.wd5.myworkdayjobs.com/GSKCareers)"
     }
    ]
   },
@@ -1085,17 +1044,17 @@
     {
      "id": "kz-emp-pharma",
      "title": "Pharma",
-     "detail": "**Amgen** (Thousand Oaks, remote seats): grad Biostatistics intern sent; grad Data Scientist intern sent, marked rejected December 1; remote Global Patient Safety, Clinical Science (oncology), Product Quality Statistician and Target Safety seats are open; Knowledge Graph came down by November 25. **J&J Innovative Medicine** (Raritan, Spring House, La Jolla): Statistics & Decision Sciences and Clinical Pharmacology seats sent; remote Global Market Access summer associate open until January 8; the IDAR Analytics & Systems seat came down November 10, six days early. **Pfizer** (La Jolla): Statistics and AI/ML tracks, both sent November 6. Regeneron (Tarrytown, New York; Warren, New Jersey): its Biostatistics & Statistical Programming and Clinical Science interns came down by November 12. **Moderna** (Cambridge, Massachusetts): Oncology Biostatistics sent November 10, marked rejected November 21; Biometrics intern open; its epidemiology and biomarker seats are PhD only. **AstraZeneca** (Boston, Gaithersburg): Epidemiology sent November 10; **Statistics Summer Intern** (Gaithersburg, master's students, R required) open until January 14; Lung Cancer Evidence & Strategy closed November 16. **Bristol Myers Squibb** (Princeton, remote and six other sites): Statistical Programming and remote Data Science MS/PhD interns, both sent November 20; Data & Quantitative Sciences sent November 23; Patient Safety came down before its date. **Sanofi** (Cambridge, Morristown): Biostatistics intern on an atopic dermatitis placebo Shiny app sent November 13; a second **Biostatistics** seat on the same placebo database (Bayesian borrowing) posted November 19, closing November 26; a Swiftwater manufacturing-site pool (Pharmacovigilance track) opened November 18; the Cambridge pool (Biostatistics, Medical Evidence Generation, Data Science; closes December 11) takes master's students and you sent it December 7; its EGDS, Clinical Statistical Modeling and Statistical Methodology interns are PhD only; a new Waltham data co-op runs six months; a Non-Clinical Statistics AI agents intern posted November 24 asks for agent-building experience. Alkermes (Waltham) lists no intern on November 17. **Daiichi Sankyo** (Basking Ridge, New Jersey): R Innovation Initiatives and AI/ML Automation Pipelines interns take master's students; its Biostatistics and Data Management intern is PhD only. **Gilead and Kite** (Foster City, El Segundo): the October batch closed (three sent; Kite Clinical Development Data Management moved to interview November 20); Kite's graduate seats post October to January. Merck (New Jersey) took its whole statistics wave down October 30 and 31. **Eli Lilly** (Indianapolis): MS Statistics Intern sent November 23; its other statistics seat is PhD only. Novartis (East Hanover) lists no 2027 statistics intern on November 10. Novo Nordisk (Plainsboro) lists no US intern and Boehringer Ingelheim (Ridgefield) no statistics intern on November 11. Otsuka (Princeton), Astellas (Northbrook) and Eisai (Nutley) list no 2027 intern seat on November 12. Takeda (Cambridge): its 2027 wave went up by November 24; all four statistics seats ask for PhD students, though the ASA list named master's candidates (deadline February 28). Merck's remaining 2027 seats (Medical Affairs, Data, AI & Genome Sciences) are PhD only. Vertex and Ipsen list no summer statistics intern. Teva (Parsippany, New Jersey; Davie, Florida) lists 16 US summer 2027 interns on November 14, all commercial, manufacturing or undergraduate; none in statistics. Organon (Jersey City), Incyte (Wilmington, Delaware) and UCB (Smyrna, Georgia) list no US intern on November 15; Incyte's eleven intern seats are all in Europe. GSK and AbbVie: nothing that fits. Bayer (Whippany, New Jersey) posted a master's-eligible Statistician Intern on September 24; it was gone by November 16. Biogen (Cambridge, Massachusetts) lists only a January to June pharmacometrics co-op on November 16. **Genentech** also posted a master's-eligible Clinical Pharmacology intern on November 17 (obesity trial meta-analysis, R and Shiny; sent December 1) and a second on November 20 (oncology dose optimization, survival analysis, closes December 5). AbbVie, Takeda, Alnylam and GSK list no US statistics intern on November 18. Vertex (Boston) lists 2027 summer interns in lab, process and manufacturing data only on November 20. Jazz (Philadelphia, Palo Alto) lists no intern on November 21. Regeneron's two new 2027 summer seats on November 20 are business development strategy and workplace analytics. Exelixis (Alameda) and Lundbeck (Deerfield, Boston) list no US intern on November 22. Astellas (Northbrook), Biogen, Neurocrine (San Diego), Novartis and Vertex list 2027 statistics interns on the ASA list for PhD students only. **Bristol Myers Squibb** posted two Pharmacometrics summer seats (Princeton or Cambridge) on November 25 that take MS statistics students. GSK's Workday board on December 4 lists only an MBA Finance summer seat and a full-time Quality Science graduate program in Hamilton, Montana in the US; no statistics or data summer seat yet. [GSK careers](https://gsk.wd5.myworkdayjobs.com/GSKCareers) Genentech posted a third Clinical Pharmacology summer seat on December 3 (obesity combination modeling, master's eligible). **Merck** (Rahway, New Jersey; Boston; West Point, Pennsylvania): Quantitative Pharmacology & Pharmacometrics intern open to MS students, posted December 9, closes December 12."
+     "detail": "**Amgen** (Thousand Oaks, remote seats): grad Biostatistics intern sent; grad Data Scientist intern sent, marked rejected December 1; remote Global Patient Safety, Clinical Science (oncology), Product Quality Statistician and Target Safety seats are open; Knowledge Graph came down by November 25. **J&J Innovative Medicine** (Raritan, Spring House, La Jolla): Statistics & Decision Sciences and Clinical Pharmacology seats sent; the remote Global Market Access summer associate seat has closed; the IDAR Analytics & Systems seat came down November 10, six days early. **Pfizer** (La Jolla): Statistics and AI/ML tracks, both sent November 6. Regeneron (Tarrytown, New York; Warren, New Jersey): its Biostatistics & Statistical Programming and Clinical Science interns came down by November 12. **Moderna** (Cambridge, Massachusetts): Oncology Biostatistics sent November 10, marked rejected November 21; Biometrics intern open; its epidemiology and biomarker seats are PhD only. **AstraZeneca** (Boston, Gaithersburg): Epidemiology sent November 10; **Statistics Summer Intern** (Gaithersburg, master's students, R required) open until January 14; Lung Cancer Evidence & Strategy closed November 16. **Bristol Myers Squibb** (Princeton, remote and six other sites): Statistical Programming and remote Data Science MS/PhD interns, both sent November 20; Data & Quantitative Sciences sent November 23; Patient Safety came down before its date. **Sanofi** (Cambridge, Morristown): Biostatistics intern on an atopic dermatitis placebo Shiny app sent November 13; a second **Biostatistics** seat on the same placebo database (Bayesian borrowing) posted November 19, closing November 26; a Swiftwater manufacturing-site pool (Pharmacovigilance track) opened November 18; the Cambridge pool (Biostatistics, Medical Evidence Generation, Data Science; closes December 11) takes master's students and you sent it December 7; its EGDS, Clinical Statistical Modeling and Statistical Methodology interns are PhD only; a new Waltham data co-op runs six months; a Non-Clinical Statistics AI agents intern posted November 24 asks for agent-building experience. Alkermes (Waltham) lists no intern on November 17. **Daiichi Sankyo** (Basking Ridge, New Jersey): R Innovation Initiatives and AI/ML Automation Pipelines interns take master's students; its Biostatistics and Data Management intern is PhD only. **Gilead and Kite** (Foster City, El Segundo): the October batch closed (three sent; Kite Clinical Development Data Management moved to interview November 20); Kite's graduate seats post October to January. Merck (New Jersey) took its whole statistics wave down October 30 and 31. **Eli Lilly** (Indianapolis): MS Statistics Intern sent November 23; its other statistics seat is PhD only. Novartis (East Hanover) lists no 2027 statistics intern on November 10. Novo Nordisk (Plainsboro) lists no US intern and Boehringer Ingelheim (Ridgefield) no statistics intern on November 11. Otsuka (Princeton), Astellas (Northbrook) and Eisai (Nutley) list no 2027 intern seat on November 12. Takeda (Cambridge): its 2027 wave went up by November 24; all four statistics seats ask for PhD students, though the ASA list named master's candidates (deadline February 28). Merck's remaining 2027 seats (Medical Affairs, Data, AI & Genome Sciences) are PhD only. Vertex and Ipsen list no summer statistics intern. Teva (Parsippany, New Jersey; Davie, Florida) lists 16 US summer 2027 interns on November 14, all commercial, manufacturing or undergraduate; none in statistics. Organon (Jersey City), Incyte (Wilmington, Delaware) and UCB (Smyrna, Georgia) list no US intern on November 15; Incyte's eleven intern seats are all in Europe. GSK and AbbVie: nothing that fits. Bayer (Whippany, New Jersey) posted a master's-eligible Statistician Intern on September 24; it was gone by November 16. Biogen (Cambridge, Massachusetts) lists only a January to June pharmacometrics co-op on November 16. **Genentech** also posted a master's-eligible Clinical Pharmacology intern on November 17 (obesity trial meta-analysis, R and Shiny; sent December 1) and a second on November 20 (oncology dose optimization, survival analysis, closes December 5). AbbVie, Takeda, Alnylam and GSK list no US statistics intern on November 18. Vertex (Boston) lists 2027 summer interns in lab, process and manufacturing data only on November 20. Jazz (Philadelphia, Palo Alto) lists no intern on November 21. Regeneron's two new 2027 summer seats on November 20 are business development strategy and workplace analytics. Exelixis (Alameda) and Lundbeck (Deerfield, Boston) list no US intern on November 22. Astellas (Northbrook), Biogen, Neurocrine (San Diego), Novartis and Vertex list 2027 statistics interns on the ASA list for PhD students only. **Bristol Myers Squibb** posted two Pharmacometrics summer seats (Princeton or Cambridge) on November 25 that take MS statistics students. GSK's Workday board on December 4 lists only an MBA Finance summer seat and a full-time Quality Science graduate program in Hamilton, Montana in the US; no statistics or data summer seat yet. [GSK careers](https://gsk.wd5.myworkdayjobs.com/GSKCareers) Genentech posted a third Clinical Pharmacology summer seat on December 3 (obesity combination modeling, master's eligible). Merck's Quantitative Pharmacology & Pharmacometrics intern (MS students eligible) was posted December 9 and is down on December 12."
     },
     {
      "id": "kz-emp-biotech",
      "title": "Biotech",
-     "detail": "**Genentech** (South San Francisco; Boston): its Product Development Data Sciences summer interns took master's students and closed November 19 (South San Francisco Biostatistics and Boston sent). **Genmab** (Princeton): Clinical & Statistical Programming, Biostatistics and Clinical Development Data Science interns open. **Corcept** (Redwood City): a master's-level biostatistics intern last cycle; not posted yet. **Ultragenyx** (Novato, remote seats): summer interns post January to March. Ionis (Carlsbad, about February to April), MannKind (Westlake Village, Q4) and Acadia (San Diego) post later. Arrowhead (Pasadena), Revolution Medicines, Denali, Cytokinetics, Exelixis, BioMarin and Xencor: no intern posted. Insmed (New Jersey) and Neurocrine ask for PhD students. **Vertex** (Boston) posted its 2027 class on December 7: the Statistical Programming seat takes master's students; its Biometrics & Real World Evidence seat is PhD only. Genomics, listed last: Guardant, GRAIL, Natera, Illumina. [MannKind internships](https://mannkindcorp.com/internships/) **Amgen** added a remote master's Product Quality Statistician intern on November 17 (manufacturing statistics). CSL (King of Prussia, Holly Springs) lists only a process engineering intern on November 25. **Denali** (South San Francisco) posted seven summer interns on November 25; the Regulatory Affairs CMC Data/Digital seat, the one open to statistics and data science graduate students, came down by December 8; the rest are lab, MBA or project-management seats. Vertex added a remote Epidemiology intern on December 8 that needs two completed years of graduate study. **Vertex** (Boston): Statistical Programming and Clinical Pharmacology/Pharmacometrics interns, both open to master's students until January 15. **BioMarin** (San Rafael; remote seats): a 2027 summer intern batch went up December 11, including a remote Clinical Science seat that takes master's students for longitudinal modeling on trial data. [BioMarin careers](https://www.biomarin.com/job/intern-clinical-science/)"
+     "detail": "**Genentech** (South San Francisco; Boston): its Product Development Data Sciences summer interns took master's students and closed November 19 (South San Francisco Biostatistics and Boston sent). **Genmab** (Princeton): Clinical & Statistical Programming, Biostatistics and Clinical Development Data Science interns open. **Corcept** (Redwood City): a master's-level biostatistics intern last cycle; not posted yet. **Ultragenyx** (Novato, remote seats): summer interns post January to March. Ionis (Carlsbad, about February to April), MannKind (Westlake Village, Q4) and Acadia (San Diego) post later. Arrowhead (Pasadena), Revolution Medicines, Denali, Cytokinetics, Exelixis and Xencor: no intern posted. Insmed (New Jersey) and Neurocrine ask for PhD students. **Vertex** (Boston) posted its 2027 class on December 7: the Statistical Programming seat takes master's students; its Biometrics & Real World Evidence seat is PhD only. Genomics, listed last: Guardant, GRAIL, Natera, Illumina. [MannKind internships](https://mannkindcorp.com/internships/) **Amgen** added a remote master's Product Quality Statistician intern on November 17 (manufacturing statistics). CSL (King of Prussia, Holly Springs) lists only a process engineering intern on November 25. **Denali** (South San Francisco) posted seven summer interns on November 25; the Regulatory Affairs CMC Data/Digital seat, the one open to statistics and data science graduate students, came down by December 8; the rest are lab, MBA or project-management seats. Vertex added a remote Epidemiology intern on December 8 that needs two completed years of graduate study. **Vertex** (Boston): Statistical Programming and Clinical Pharmacology/Pharmacometrics interns, both open to master's students until January 15. **BioMarin** (San Rafael; remote seats): a 2027 summer intern batch went up December 11, including a remote Clinical Science seat that takes master's students for longitudinal modeling on trial data. [BioMarin careers](https://www.biomarin.com/job/intern-clinical-science/)"
     },
     {
      "id": "kz-emp-cro",
      "title": "CROs",
-     "detail": "IQVIA, Parexel, ICON, Syneos, Medpace, Fortrea, Labcorp, Precision for Medicine, Cytel, Certara, Worldwide Clinical Trials, Veristat (Massachusetts) and Quanticate: all read, no US biostatistics or programming intern for 2027. ICON (Blue Bell, Pennsylvania, and other US sites) ran a Biostatistics Intern across multiple US locations in an earlier cycle; it has expired (checked November 14). Thermo Fisher's PPD statistics group (Morrisville, North Carolina) ran a Statistical Science intern last cycle with R Shiny work, but for PhD students; it was removed December 5, 2025. CROs hire master's statisticians at volume, but later in the year, on rolling dates, and mostly in SAS. Cencora (Conshohocken, Pennsylvania; remote) runs a real-world evidence consulting intern for summer 2027, but for PhD students with SAS required. Labcorp's one US intern on November 20 is a remote genomics bioinformatics seat with no term stated. Cardinal Health (Dublin, Ohio), a distributor rather than a CRO, lists 28 summer 2027 interns on November 21, all operations, sales or sourcing. Cytel, a biostatistics and trial-design firm, lists 25 openings and no intern on November 22. Parexel lists no US intern on November 25. **Medpace** (Cincinnati) posted a Clinical Intelligence intern for summer 2027 (Power BI reporting, master's eligible), read November 25. **Emmes** (Rockville, Maryland; remote) lists a Biostatistics Intern for master's and PhD statistics students, posted November 9, read November 26. Certara lists only overseas software interns on November 26. Rho (Durham) and PharPoint Research (Durham) list no intern on November 27; PharPoint has hired statistics interns in past springs. **Fortrea** (Durham; remote) posted a master's-eligible AIML Rapid Development Studio intern on December 9 (Statistics named; Python and SQL)."
+     "detail": "IQVIA, Parexel, ICON, Syneos, Medpace, Fortrea, Labcorp, Precision for Medicine, Cytel, Certara, Worldwide Clinical Trials, Veristat (Massachusetts) and Quanticate: all read, no US biostatistics or programming intern for 2027. ICON (Blue Bell, Pennsylvania, and other US sites) ran a Biostatistics Intern across multiple US locations in an earlier cycle; it has expired (checked November 14). Thermo Fisher's PPD statistics group (Morrisville, North Carolina) ran a Statistical Science intern last cycle with R Shiny work, but for PhD students; it was removed December 5, 2025. CROs hire master's statisticians at volume, but later in the year, on rolling dates, and mostly in SAS. Cencora (Conshohocken, Pennsylvania; remote) runs a real-world evidence consulting intern for summer 2027, but for PhD students with SAS required. Labcorp's one US intern on November 20 is a remote genomics bioinformatics seat with no term stated. Cardinal Health (Dublin, Ohio), a distributor rather than a CRO, lists 28 summer 2027 interns on November 21, all operations, sales or sourcing. Cytel, a biostatistics and trial-design firm, lists 25 openings and no intern on November 22. Parexel lists no US intern on November 25. **Medpace** (Cincinnati) posted a Clinical Intelligence intern for summer 2027 (Power BI reporting, master's eligible), read November 25. **Emmes** (Rockville, Maryland; remote) lists a Biostatistics Intern for master's and PhD statistics students, posted November 9, read November 26. Certara lists only overseas software interns on November 26. Rho (Durham) and PharPoint Research (Durham) list no intern on November 27; PharPoint has hired statistics interns in past springs. Fortrea's remote AIML Rapid Development Studio intern went up December 9 and is marked filled on December 12."
     },
     {
      "id": "kz-emp-devices",
@@ -1105,12 +1064,12 @@
     {
      "id": "kz-emp-hospitals",
      "title": "Hospital systems and research institutes",
-     "detail": "**St. Jude** (Memphis): graduate biostatistics and data science internship, December 18 for full consideration. **Memorial Sloan Kettering** (New York): GEMS, for master's students only, due January 25 (genomics). **Jefferson** (Philadelphia): biostatistics and bioinformatics internship until February 15. **Ferguson RISE** (placement in Los Angeles): until January 31. **Henry Ford Health** (Detroit): Cancer Epidemiology seat sent; Division of Biostatistics internship open on the department's form until December 31, $18 an hour. **Northwestern Medicine** (Chicago): Information Services intern with an analytics track, until December 31. **Kaiser Permanente Research & Evaluation** (Pasadena): graduate interns post February to March. Cedars-Sinai (academic-credit lab interns), City of Hope, Children's Hospital Los Angeles, Mayo (Rochester and Arizona), Stanford Health Care, Fred Hutch, Weill Cornell, Vanderbilt and Moffitt (undergraduate programs), Banner, HonorHealth, Sharp, Scripps: nothing that fits. Brigham and Women's TIMI Study Group (Boston) runs a biostatistics internship on its cardiology trials, but for PhD students and postdocs only. Cleveland Clinic's summer internships are for undergraduates. Corewell Health (Grand Rapids, Royal Oak) lists no graduate research or analytics intern on November 17. Northwell Health (New York), Geisinger (Pennsylvania) and Mass General Brigham (Boston) list no graduate statistics intern on November 23. Intermountain Health (Salt Lake City) lists no graduate research or statistics intern on November 24. Ochsner Health (New Orleans) runs a paid MPH summer internship placed in operations departments at $12 an hour; Baylor Scott & White (Plano) runs a cardiovascular research internship aimed at undergraduates. Neither is a statistics seat. **UNC Health** (Chapel Hill, Raleigh-Durham) runs a paid summer Administrative Internship Program with master's-only seats, including Strategy Analytics and Unified Quality; applications run November 23 to January 5. [UNC Health program](https://www.uncmedicalcenter.org/uncmc/careers/search-jobs/administrative-internship-program/) UNC-Chapel Hill's own job board shows no student or intern seat on December 4. **NewYork-Presbyterian** (New York) posted a Summer 2027 Graduate Internship Program on its board, with a Data Analytics & Business Intelligence placement area, read December 9. [NYP careers](https://careers.nyp.org/us/en/job/00890753/Summer-2027-Graduate-Internship-Program) Children's Hospital of Philadelphia and NYU Langone show no graduate statistics summer seat for 2027 in a December 9 search; their summer research programs are for undergraduates. [NYU Langone SURP](https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/summer-undergraduate-research-program) Kaiser Permanente's Clinical Consulting Master's Intern (Pasadena) was posted December 10 and came down by December 11. Mount Sinai, Johns Hopkins Medicine and Penn Medicine show no graduate statistics summer seat (read December 10). **Northwell Health** (Long Island, New York): a December batch of summer interns, including a Strategic Planning and Analytics seat open to graduate Data Science students; the rest are administration, marketing and investment seats (read December 11). [Northwell interns](https://jobs.northwell.edu/job-search-results/?keyword=intern) Intermountain Health shows only pharmacy, cook and radiology student seats on December 11."
+     "detail": "**St. Jude** (Memphis): graduate biostatistics and data science internship, December 18 for full consideration. **Memorial Sloan Kettering** (New York): GEMS, for master's students only, due January 25 (genomics). **Jefferson** (Philadelphia): biostatistics and bioinformatics internship until February 15. **Ferguson RISE** (placement in Los Angeles): until January 31. **Henry Ford Health** (Detroit): Cancer Epidemiology seat sent; Division of Biostatistics internship open on the department's form until December 31, $18 an hour. Northwestern Medicine's (Chicago) Information Services intern has closed. **Kaiser Permanente Research & Evaluation** (Pasadena): graduate interns post February to March. Cedars-Sinai (academic-credit lab interns), City of Hope, Children's Hospital Los Angeles, Mayo (Rochester and Arizona), Stanford Health Care, Fred Hutch, Weill Cornell, Vanderbilt and Moffitt (undergraduate programs), Banner, HonorHealth, Sharp, Scripps: nothing that fits. Brigham and Women's TIMI Study Group (Boston) runs a biostatistics internship on its cardiology trials, but for PhD students and postdocs only. Cleveland Clinic's summer internships are for undergraduates. Corewell Health (Grand Rapids, Royal Oak) lists no graduate research or analytics intern on November 17. Northwell Health (New York), Geisinger (Pennsylvania) and Mass General Brigham (Boston) list no graduate statistics intern on November 23. Intermountain Health (Salt Lake City) lists no graduate research or statistics intern on November 24. Ochsner Health (New Orleans) runs a paid MPH summer internship placed in operations departments at $12 an hour; Baylor Scott & White (Plano) runs a cardiovascular research internship aimed at undergraduates. Neither is a statistics seat. **UNC Health** (Chapel Hill, Raleigh-Durham) runs a paid summer Administrative Internship Program with master's-only seats, including Strategy Analytics and Unified Quality; applications run November 23 to January 5. [UNC Health program](https://www.uncmedicalcenter.org/uncmc/careers/search-jobs/administrative-internship-program/) UNC-Chapel Hill's own job board shows no student or intern seat on December 4. **NewYork-Presbyterian** (New York) posted a Summer 2027 Graduate Internship Program on its board, with a Data Analytics & Business Intelligence placement area, read December 9. [NYP careers](https://careers.nyp.org/us/en/job/00890753/Summer-2027-Graduate-Internship-Program) Children's Hospital of Philadelphia and NYU Langone show no graduate statistics summer seat for 2027 in a December 9 search; their summer research programs are for undergraduates. [NYU Langone SURP](https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/summer-undergraduate-research-program) Kaiser Permanente's Clinical Consulting Master's Intern (Pasadena) was posted December 10 and came down by December 11. Mount Sinai, Johns Hopkins Medicine and Penn Medicine show no graduate statistics summer seat (read December 10). **Northwell Health** (Long Island, New York): a December batch of summer interns, including a Strategic Planning and Analytics seat open to graduate Data Science students; the rest are administration, marketing and investment seats (read December 11). [Northwell interns](https://jobs.northwell.edu/job-search-results/?keyword=intern) Intermountain Health shows only pharmacy, cook and radiology student seats on December 11. Mayo Clinic (30 open roles for \"intern 2027\") and Dana-Farber (Boston) show no graduate statistics seat on December 12. [Mayo search](https://jobs.mayoclinic.org/search-jobs/intern%202027)"
     },
     {
      "id": "kz-emp-plans",
      "title": "Health plans",
-     "detail": "**Highmark Health** (remote): Evaluation Analytics graduate intern came down by December 8, with no close date ever shown; Clinical & Population Health came down by November 26; a new Analytic Enablement seat is project management. **CVS Health** (New York): graduate Data Science intern open; its other 2027 seats are undergraduate. **Blue Shield of California** (Oakland, Long Beach): 2027 program dated June 14 to August 20; only actuarial and finance seats so far. SCAN Health Plan (Long Beach) posted its graduate data intern in May last cycle. [Last cycle's posting](https://simplify.jobs/p/94e3dc1e-3287-40a5-8a13-a3fcb9452c79) Humana's graduate analytics seat came down by November 10. Centene, Blue Cross Blue Shield of Michigan and Highmark Population Health: sent, rejected. **Cigna** (Bloomfield, Connecticut, and four other cities): the Evernorth Research Institute's Health & Clinical Outcomes Research intern takes master's students in epidemiology and biostatistics, posted November 5. Elevance, Molina and UnitedHealth Group: nothing that fits. Elevance's 2027 interns (CarelonRx, underwriting, audit, policy) and UnitedHealth Group's (sales, pharmacy, a PhD AI/ML seat) hold nothing statistical on November 23. Health Care Service Corporation (Chicago) has no 2027 analytics intern up on November 26; last cycle's Data Science and Analytics interns are gone. Independence Blue Cross (Philadelphia) runs an unpaid MPH-only internship. Blue Cross and Blue Shield of North Carolina (Durham, hybrid) runs a 10-week paid summer program that lists data and analytics among its areas; nothing is posted for 2027 yet. [Blue Cross NC students](https://www.bluecrossnc.com/careers/student-positions) **Blue Cross Blue Shield of Massachusetts** (Boston, Hingham): a Healthcare Data Analytics & Cost Reporting summer intern for bachelor's or master's students, posted December 3; its sister Strategy & Clinical Program seat is policy research. [BCBSMA careers](https://careers.bluecrossma.org/us/en/search-results?keywords=intern)"
+     "detail": "**Highmark Health** (remote): Evaluation Analytics graduate intern came down by December 8, with no close date ever shown; Clinical & Population Health came down by November 26; a new Analytic Enablement seat is project management. **CVS Health** (New York): graduate Data Science intern open; its other 2027 seats are undergraduate. **Blue Shield of California** (Oakland, Long Beach): 2027 program dated June 14 to August 20; only actuarial and finance seats so far. SCAN Health Plan (Long Beach) posted its graduate data intern in May last cycle. [Last cycle's posting](https://simplify.jobs/p/94e3dc1e-3287-40a5-8a13-a3fcb9452c79) Humana's graduate analytics seat came down by November 10. Centene, Blue Cross Blue Shield of Michigan and Highmark Population Health: sent, rejected. **Cigna** (Bloomfield, Connecticut, and four other cities): the Evernorth Research Institute's Health & Clinical Outcomes Research intern takes master's students in epidemiology and biostatistics, posted November 5. Elevance, Molina and UnitedHealth Group: nothing that fits. Elevance's 2027 interns (CarelonRx, underwriting, audit, policy) and UnitedHealth Group's (sales, pharmacy, a PhD AI/ML seat) hold nothing statistical on November 23. Health Care Service Corporation (Chicago) lists summer seats on December 12 but none in statistics; its master's-level ones include process consulting, project coordination and experience research. Independence Blue Cross (Philadelphia) runs an unpaid MPH-only internship. Blue Cross and Blue Shield of North Carolina (Durham, hybrid) runs a 10-week paid summer program that lists data and analytics among its areas; nothing is posted for 2027 yet. [Blue Cross NC students](https://www.bluecrossnc.com/careers/student-positions) **Blue Cross Blue Shield of Massachusetts** (Boston, Hingham): a Healthcare Data Analytics & Cost Reporting summer intern for bachelor's or master's students, posted December 3; its sister Strategy & Clinical Program seat is policy research. [BCBSMA careers](https://careers.bluecrossma.org/us/en/search-results?keywords=intern)"
     },
     {
      "id": "kz-emp-consulting",
@@ -1123,6 +1082,11 @@
    "id": "not-a-fit",
    "title": "Checked and not a fit",
    "items": [
+    {
+     "id": "kz-nf-dec12",
+     "title": "Dec 12: HCSC, Genentech AI, BioMarin Genomics, others",
+     "detail": "Health Care Service Corporation's Process Consultant Senior Intern takes master's students in statistics, but the work is process flow charts and quality improvement, with no statistics; its Project Coordinator and Experience Researcher seats are the same kind of work. [HCSC](https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Early-Careers---Process-Consultant-Senior-Intern_R0059483) Genentech's December 11 batch (Generative AI & Scientific Reasoning, AIBT, Ophthalmology computational biology, Prescient Design) is for PhD students; Biochemical and Cellular Pharmacology is lab work. [Genentech](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT_202612-131320) BioMarin's Genomics intern requires hands-on transcriptomics and RNA biology; Genomics Core is an undergraduate lab seat. [BioMarin](https://www.biomarin.com/job/intern-genomics/) Amgen's Regulatory Affairs (Obesity) intern takes master's students, but the work is preparing and archiving submissions. [Amgen](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Graduate-Intern---Regulatory-Affairs---Obesity_R-263453) Sanofi's second Process and CMC Data Science co-op is six months and built for engineering students. [Sanofi](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864640) Cigna's Business Analytics Intern is for rising seniors, and Alcon's Optics intern is for optics students. Vertex's Biostatistics intern asks for a PhD student with two or more years of graduate study done. [Vertex](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Internship--Biostatistics_REQ-30725-1)"
+    },
     {
      "id": "kz-nf-dec11",
      "title": "Dec 11: Genentech AI batch, BMS, Sanofi, Northwell, others",
@@ -1762,7 +1726,7 @@
      "id": "kz-blocked-browser",
      "title": "Read in the browser",
      "tags": [],
-     "detail": "Read on December 11 in the browser: UNC Health's job site, which blocks scripted reads (the same two master's seats, Strategy Analytics and Unified Quality, are still up; the rest are administration, pharmacy and nursing seats), and Northwell Health's job search (a December batch of summer interns; one analytics seat listed in Open now). Intermountain's site search failed in the browser; its Workday board was read directly. NewYork-Presbyterian, Fortrea and Kaiser were re-checked directly: the first two are still up, Kaiser's posting is gone. St. Jude's application form still loads. Regeneron's own careers site returns nothing to the sweep; its Workday board was read directly instead. TGen sits behind a bot check and was not retried; its Helios program is genomics."
+     "detail": "Read on December 12 in the browser: UNC Health's job site, which blocks scripted reads (the same two master's seats are still up; the other graduate seats on the first page are administration); St. Jude's program page (dates unchanged); Jefferson's application form (open); Emmes, Medpace, Manatt, NewYork-Presbyterian and Mayo Clinic's job search. Denali, Xencor and Children's Hospital Los Angeles: only the careers landing pages opened, with no intern seat on them, and their job lists were not read tonight. Regeneron's own careers site returns nothing to the sweep, so its Workday board was read directly; it has no statistics intern. TGen sits behind a bot check and was not retried; its Helios program is genomics."
     },
     {
      "id": "kz-blocked-unread",
