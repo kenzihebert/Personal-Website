@@ -1,6 +1,6 @@
 {
  "title": "Your search",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "generatedBy": "nightly research",
  "deadlines": [
   {
@@ -31,11 +31,6 @@
   {
    "date": "2026-12-31",
    "label": "Kaplan Life Care Planning statistics intern: listed deadline (Pittsburgh area)",
-   "status": "warning"
-  },
-  {
-   "date": "2026-12-31",
-   "label": "BMS Pharmacometrics summer intern closes (Princeton or Cambridge)",
    "status": "warning"
   },
   {
@@ -100,7 +95,7 @@
    "items": [
     {
      "id": "kz-start-diagnosis",
-     "title": "Genentech closes Thursday, St. Jude Friday",
+     "title": "Your interview rate holds up; send one by Thursday",
      "tags": [
       {
        "label": "Genentech Dec 17",
@@ -111,13 +106,13 @@
        "status": "critical"
       }
      ],
-     "detail": "**Interviews.** **Kite:** offers were due by mid-December; when you hear, put the outcome in Kite's note so this page can use it. **J&J Statistics & Decision Sciences:** the HireVue went in on December 12, so it waits on them. **Dexcom:** on the YUPRO recruiter call, ask for the Dexcom requisition number and who would employ and pay you. Never pay a fee, and hold back your Social Security and bank details until you have a written offer.\n\n**Your numbers:** 31 sent: 19 waiting, 3 interviews, 9 rejected. Nothing new in your store since December 12. Sent in the last 7 days: 0. In the last 14: 2 (December 1 and 7). Open rows not marked sent: 34. Closing by January 13: 10.\n\n**The five, two days on:** none marked sent. Genentech closes in three days and St. Jude asks for applications by Friday; both dates were re-read at the source tonight. If one of them is the only thing you send this week, make it Genentech: it closes outright, while St. Jude still reads applications until January 4.\n\n1. [Genentech Clinical Pharmacology, obesity](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711): closes Thursday, December 17\n2. [St. Jude Biostatistics and Data Science](https://www.applyweb.com/forms/STJUDEBI): apply by Friday, December 18 for full consideration\n3. [BioMarin Clinical Science](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV): remote, no close date shown\n4. [AstraZeneca Statistics](https://astrazeneca.eightfold.ai/careers/job/563877691872138): January 14\n5. [Vertex Statistical Programming](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1): January 15, rolling review"
+     "detail": "**Your numbers:** 31 sent, 3 interviews, 9 rejections. That is about one interview for every ten sent, and one for every three rejections. The slow part is sending: 2 in the last 14 days, 0 in the last 7.\n\n**One small ask:** send [Genentech Clinical Pharmacology, obesity](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711) by Thursday, December 17. Start from the letter you sent Genentech on December 1. If you already sent it, tick the row.\n\n**Interviews:** when Kite or J&J answers, put the outcome in that row's note. On the Dexcom recruiter call, ask for the requisition number and who would employ and pay you. Never pay a fee, and hold back your Social Security and bank details until you have a written offer."
     },
     {
      "id": "kz-start-this-week",
      "title": "This week, and the dates after it",
      "tags": [],
-     "detail": "**By Thursday, December 17:** Genentech. You sent a Genentech Clinical Pharmacology application on December 1, so start from that letter. **By Friday, December 18:** St. Jude. The cover letter has to name a faculty mentor; Subodh Selukar (survival analysis, trial methods) is the closest match to your work. The form needs an ApplyWeb account, so set that up first.\n\n**If you have time for a sixth:** Henry Ford Health Division of Biostatistics, by December 31. It uses the same form you filled in on October 14. [Henry Ford form](https://redcap.hfhs.org/redcap/surveys/?s=AX83M7JKYHH7A8TJ)\n\n**Other dates, all optional:** Genentech Perturb-seq (December 24, genomics); BMS Pharmacometrics, Manatt Health and Kaplan (December 31); NewYork-Presbyterian (January 2); UNC Health, two seats (January 5 at 5 pm ET; you have a personal contact at UNC who can pass your resume along); Vertex Clinical Pharmacology (January 15); GEMS (January 25); Ferguson RISE (January 31); Jefferson (February 15).\n\n**Your contacts:** GSK's US board still shows no statistics or data summer seat tonight (its only US intern posting is an MBA finance seat), so your GSK contact passing your resume to recruiters is the way in for now. Sanofi's two new summer seats (virology lab, product design) do not fit.\n\n**Records:** your 31 applications and three interviews are saved in this page's own store. The hand-kept record file still lists none of them; if you want them there too, ask for them to be copied over."
+     "detail": "1. **Thursday, December 17:** Genentech closes.\n2. **Friday, December 18:** [St. Jude](https://www.applyweb.com/forms/STJUDEBI), for full consideration. The cover letter has to name a faculty mentor; Subodh Selukar (survival analysis, trial methods) is the closest match. Set up the ApplyWeb account first.\n3. **Any day:** [BioMarin Clinical Science](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV), remote, no close date shown. BioMarin also has a new AI Data Scientist seat, listed below.\n\n**Next dates:** Genentech Perturb-seq (December 24, genomics); Henry Ford, Manatt and Kaplan (December 31); NewYork-Presbyterian (January 2); UNC Health, two seats (January 5, 5 pm ET; you have a contact there); AstraZeneca (January 14); Vertex, two seats (January 15).\n\n**Gone today:** BMS Pharmacometrics came down ahead of its December 31 date, and Northwell's posting is gone too. A listed close date can move up, so send the ones you want early."
     },
     {
      "id": "kz-start-how-hiring-works",
@@ -235,22 +230,6 @@
      "detail": "A paid summer research internship in the Division of Biostatistics, written for students *currently pursuing a graduate-level degree in statistics, biostatistics, or a closely related field*, with *proficiency in SAS or R*, so your R is enough. The work: statistical analysis plans, sample size calculations, data cleaning, analysis, visualization and reports, with a named mentor and a presentation at the end. **Dates:** applications *accepted through December 31, 2026*; interviews in January; interns chosen by February 13, 2027; 12 weeks, May to August 2027, 40 hours a week. **Pay:** $18 an hour. It is the same Public Health Sciences form you used for the Cancer Epidemiology seat on October 14 (cover letter, resume, transcripts; put Statistics and Analysis first in the priority grid). [Apply](https://redcap.hfhs.org/redcap/surveys/?s=AX83M7JKYHH7A8TJ)"
     },
     {
-     "id": "kz-bms-pmx-mechanistic",
-     "title": "BMS: Clinical Pharmacology & Pharmacometrics Intern",
-     "location": "Princeton, New Jersey, or Cambridge, Massachusetts",
-     "tags": [
-      {
-       "label": "Pharmacometrics, trials",
-       "status": "critical"
-      },
-      {
-       "label": "Closes Dec 31",
-       "status": "warning"
-      }
-     ],
-     "detail": "Reposted December 7 under a new title, same req and same December 31 close. One posting, two projects, and you are matched to one: **Pharmacometrics** (population PK, exposure-response and PK/PD modeling, machine learning, ODE-based mechanistic models) takes M.S. students in *Data Sciences, Mathematics or Statistics*; **Clinical pharmacology** (literature review, exploratory clinical data analyses, working with the biostatistics team on analysis datasets) takes M.S. students in Statistics among other fields. Modeling tools named include *R, SAS, NONMEM, Monolix*, so your R counts. $24 to $45 an hour; no visa sponsorship. It sits beside the Genentech Clinical Pharmacology row: same skills, later date. Closes December 31, req R1608952. [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608952)"
-    },
-    {
      "id": "kz-vertex-clin-pharm-pmx",
      "title": "Vertex: Clinical Pharmacology/Pharmacometrics Intern",
      "location": "Boston, Massachusetts",
@@ -350,6 +329,26 @@
       }
      ],
      "detail": "Work with Clinical Pharmacology Modeling and Simulation to *characterize clinical trial data* with statistical, pharmacometric or machine learning models, then write it up and present it. Open to a *Master's program for a Master's internship* once your first year is done, which it will be. A PhD is preferred, and so are mixed-effects and ODE modeling and NONMEM; your R and Python count, so name any mixed-models coursework. Ranks below Genentech Clinical Pharmacology for the same pharmacometrics gap. $35.34 to $41.20 an hour. Posted November 18, no deadline (Amgen reviews on a rolling basis), req R-260517. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/INTERN-Global-Patient-Safety--Summer-2027-_R-260517)"
+    },
+    {
+     "id": "kz-biomarin-ai-data-scientist",
+     "title": "BioMarin: AI Data Scientist Intern (clinical data)",
+     "location": "Remote (US)",
+     "tags": [
+      {
+       "label": "Clinical data science",
+       "status": "serious"
+      },
+      {
+       "label": "Remote",
+       "status": "good"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "You would build AI tools in Python for BioMarin's clinical data management group, such as automated checks on trial data and protocol deviation listings. It takes a *Master level degree candidate* in statistics, data science or similar, and needs strong Python plus *Experience in AI and machine learning models*. It has less statistics than BioMarin's Clinical Science seat, so send that one first. $24 to $50 an hour, 10 to 12 weeks from May or June 2027. The page says remote only, though its general text mentions on-site work, so ask. No requisition id or close date shown. [Apply](https://www.biomarin.com/job/intern-ai-data-scientist/)"
     },
     {
      "id": "kz-bsc-clinical-insights",
@@ -496,6 +495,22 @@
      "detail": "Machine learning and language processing on trial protocols, safety data and regulatory documents, including survival analysis. It is written for a PhD student, then adds *Master's students with strong applied experience may also be considered*, and it asks for strong Python with PyTorch or TensorFlow. Your XGBoost project is the applied experience to lead with. Lower odds than the other two Genmab seats. Posted October 19, req R18165. [Apply](https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Princeton-NJ/Clinical-Development-Data-Science-Intern_R18165)"
     },
     {
+     "id": "kz-moderna-data-management",
+     "title": "Moderna: Data Management Intern",
+     "location": "Cambridge, Massachusetts",
+     "tags": [
+      {
+       "label": "Clinical data, trials",
+       "status": "warning"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "You would review clinical trial data for errors, run trend analysis and help with testing and reconciliation across studies. It is open to a *Bachelor's or Master's degree program* in health sciences, data sciences or a related analytical field, with a 3.3 GPA preferred. It is data quality work with little modeling, so it ranks below Moderna's Biometrics seat. June 7 to August 20, 2027; no visa sponsorship. Posted November 5, req R20100, no close date shown. [Apply](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Data-Management_R20100)"
+    },
+    {
      "id": "kz-daiichi-aiml-pipelines",
      "title": "Daiichi Sankyo: AI/ML Automation Pipelines Intern",
      "location": "Basking Ridge, New Jersey",
@@ -612,22 +627,6 @@
       }
      ],
      "detail": "A 10-week paid program at NewYork-Presbyterian (private nonprofit academic health system), June 8 to August 13, 2027, $40 an hour. Interns are placed by department; one listed area is *Data Analytics & Business Intelligence* (dashboards, operational reporting, predictive analytics), so ask for that one. It requires *Completion of the first year of a graduate program by the start of the internship*, which you will have; preferred degrees are MPH, MHA, MBA and Business Analytics *or a related discipline*. Most placements are administration and strategy, so it ranks with the UNC Health seats, below the statistics rows. No relocation help. Job ID 00890753. Its posting ends January 2, 2027. [Apply](https://careers.nyp.org/us/en/job/00890753/Summer-2027-Graduate-Internship-Program)"
-    },
-    {
-     "id": "kz-northwell-strategic-planning-analytics",
-     "title": "Northwell Health: Strategic Planning and Analytics Intern",
-     "location": "Lake Success, New York (hybrid)",
-     "tags": [
-      {
-       "label": "Health analytics",
-       "status": "warning"
-      },
-      {
-       "label": "Close date not shown",
-       "status": "warning"
-      }
-     ],
-     "detail": "Posted December 1 by Northwell Health (private nonprofit system, New York). June to August 2027, full time, hybrid, $18 an hour, no housing or travel stipend. The office curates external market data and *analysis and interpret this data to make recommendations*; the posting takes graduate students majoring in Data Science among other fields. It is market strategy work with little statistics, so it ranks with the UNC Health and NewYork-Presbyterian seats. Requisition 201092. [Apply](https://jobs.northwell.edu/job-3/23936991/strategic-planning-and-analytics-intern-lake-success-ny/)"
     },
     {
      "id": "kz-medpace-clinical-intelligence",

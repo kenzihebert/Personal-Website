@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-15",
-   "ok": true,
-   "new_postings": 2,
-   "searches_run": 9,
-   "searches_dry": 7,
-   "boards_read_in_browser": 6,
-   "pushed": true,
-   "playbook_change": "v47: Sunday review; diagnosis = Genentech Boston unsent, send by 11-18; Organon/Incyte/UCB added to sweep proposals; CHLA and Xencor to weekly",
-   "notes": "Single run, Sunday. /api/apps unchanged since 11-13: 24 sent, 18 waiting, 1 interview, 5 rejected. Workday back: sweep 483 rows, 63/67 ok, 11 new, 2 fit (BMS Statistical Programming R1608542 closes 11-25, remote option; Amgen Knowledge Graph R-260625 remote). Liveness 22/22. fetch_posting_text 20/22 (St. Jude, Ferguson miss). National: Organon, Incyte, UCB dry. Explore: TIMI (PhD), Cleveland Clinic (undergrad). Browser: Organon, Incyte, UCB, Denali, Xencor, CHLA. Henry Ford not posted yet."
-  },
   {
    "date": "2026-11-16",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": "v76: shortlist movement only (0 of 5, day 2; Genentech named as the one if only one goes); Denali ATS key (dnli.wd1 Internships); Premera key; template-string rule widened to Daiichi; Vertex CP/PMx body date beats Workday end",
    "notes": "/api/apps: no change since 12-12. Sweep 63 ok, 4 blocked, 541 intern rows, 1 new (AZ Taipei), 0 fit. Liveness 34/34. GSK/Sanofi/UNC: no new fit (Sanofi Virology, Product Design new, not fit). Explore: Denali real board found via browser (8 interns, 0 fit), Premera dry, Nemours/Novant/Regence tenants not found. fetch_posting_text 29 saved, 5 JS/blocked."
+  },
+  {
+   "date": "2026-12-15",
+   "ok": true,
+   "new_postings": 2,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 0,
+   "pushed": true,
+   "playbook_change": "",
+   "notes": "81 boards ok. 23 new postings judged, 2 listed, 2 closed rows removed."
   }
  ],
  "postings": {
@@ -5743,11 +5743,11 @@
   },
   "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608952": {
    "company": "BMS",
-   "title": "Summer Intern Pharmacometrics R1608952",
-   "status": "open",
-   "note": "MS ok, closes 12-31",
+   "title": "Clinical Pharmacology & Pharmacometrics Intern",
+   "status": "closed",
+   "note": "Page refused and absent from the BMS board search on Dec 15, ahead of its Dec 31 close.",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608944": {
    "company": "BMS",
@@ -8460,10 +8460,12 @@
   },
   "https://jobs.northwell.edu/job-3/23936991/strategic-planning-and-analytics-intern-lake-success-ny/": {
    "id": "kz-northwell-strategic-planning-analytics",
-   "title": "Northwell Health: Strategic Planning and Analytics Intern",
+   "title": "Strategic Planning and Analytics Intern",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
-   "status": "open"
+   "last_seen": "2026-12-15",
+   "status": "closed",
+   "company": "Northwell Health",
+   "note": "404 on Dec 15."
   },
   "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112": {
    "id": "kz-bcbsma-health-data-analytics",
@@ -9042,6 +9044,190 @@
    "note": "lab",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Graduate-Intern---CMC--Summer-2027-_R-263380": {
+   "company": "Amgen",
+   "title": "Graduate Intern - CMC",
+   "status": "not-a-fit",
+   "note": "Manufacturing regulatory affairs; prefers a PhD candidate in biochemistry or similar.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359": {
+   "company": "Genentech",
+   "title": "Summer Intern - tPKPD",
+   "status": "not-a-fit",
+   "note": "Computer vision on microscopy images; master's allowed, but no trial or statistics work. Closes Dec 28.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852": {
+   "company": "Genentech",
+   "title": "Machine Learning Scientist Intern - AIDD",
+   "status": "not-a-fit",
+   "note": "Machine learning for drug discovery; off field. Closes Dec 28.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Biostatistics-Intern_R7537": {
+   "company": "Neurocrine",
+   "title": "Biostatistics Intern",
+   "status": "not-a-fit",
+   "note": "Requires a Ph.D. student in statistics or biostatistics. Closes Dec 19.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://www.kaiserpermanentejobs.org/job/renton/actuarial-services-bachelor-s-intern/641/104619641072": {
+   "company": "Kaiser Permanente",
+   "title": "Actuarial Services Bachelor's Intern",
+   "status": "not-a-fit",
+   "note": "Bachelor's seat.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://careers.medpace.com/jobs/14444": {
+   "company": "Medpace",
+   "title": "Data Engineer Intern",
+   "status": "not-a-fit",
+   "note": "Bachelor's seat in IT: ETL, warehousing, Power BI.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Co-op-Large-Molecule-Research--Cambridge--MA_R2865357": {
+   "company": "Sanofi",
+   "title": "Summer Co-op Large Molecule Research",
+   "status": "not-a-fit",
+   "note": "Lab seat, biology majors.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Co-op-Analytical-Sciences-Swiftwater-PA_R2865142": {
+   "company": "Sanofi",
+   "title": "Summer Co-op Analytical Sciences",
+   "status": "not-a-fit",
+   "note": "Lab assay seat.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Cambridge-MA/Manager-Commercial-Graduate-Program-Vaccines_R2867887-1": {
+   "company": "Sanofi",
+   "title": "Manager Commercial Graduate Program Vaccines",
+   "status": "not-a-fit",
+   "note": "MBA, graduating spring 2027.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://massgeneralbrigham.wd1.myworkdayjobs.com/en-US/MGBExternal/job/Boston-MA/Biomedical-Research-Intern_RQ4088247-1": {
+   "company": "Mass General Brigham",
+   "title": "Biomedical Research Intern",
+   "status": "not-a-fit",
+   "note": "Generic temporary requisition; high school diploma, no project described.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://hcsc.wd1.myworkdayjobs.com/en-US/HCSC_External/job/TX---Richardson/Early-Careers---Automation-Programmer-Intern_R0059484": {
+   "company": "HCSC",
+   "title": "Automation Programmer Intern",
+   "status": "not-a-fit",
+   "note": "Software seat.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://hcsc.wd1.myworkdayjobs.com/en-US/HCSC_External/job/IL---Chicago/Early-Careers---Process-Consultant-Intern_R0059485": {
+   "company": "HCSC",
+   "title": "Process Consultant Intern",
+   "status": "not-a-fit",
+   "note": "Rising seniors pursuing a bachelor's.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--Investigator-Site-Budgets---Contracts-and-Data-Integration---Reporting_R20170": {
+   "company": "Moderna",
+   "title": "Co-Op, Investigator Site Budgets & Contracts",
+   "status": "not-a-fit",
+   "note": "Budget and contract tracking in Excel.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://aah.wd115.myworkdayjobs.com/en-US/External/job/Carolinas-Medical-Center---1000-Blythe-Blvd-Charlotte-NC/Bloomberg-Healthcare-Early-College-Internship_R224536": {
+   "company": "Advocate Aurora",
+   "title": "Bloomberg Healthcare Early College Internship",
+   "status": "not-a-fit",
+   "note": "High school program.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Data-Privacy_R53313": {
+   "company": "Regeneron",
+   "title": "Data Privacy Intern",
+   "status": "not-a-fit",
+   "note": "Law students.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-R-D--Regulatory---Commercial-Law_R53312-1": {
+   "company": "Regeneron",
+   "title": "R&D, Regulatory & Commercial Law Intern",
+   "status": "not-a-fit",
+   "note": "Law students.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1": {
+   "company": "Regeneron",
+   "title": "Workplace Strategy & Planning Analytics Intern",
+   "status": "not-a-fit",
+   "note": "Takes statistics majors, but the data is office occupancy; no health content.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-2": {
+   "company": "Regeneron",
+   "title": "EHS Training & Analytics Intern",
+   "status": "not-a-fit",
+   "note": "Workplace safety training metrics.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/RENSSELAER/XMLNAME-2027-Co-op-QC-Analytical---Bioassay-Sciences--IOPS-_R50984-1": {
+   "company": "Regeneron",
+   "title": "Co-op QC Analytical & Bioassay Sciences",
+   "status": "not-a-fit",
+   "note": "Lab co-op.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/RENSSELAER/XMLNAME-2027-Co-op-Data-Analytics---Digital-Tools--IOPS-_R50983-1": {
+   "company": "Regeneron",
+   "title": "Co-op Data Analytics & Digital Tools (IOPS)",
+   "status": "not-a-fit",
+   "note": "Manufacturing data co-op.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://nyp.wd1.myworkdayjobs.com/en-US/nypcareers/job/NYPWeill-Cornell-Medical-Center/Summer-2027-Graduate-Internship-Program_00890753": {
+   "company": "NewYork-Presbyterian",
+   "title": "Summer 2027 Graduate Internship Program",
+   "status": "open",
+   "note": "Same job ID 00890753 as the row already listed. Ends Jan 2.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://www.biomarin.com/job/intern-ai-data-scientist/": {
+   "company": "BioMarin",
+   "title": "Intern, AI Data Scientist",
+   "status": "open",
+   "note": "Listed Dec 15. Remote, master's or rising senior, Python.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Data-Management_R20100": {
+   "company": "Moderna",
+   "title": "2027 Intern, Data Management",
+   "status": "open",
+   "note": "Listed Dec 15. Clinical data review, bachelor's or master's.",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   }
  },
  "people": {
