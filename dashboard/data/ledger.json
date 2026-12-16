@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-16",
-   "ok": true,
-   "new_postings": 2,
-   "searches_run": 7,
-   "searches_dry": 4,
-   "boards_read_in_browser": 5,
-   "pushed": true,
-   "playbook_change": "v48: Henry Ford Division of Biostatistics live on PHS form (diagnosis); Bayer master's seat came and went Sep 24 to Nov 16 (H23/H25 evidence); Cencora board key added",
-   "notes": "Single run. /api/apps unchanged since 11-13: 24 sent, 18 waiting, 1 interview, 5 rejected. Sweep 475 rows, 63/67 ok, 0 new. Liveness 24/24. New rows: Henry Ford Division of Biostatistics (REDCap form, no date), Northwestern Medicine IS intern (Dec 31, low). National: Cencora, Biogen, Bayer (dry), Jazz still 422. Explore: Northwestern/Cedars. Browser: Jefferson, Henry Ford form, Cencora, Bayer x3, Denali. fetch_posting_text 24/26; Henry Ford form text saved by hand."
-  },
   {
    "date": "2026-11-17",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": "",
    "notes": "81 boards ok. 23 new postings judged, 2 listed, 2 closed rows removed."
+  },
+  {
+   "date": "2026-12-16",
+   "ok": true,
+   "new_postings": 0,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 0,
+   "pushed": true,
+   "playbook_change": false,
+   "notes": "81 boards swept, none failed. 3 new postings judged, 0 added. 2 rejections."
   }
  ],
  "postings": {
@@ -9228,6 +9228,30 @@
    "note": "Listed Dec 15. Clinical data review, bachelor's or master's.",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15"
+  },
+  "https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/Summer-2027-Intern---Clinical-R-D_R-2026-51693": {
+   "company": "Alcon",
+   "title": "Summer 2027 Intern - Clinical R&D",
+   "status": "not-a-fit",
+   "note": "Computer vision on ultrasound and OCT images; wants biomedical, electrical or computer engineering, or data science",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847": {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - AI for Drug Discovery - Machine Learning Infrastructure",
+   "status": "not-a-fit",
+   "note": "Software engineering; computer science majors and a prior software internship or job",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  "https://massgeneralbrigham.wd1.myworkdayjobs.com/en-US/MGBExternal/job/20-Shattuck-Street--Boston-Thorn-Research-Building/Student-Intern-Per-Diem-RESEARCH-NEUROLOGY-dl_RQ4087446": {
+   "company": "Mass General Brigham",
+   "title": "Student Intern Per Diem, Research Neurology",
+   "status": "not-a-fit",
+   "note": "Per diem, 0 scheduled hours, high school diploma level, no statistics duties listed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
   }
  },
  "people": {

@@ -1,17 +1,17 @@
 {
  "title": "Your search",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "generatedBy": "nightly research",
  "deadlines": [
   {
    "date": "2026-12-17",
    "label": "Genentech Clinical Pharmacology intern, obesity combination modeling, closes (South San Francisco)",
-   "status": "warning"
+   "status": "critical"
   },
   {
    "date": "2026-12-18",
    "label": "St. Jude Biostatistics and Data Science internship: apply by this date for full consideration (Memphis)",
-   "status": "warning"
+   "status": "critical"
   },
   {
    "date": "2026-12-24",
@@ -95,24 +95,20 @@
    "items": [
     {
      "id": "kz-start-diagnosis",
-     "title": "Your interview rate holds up; send one by Thursday",
+     "title": "Two Genentech answers came back no; St. Jude is next",
      "tags": [
-      {
-       "label": "Genentech Dec 17",
-       "status": "critical"
-      },
       {
        "label": "St. Jude Dec 18",
        "status": "critical"
       }
      ],
-     "detail": "**Your numbers:** 31 sent, 3 interviews, 9 rejections. That is about one interview for every ten sent, and one for every three rejections. The slow part is sending: 2 in the last 14 days, 0 in the last 7.\n\n**One small ask:** send [Genentech Clinical Pharmacology, obesity](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711) by Thursday, December 17. Start from the letter you sent Genentech on December 1. If you already sent it, tick the row.\n\n**Interviews:** when Kite or J&J answers, put the outcome in that row's note. On the Dexcom recruiter call, ask for the requisition number and who would employ and pay you. Never pay a fee, and hold back your Social Security and bank details until you have a written offer."
+     "detail": "**Your numbers:** 31 sent, 3 interviews, 11 rejections. The two new ones are both Genentech: Biostatistics & Analytical Data Sciences (sent November 12) and Clinical Pharmacology, obesity trials (sent December 1). Each answer covers only that posting, and your other applications are unaffected.\n\n**One small ask:** send [St. Jude](https://www.applyweb.com/forms/STJUDEBI) by Friday, December 18. It is biostatistics work, it takes graduate students, and the letter can name the mentor whose work matches yours.\n\n**Interviews:** when Kite or J&J answers, put the outcome in that row's note. On the Dexcom recruiter call, ask for the requisition number and who would employ and pay you. Never pay a fee, and hold back your Social Security and bank details until you have a written offer."
     },
     {
      "id": "kz-start-this-week",
      "title": "This week, and the dates after it",
      "tags": [],
-     "detail": "1. **Thursday, December 17:** Genentech closes.\n2. **Friday, December 18:** [St. Jude](https://www.applyweb.com/forms/STJUDEBI), for full consideration. The cover letter has to name a faculty mentor; Subodh Selukar (survival analysis, trial methods) is the closest match. Set up the ApplyWeb account first.\n3. **Any day:** [BioMarin Clinical Science](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV), remote, no close date shown. BioMarin also has a new AI Data Scientist seat, listed below.\n\n**Next dates:** Genentech Perturb-seq (December 24, genomics); Henry Ford, Manatt and Kaplan (December 31); NewYork-Presbyterian (January 2); UNC Health, two seats (January 5, 5 pm ET; you have a contact there); AstraZeneca (January 14); Vertex, two seats (January 15).\n\n**Gone today:** BMS Pharmacometrics came down ahead of its December 31 date, and Northwell's posting is gone too. A listed close date can move up, so send the ones you want early."
+     "detail": "1. **Thursday, December 17:** [Genentech Clinical Pharmacology, obesity combinations](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711) closes. It is a separate posting from the two that said no, in the same department as one of them. Send it if you have time, after St. Jude.\n2. **Friday, December 18:** [St. Jude](https://www.applyweb.com/forms/STJUDEBI), for full consideration. The cover letter has to name a faculty mentor; Subodh Selukar (survival analysis, trial methods) is the closest match. Set up the ApplyWeb account first.\n3. **Any day:** [BioMarin Clinical Science](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV), remote, no close date shown. BioMarin also has a new AI Data Scientist seat, listed below.\n\n**Next dates:** Genentech Perturb-seq (December 24, genomics); Henry Ford, Manatt and Kaplan (December 31); NewYork-Presbyterian (January 2); UNC Health, two seats (January 5, 5 pm ET; you have a contact there); AstraZeneca (January 14); Vertex, two seats (January 15)."
     },
     {
      "id": "kz-start-how-hiring-works",
@@ -160,10 +156,10 @@
       },
       {
        "label": "Closes Dec 17",
-       "status": "warning"
+       "status": "critical"
       }
      ],
-     "detail": "A third Clinical Pharmacology seat, separate from the obesity-trials one you sent on December 1. Curate public trial data on body-weight change, adapt longitudinal models for single anti-obesity drugs, then build and compare models that predict combinations, with simulations across doses. Takes students *pursuing a Master's Degree*; majors include *Statistics*; asks for *Experience with R or Python* and familiarity with *longitudinal modeling concepts*. NONMEM or nlmixr2 is preferred, not required. $52 an hour, 12 weeks. Posted December 3, closes December 17, req 202611-130711. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711)"
+     "detail": "A third Clinical Pharmacology seat, separate from the obesity-trials one you sent on December 1, which came back as a no. Curate public trial data on body-weight change, adapt longitudinal models for single anti-obesity drugs, then build and compare models that predict combinations, with simulations across doses. Takes students *pursuing a Master's Degree*; majors include *Statistics*; asks for *Experience with R or Python* and familiarity with *longitudinal modeling concepts*. NONMEM or nlmixr2 is preferred, not required. $52 an hour, 12 weeks. Posted December 3, closes December 17, req 202611-130711. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711)"
     },
     {
      "id": "kz-stjude-biostat-ds",
@@ -176,7 +172,7 @@
       },
       {
        "label": "Apply by Dec 18",
-       "status": "warning"
+       "status": "critical"
       }
      ],
      "detail": "St. Jude Children's Research Hospital (private nonprofit), Department of Biostatistics and Office of Data Science. You are matched to one faculty mentor for a project in real-world data analysis, software or methods. Requires enrollment in *an accredited college/university graduate program* and a 3.0 GPA, so your degree qualifies. Listed mentors include Subodh Selukar (survival analysis, clinical trials methods), Sadie Mirzaei (survival analysis in a large observational study) and Haitao Pan (trial methods, causal inference). Full time May 24 to July 30, 2027, with a stipend; housing and travel are on you unless extra support is available. Your cover letter must say how this fits your goals and name the faculty who share your interests. Rolling review; *strongly encourage submitting before December 18, 2026*, and applications after January 4 are unlikely to be read. The page does not mention full-time conversion. [Program page](https://www.stjude.org/education-training/professional-development/internships/biostatistics.html) [Apply](https://www.applyweb.com/forms/STJUDEBI)"
