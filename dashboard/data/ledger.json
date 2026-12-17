@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-17",
-   "ok": true,
-   "new_postings": 1,
-   "searches_run": 10,
-   "searches_dry": 5,
-   "boards_read_in_browser": 4,
-   "pushed": true,
-   "playbook_change": "v49: diagnosis = BMS D&QS taken down 10 days early, treat posted dates as one week earlier; AstraZeneca Statistics Summer Intern (MS, R, Jan 14) added; Henry Ford biostat dated Dec 31; Denali and Corewell board keys",
-   "notes": "Single run. /api/apps unchanged since 11-13: 24 sent, 18 waiting, 1 interview, 5 rejected. Sweep 468 rows, 63/67 ok, 22 new, 1 fit (AZ Statistics R-264440). Liveness 24/26: AZ Lung closed, BMS D&QS removed early. National: Corewell, Verily, Alkermes (dry). Explore: Weill Cornell epi (not a fit). Browser: Denali, Alkermes, TGen (bot check, not read), Henry Ford form. fetch_posting_text 23/25 (St. Jude, Ferguson stubs as before)."
-  },
   {
    "date": "2026-11-18",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": false,
    "notes": "81 boards swept, none failed. 3 new postings judged, 0 added. 2 rejections."
+  },
+  {
+   "date": "2026-12-17",
+   "ok": true,
+   "new_postings": 3,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 0,
+   "pushed": true,
+   "playbook_change": "none",
+   "notes": "81 boards read, none failed. 7 judged, 3 added."
   }
  ],
  "postings": {
@@ -9252,6 +9252,62 @@
    "note": "Per diem, 0 scheduled hours, high school diploma level, no statistics duties listed",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16"
+  },
+  "https://bostonscientific.eightfold.ai/careers/job/563602814129935": {
+   "company": "Boston Scientific",
+   "title": "Urology Biostatistics Intern",
+   "status": "not-a-fit",
+   "note": "Requires a previous internship in its own Biostatistics department, plus SAS proficiency. Req 639321.",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Grad-Co-op---Environment--Health--Safety-and-Sustainability_R-263541": {
+   "company": "Amgen",
+   "title": "Grad Co-op, Environment, Health, Safety and Sustainability",
+   "status": "not-a-fit",
+   "note": "Part-time co-op, off field.",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043": {
+   "company": "Genentech",
+   "title": "2027 Summer Intern, Data and Digital Catalysts",
+   "status": "not-a-fit",
+   "note": "6 months, pathology lab tools and software product work.",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  "https://www.biomarin.com/job/intern-medical-affairs-implementation-science/": {
+   "company": "BioMarin",
+   "title": "Intern, Medical Affairs, Implementation Science",
+   "status": "not-a-fit",
+   "note": "PhD students or recent MPH graduates only.",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  "https://www.biomarin.com/job/intern-medical-affairs-real-world-evidence/": {
+   "company": "BioMarin",
+   "title": "Intern, Medical Affairs, Real World Evidence",
+   "status": "open",
+   "note": "On the page.",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  "https://astrazeneca.eightfold.ai/careers/job/563877692048100": {
+   "company": "AstraZeneca",
+   "title": "Summer 2027 Statistical Programming Intern",
+   "status": "open",
+   "note": "On the page. Closes 2027-01-07.",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  "https://jobs.mayoclinic.org/job/rochester/intern-graduate/33647/104683714016": {
+   "company": "Mayo Clinic",
+   "title": "Intern-Graduate (Mayo Clinic Platform)",
+   "status": "open",
+   "note": "On the page. Expires 2026-12-29. Project not described.",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   }
  },
  "people": {

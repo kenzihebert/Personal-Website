@@ -1,6 +1,6 @@
 {
  "title": "Your search",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "generatedBy": "nightly research",
  "deadlines": [
   {
@@ -16,6 +16,11 @@
   {
    "date": "2026-12-24",
    "label": "Genentech Perturb-seq & Statistical Modeling intern closes (South San Francisco; genomics)",
+   "status": "warning"
+  },
+  {
+   "date": "2026-12-29",
+   "label": "Mayo Clinic Platform graduate intern: posting expires (remote)",
    "status": "warning"
   },
   {
@@ -46,6 +51,11 @@
   {
    "date": "2027-01-05",
    "label": "UNC Health Administrative Internship Program applications close, 5 pm ET (North Carolina)",
+   "status": "warning"
+  },
+  {
+   "date": "2027-01-07",
+   "label": "AstraZeneca (Alexion) Statistical Programming intern closes (Boston)",
    "status": "warning"
   },
   {
@@ -95,20 +105,20 @@
    "items": [
     {
      "id": "kz-start-diagnosis",
-     "title": "Two Genentech answers came back no; St. Jude is next",
+     "title": "Nothing sent in the last 7 days; St. Jude is due tomorrow",
      "tags": [
       {
        "label": "St. Jude Dec 18",
        "status": "critical"
       }
      ],
-     "detail": "**Your numbers:** 31 sent, 3 interviews, 11 rejections. The two new ones are both Genentech: Biostatistics & Analytical Data Sciences (sent November 12) and Clinical Pharmacology, obesity trials (sent December 1). Each answer covers only that posting, and your other applications are unaffected.\n\n**One small ask:** send [St. Jude](https://www.applyweb.com/forms/STJUDEBI) by Friday, December 18. It is biostatistics work, it takes graduate students, and the letter can name the mentor whose work matches yours.\n\n**Interviews:** when Kite or J&J answers, put the outcome in that row's note. On the Dexcom recruiter call, ask for the requisition number and who would employ and pay you. Never pay a fee, and hold back your Social Security and bank details until you have a written offer."
+     "detail": "**Your numbers:** 31 sent, 3 interviews, 11 rejections. One of those went out in the last 14 days, and none in the last 7, while several of the best matches close by mid-January.\n\n**One small ask:** send [St. Jude](https://www.applyweb.com/forms/STJUDEBI) by Friday, December 18.\n\n**Interviews:** when Kite or J&J answers, put the outcome in that row's note. On the Dexcom recruiter call, ask for the requisition number and who would employ and pay you. Never pay a fee, and hold back your Social Security and bank details until you have a written offer."
     },
     {
      "id": "kz-start-this-week",
      "title": "This week, and the dates after it",
      "tags": [],
-     "detail": "1. **Thursday, December 17:** [Genentech Clinical Pharmacology, obesity combinations](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711) closes. It is a separate posting from the two that said no, in the same department as one of them. Send it if you have time, after St. Jude.\n2. **Friday, December 18:** [St. Jude](https://www.applyweb.com/forms/STJUDEBI), for full consideration. The cover letter has to name a faculty mentor; Subodh Selukar (survival analysis, trial methods) is the closest match. Set up the ApplyWeb account first.\n3. **Any day:** [BioMarin Clinical Science](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV), remote, no close date shown. BioMarin also has a new AI Data Scientist seat, listed below.\n\n**Next dates:** Genentech Perturb-seq (December 24, genomics); Henry Ford, Manatt and Kaplan (December 31); NewYork-Presbyterian (January 2); UNC Health, two seats (January 5, 5 pm ET; you have a contact there); AstraZeneca (January 14); Vertex, two seats (January 15)."
+     "detail": "1. **Thursday, December 17:** [Genentech Clinical Pharmacology, obesity combinations](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711) closes. Send it only if St. Jude is already done.\n2. **Friday, December 18:** [St. Jude](https://www.applyweb.com/forms/STJUDEBI), for full consideration. The cover letter has to name a faculty mentor; Subodh Selukar (survival analysis, trial methods) is the closest match. Set up the ApplyWeb account first.\n3. **This weekend:** the two BioMarin seats, [Clinical Science](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV) (remote) and the new [Real World Evidence](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odHcBfwr&c=quCaVfwV) (San Rafael). Neither shows a close date.\n\n**Next dates:** Genentech Perturb-seq (December 24, genomics); Mayo Clinic Platform (December 29, new); Henry Ford, Manatt and Kaplan (December 31); NewYork-Presbyterian (January 2); UNC Health, two seats (January 5, 5 pm ET; you have a contact there); AstraZeneca Statistical Programming (January 7, new); AstraZeneca Statistics (January 14); Vertex, two seats (January 15)."
     },
     {
      "id": "kz-start-how-hiring-works",
@@ -125,6 +135,38 @@
    "checkable": true,
    "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. Every row was re-checked on December 14 and all 34 are still up. No new posting fit tonight: the board sweep found one unseen intern row (a Taiwan medical seat), Sanofi's two new summer seats are lab and design work, and Denali's and Premera's boards have nothing that fits. The first five rows are the ones to send first; after that the order is fit with trials, devices and health analytics, then close date. Location does not affect the order. Genomics rows sit last.",
    "items": [
+    {
+     "id": "kz-stjude-biostat-ds",
+     "title": "St. Jude: Biostatistics and Data Science Intern",
+     "location": "Memphis, Tennessee (on site)",
+     "tags": [
+      {
+       "label": "Biostatistics, trials",
+       "status": "critical"
+      },
+      {
+       "label": "Apply by Dec 18",
+       "status": "critical"
+      }
+     ],
+     "detail": "St. Jude Children's Research Hospital (private nonprofit), Department of Biostatistics and Office of Data Science. You are matched to one faculty mentor for a project in real-world data analysis, software or methods. Requires enrollment in *an accredited college/university graduate program* and a 3.0 GPA, so your degree qualifies. Listed mentors include Subodh Selukar (survival analysis, clinical trials methods), Sadie Mirzaei (survival analysis in a large observational study) and Haitao Pan (trial methods, causal inference). Full time May 24 to July 30, 2027, with a stipend; housing and travel are on you unless extra support is available. Your cover letter must say how this fits your goals and name the faculty who share your interests. Rolling review; *strongly encourage submitting before December 18, 2026*, and applications after January 4 are unlikely to be read. The page does not mention full-time conversion. [Program page](https://www.stjude.org/education-training/professional-development/internships/biostatistics.html) [Apply](https://www.applyweb.com/forms/STJUDEBI)"
+    },
+    {
+     "id": "kz-genentech-clin-pharm-obesity-combo",
+     "title": "Genentech: Clinical Pharmacology Intern (obesity combos)",
+     "location": "South San Francisco (on site)",
+     "tags": [
+      {
+       "label": "Pharmacometrics, trials",
+       "status": "critical"
+      },
+      {
+       "label": "Closes Dec 17",
+       "status": "critical"
+      }
+     ],
+     "detail": "A third Clinical Pharmacology seat, separate from the obesity-trials one you sent on December 1, which came back as a no. Curate public trial data on body-weight change, adapt longitudinal models for single anti-obesity drugs, then build and compare models that predict combinations, with simulations across doses. Takes students *pursuing a Master's Degree*; majors include *Statistics*; asks for *Experience with R or Python* and familiarity with *longitudinal modeling concepts*. NONMEM or nlmixr2 is preferred, not required. $52 an hour, 12 weeks. Posted December 3, closes December 17, req 202611-130711. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711)"
+    },
     {
      "id": "kz-biomarin-clinical-science",
      "title": "BioMarin: Clinical Science Intern (growth trials)",
@@ -144,38 +186,6 @@
       }
      ],
      "detail": "Listed here since December 11. A 10 to 12-week remote summer project in BioMarin's Late Stage Clinical Development team (rare-disease biotech): *build multilevel (mixed-effects) models* on participant-level growth, dosing and lab data from vosoritide trials to find risk factors for overgrowth, working with clinical scientists and biostatisticians, then report and present it. Required: graduate training in biostatistics including *regression and longitudinal data analysis*, hands-on mixed-effects modeling, and R, SAS or Python. Open to a PhD student *or a Masters if have experience with data analysis*, which your Big Data Summer Institute and DESERT Aging Lab work show; time-to-event and risk prediction are listed as desired, which is your recurrence model. Name any mixed-models coursework. $24 to $50 an hour, May or June 2027 start. Req 29247, no close date shown. [Apply](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV)"
-    },
-    {
-     "id": "kz-genentech-clin-pharm-obesity-combo",
-     "title": "Genentech: Clinical Pharmacology Intern (obesity combos)",
-     "location": "South San Francisco (on site)",
-     "tags": [
-      {
-       "label": "Pharmacometrics, trials",
-       "status": "critical"
-      },
-      {
-       "label": "Closes Dec 17",
-       "status": "critical"
-      }
-     ],
-     "detail": "A third Clinical Pharmacology seat, separate from the obesity-trials one you sent on December 1, which came back as a no. Curate public trial data on body-weight change, adapt longitudinal models for single anti-obesity drugs, then build and compare models that predict combinations, with simulations across doses. Takes students *pursuing a Master's Degree*; majors include *Statistics*; asks for *Experience with R or Python* and familiarity with *longitudinal modeling concepts*. NONMEM or nlmixr2 is preferred, not required. $52 an hour, 12 weeks. Posted December 3, closes December 17, req 202611-130711. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711)"
-    },
-    {
-     "id": "kz-stjude-biostat-ds",
-     "title": "St. Jude: Biostatistics and Data Science Intern",
-     "location": "Memphis, Tennessee (on site)",
-     "tags": [
-      {
-       "label": "Biostatistics, trials",
-       "status": "critical"
-      },
-      {
-       "label": "Apply by Dec 18",
-       "status": "critical"
-      }
-     ],
-     "detail": "St. Jude Children's Research Hospital (private nonprofit), Department of Biostatistics and Office of Data Science. You are matched to one faculty mentor for a project in real-world data analysis, software or methods. Requires enrollment in *an accredited college/university graduate program* and a 3.0 GPA, so your degree qualifies. Listed mentors include Subodh Selukar (survival analysis, clinical trials methods), Sadie Mirzaei (survival analysis in a large observational study) and Haitao Pan (trial methods, causal inference). Full time May 24 to July 30, 2027, with a stipend; housing and travel are on you unless extra support is available. Your cover letter must say how this fits your goals and name the faculty who share your interests. Rolling review; *strongly encourage submitting before December 18, 2026*, and applications after January 4 are unlikely to be read. The page does not mention full-time conversion. [Program page](https://www.stjude.org/education-training/professional-development/internships/biostatistics.html) [Apply](https://www.applyweb.com/forms/STJUDEBI)"
     },
     {
      "id": "kz-astrazeneca-stats-summer",
@@ -208,6 +218,38 @@
       }
      ],
      "detail": "You work with statistical programmers and biostatisticians on AI tools for clinical trials: an automated clinical study report QC agent, an R app that builds tables and listings, and dummy analysis datasets from the analysis plan. Takes students *Currently enrolled in a Master degree in* statistics or biostatistics; the role pairs LLM tools with *R-based analytics tools (shiny app)*, so your R Shiny app is the lead line. Python and NLP are preferred, not required. $33 to $50 an hour, 11 weeks, May to August 2027. Rolling review; interviews January to April. Posted December 7, closes January 15, req REQ-31411. [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1)"
+    },
+    {
+     "id": "kz-biomarin-rwe",
+     "title": "BioMarin: Real World Evidence Intern",
+     "location": "San Rafael, CA",
+     "tags": [
+      {
+       "label": "Epidemiology, RWE",
+       "status": "critical"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "Epidemiology work on rare diseases: literature reviews, data displays and study reports from disease registries, and analysis plans for real world evidence studies. Open to a *Master's degree or PhD in Epidemiology, Public Health, Health Services Research, or related health discipline*. Required: *experience conducting reviews and syntheses of scientific literature*, so name any review you have done. 10 to 12 weeks starting May or June 2027, with a housing and travel allowance if you qualify. No requisition number shown. [Posting](https://www.biomarin.com/job/intern-medical-affairs-real-world-evidence/) [Apply](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odHcBfwr&c=quCaVfwV)"
+    },
+    {
+     "id": "kz-astrazeneca-stat-programming",
+     "title": "AstraZeneca (Alexion): Statistical Programming Intern",
+     "location": "Boston, MA (on site 3 days a week)",
+     "tags": [
+      {
+       "label": "Statistical programming, trials",
+       "status": "critical"
+      },
+      {
+       "label": "Closes Jan 7",
+       "status": "good"
+      }
+     ],
+     "detail": "Build tools that automate trial tables, safety narratives and SDTM data sets. Open to Bachelor's, Master's and PhD students in statistics, data science or a related field, graduating *after August 2027*, which you do. SAS is not mentioned; *Python, R, JSON, and REST API* are preferred, as is experience with language-model tools. June 7 to August 13, 2027, $39 to $41 an hour, no relocation help. Posted December 16. [Apply](https://astrazeneca.eightfold.ai/careers/job/563877692048100)"
     },
     {
      "id": "kz-henryford-biostat",
@@ -260,6 +302,26 @@
       }
      ],
      "detail": "Work beside biostatisticians on clinical research projects at a CRO: sample size and study design review, statistical analysis, summary reports and visualizations, QC of other statisticians' output, and analysis data sets. Open to a *currently enrolled Masters/PhD student in statistics or biostatistics* with *familiarity with SAS or R*, so your R is enough today. The posting names no summer or term and no pay; ask when you apply. Posted November 9, req 4347. [Apply](https://careers.emmes.com/jobs/4347?lang=en-us)"
+    },
+    {
+     "id": "kz-mayo-platform-graduate",
+     "title": "Mayo Clinic Platform: Graduate Intern",
+     "location": "Remote (US); based in Rochester, MN",
+     "tags": [
+      {
+       "label": "Health data, hospital system",
+       "status": "serious"
+      },
+      {
+       "label": "Remote",
+       "status": "good"
+      },
+      {
+       "label": "Closes Dec 29",
+       "status": "warning"
+      }
+     ],
+     "detail": "A 12-week summer placement from May 24 in Mayo's health data and technology group. The posting does not describe the project, so ask about it before you count on data work. Open to enrolled master's students. One gate to check with your program: *where applicable, the degree program must require an internship as a graduation requirement or offer as a credit option*. $20.50 an hour, no benefits, some travel possible. Job ID 397858. [Apply](https://jobs.mayoclinic.org/job/rochester/intern-graduate/33647/104683714016)"
     },
     {
      "id": "kz-daiichi-r-innovation",
