@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-18",
-   "ok": true,
-   "new_postings": 2,
-   "searches_run": 9,
-   "searches_dry": 6,
-   "boards_read_in_browser": 5,
-   "pushed": true,
-   "playbook_change": "v50: escalation diagnosis (five days with nothing recorded, Genentech closes 11-19), then drop and watch; Genentech Clinical Pharmacology and Amgen CMC Statistician found; Alnylam Greenhouse, Regeneron and GSK Workday keys",
-   "notes": "Single run. /api/apps unchanged since 11-13: 24 sent, 18 waiting, 1 interview, 5 rejected. Sweep 487 rows, 63/67 ok, 38 new, 2 fit. Liveness 25/25. National: AbbVie, Takeda, Alnylam, GSK, Regeneron (dry). Explore: AZ US intern list (no new fit). Browser: AbbVie x3, Alnylam, AZ x5, St. Jude, Michigan SPH. fetch_posting_text 23/25 (St. Jude, Ferguson stubs). Sanofi: no fit."
-  },
   {
    "date": "2026-11-19",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": "none",
    "notes": "81 boards read, none failed. 7 judged, 3 added."
+  },
+  {
+   "date": "2026-12-18",
+   "ok": true,
+   "new_postings": 8,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 0,
+   "pushed": true,
+   "playbook_change": false,
+   "notes": "Weeknight. Applied Medical, Medpace and Certara boards returned bad JSON; not investigated."
   }
  ],
  "postings": {
@@ -9308,6 +9308,46 @@
    "note": "On the page. Expires 2026-12-29. Project not described.",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Cell-Therapy-Analytical-Development--Ophthalmology---RPE-Characterization-_202612-132620": {
+   "company": "Genentech",
+   "title": "2027 Fall Intern, Cell Therapy Analytical Development",
+   "status": "not-a-fit",
+   "note": "Fall term, wet lab, life sciences majors",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development----Analytical-Development---Wet-Dry-Lab_202612-132465": {
+   "company": "Genentech",
+   "title": "2027 Fall Intern, Analytical Development Wet/Dry Lab",
+   "status": "not-a-fit",
+   "note": "Fall term, analytical chemistry",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Biotransformation-Group--Drug-Metabolism-and-Pharmacokinetics_202612-131860-1": {
+   "company": "Genentech",
+   "title": "2027 Summer Intern, Biotransformation DMPK",
+   "status": "not-a-fit",
+   "note": "PhD only, LC-MS lab work",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Co-Op---AI-Evaluation-and-Test-Engineering--Operational-Intelligence-_202612-132329": {
+   "company": "Genentech",
+   "title": "2027 Summer Intern, AI Evaluation and Test Engineering",
+   "status": "not-a-fit",
+   "note": "Software testing, CS majors",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Analytical-Development--Wet-Lab-_202612-132174": {
+   "company": "Genentech",
+   "title": "2027 Fall Intern, Analytical Development Wet Lab",
+   "status": "not-a-fit",
+   "note": "Wet lab, ADC chemistry",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   }
  },
  "people": {

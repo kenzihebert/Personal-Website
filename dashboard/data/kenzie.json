@@ -1,22 +1,12 @@
 {
  "title": "Your search",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "generatedBy": "nightly research",
  "deadlines": [
-  {
-   "date": "2026-12-17",
-   "label": "Genentech Clinical Pharmacology intern, obesity combination modeling, closes (South San Francisco)",
-   "status": "critical"
-  },
   {
    "date": "2026-12-18",
    "label": "St. Jude Biostatistics and Data Science internship: apply by this date for full consideration (Memphis)",
    "status": "critical"
-  },
-  {
-   "date": "2026-12-24",
-   "label": "Genentech Perturb-seq & Statistical Modeling intern closes (South San Francisco; genomics)",
-   "status": "warning"
   },
   {
    "date": "2026-12-29",
@@ -74,6 +64,11 @@
    "status": "warning"
   },
   {
+   "date": "2027-01-15",
+   "label": "Vertex Statistical Programming (remote) and Clinical Data Management interns close",
+   "status": "good"
+  },
+  {
    "date": "2027-01-25",
    "label": "Memorial Sloan Kettering GEMS master's program applications due (New York)",
    "status": "warning"
@@ -104,27 +99,27 @@
    "emphasis": "primary",
    "items": [
     {
-     "id": "kz-start-diagnosis",
-     "title": "Nothing sent in the last 7 days; St. Jude is due tomorrow",
+     "id": "kz-start-kite-final",
+     "title": "Kite final interview: Tuesday, December 22, 2 pm",
      "tags": [
       {
-       "label": "St. Jude Dec 18",
+       "label": "Interview Dec 22",
        "status": "critical"
       }
      ],
-     "detail": "**Your numbers:** 31 sent, 3 interviews, 11 rejections. One of those went out in the last 14 days, and none in the last 7, while several of the best matches close by mid-January.\n\n**One small ask:** send [St. Jude](https://www.applyweb.com/forms/STJUDEBI) by Friday, December 18.\n\n**Interviews:** when Kite or J&J answers, put the outcome in that row's note. On the Dexcom recruiter call, ask for the requisition number and who would employ and pay you. Never pay a fee, and hold back your Social Security and bank details until you have a written offer."
+     "detail": "**Your numbers:** 31 sent, 3 interviews, 11 rejections, 18 waiting. Kite is the closest to an offer.\n\n**One small ask:** by Monday, write down three short stories from your own work (a data cleaning problem you caught, your R Shiny app, a project you explained to non-statisticians) and two questions for the hiring manager, such as what a summer project looked like last year and how interns convert to full time.\n\n**Dexcom:** the recruiter says hiring managers are sending interview invitations now. Answer within a day when yours comes."
     },
     {
      "id": "kz-start-this-week",
      "title": "This week, and the dates after it",
      "tags": [],
-     "detail": "1. **Thursday, December 17:** [Genentech Clinical Pharmacology, obesity combinations](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711) closes. Send it only if St. Jude is already done.\n2. **Friday, December 18:** [St. Jude](https://www.applyweb.com/forms/STJUDEBI), for full consideration. The cover letter has to name a faculty mentor; Subodh Selukar (survival analysis, trial methods) is the closest match. Set up the ApplyWeb account first.\n3. **This weekend:** the two BioMarin seats, [Clinical Science](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV) (remote) and the new [Real World Evidence](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odHcBfwr&c=quCaVfwV) (San Rafael). Neither shows a close date.\n\n**Next dates:** Genentech Perturb-seq (December 24, genomics); Mayo Clinic Platform (December 29, new); Henry Ford, Manatt and Kaplan (December 31); NewYork-Presbyterian (January 2); UNC Health, two seats (January 5, 5 pm ET; you have a contact there); AstraZeneca Statistical Programming (January 7, new); AstraZeneca Statistics (January 14); Vertex, two seats (January 15)."
+     "detail": "1. **Friday, December 18:** [St. Jude](https://www.applyweb.com/forms/STJUDEBI), for full consideration; applications after January 4 are unlikely to be read.\n2. **This weekend:** the two new Vertex seats, [Statistical Programming (remote)](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1) and [Clinical Data Management](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1). Vertex reviews on a rolling basis.\n3. **Tuesday, December 22, 2 pm:** Kite final interview.\n\n**Next dates:** Mayo Clinic Platform (December 29); Henry Ford, Manatt and Kaplan (December 31); NewYork-Presbyterian (January 2); UNC Health, two seats (January 5, 5 pm ET; you have a contact there); AstraZeneca Statistical Programming (January 7); AstraZeneca Statistics (January 14); Vertex, four seats (January 15); Ferguson RISE (January 31)."
     },
     {
      "id": "kz-start-how-hiring-works",
      "title": "How this field hires a master's student",
      "tags": [],
-     "detail": "Big pharma posts statistics seats from September to January, and many of its methods seats ask for a PhD. The master's openings are in programming, pharmacometrics, clinical data and real-world evidence. December brings a second wave, but much of it is closed to you: Genentech's latest AI seats and Vertex's Biostatistics and Real World Evidence seats all ask for PhD students. CROs hire master's statisticians at volume but later, in spring. Southern California device companies run their own cycles; Edwards' other tracks ran January to April last year. Hospital systems and research institutes run their own calendars into February and March."
+     "detail": "Big pharma posts statistics seats from September to January, and many of its methods seats ask for a PhD. The master's openings are in programming, pharmacometrics, clinical data and real-world evidence; Vertex alone now has four master's seats closing January 15. CROs hire master's statisticians at volume but later, in spring. Southern California device companies run their own cycles; Edwards' other tracks ran January to April last year. Hospital systems and research institutes run their own calendars into February and March."
     }
    ]
   },
@@ -152,20 +147,84 @@
      "detail": "St. Jude Children's Research Hospital (private nonprofit), Department of Biostatistics and Office of Data Science. You are matched to one faculty mentor for a project in real-world data analysis, software or methods. Requires enrollment in *an accredited college/university graduate program* and a 3.0 GPA, so your degree qualifies. Listed mentors include Subodh Selukar (survival analysis, clinical trials methods), Sadie Mirzaei (survival analysis in a large observational study) and Haitao Pan (trial methods, causal inference). Full time May 24 to July 30, 2027, with a stipend; housing and travel are on you unless extra support is available. Your cover letter must say how this fits your goals and name the faculty who share your interests. Rolling review; *strongly encourage submitting before December 18, 2026*, and applications after January 4 are unlikely to be read. The page does not mention full-time conversion. [Program page](https://www.stjude.org/education-training/professional-development/internships/biostatistics.html) [Apply](https://www.applyweb.com/forms/STJUDEBI)"
     },
     {
-     "id": "kz-genentech-clin-pharm-obesity-combo",
-     "title": "Genentech: Clinical Pharmacology Intern (obesity combos)",
-     "location": "South San Francisco (on site)",
+     "id": "kz-vertex-stat-programming-remote",
+     "title": "Vertex: Statistical Programming Intern (remote)",
+     "location": "Remote (US); based in Boston, MA",
      "tags": [
       {
-       "label": "Pharmacometrics, trials",
+       "label": "Statistical programming, trials",
        "status": "critical"
       },
       {
-       "label": "Closes Dec 17",
-       "status": "critical"
+       "label": "Closes Jan 15",
+       "status": "good"
       }
      ],
-     "detail": "A third Clinical Pharmacology seat, separate from the obesity-trials one you sent on December 1, which came back as a no. Curate public trial data on body-weight change, adapt longitudinal models for single anti-obesity drugs, then build and compare models that predict combinations, with simulations across doses. Takes students *pursuing a Master's Degree*; majors include *Statistics*; asks for *Experience with R or Python* and familiarity with *longitudinal modeling concepts*. NONMEM or nlmixr2 is preferred, not required. $52 an hour, 12 weeks. Posted December 3, closes December 17, req 202611-130711. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711)"
+     "detail": "A second Vertex programming seat, separate from the Boston one: you build a reusable R template and an R Shiny app that make demographic, adverse event, safety and efficacy tables straight from ADaM datasets, then present it to the Statistical Programming group. Your R Shiny work is the lead line. Takes graduate students; *You must be enrolled in an advanced degree program if graduating before August 2027*, which you are. $26 to $50 an hour, May to August 2027. Rolling review, closes January 15, req REQ-31410. [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1)"
+    },
+    {
+     "id": "kz-vertex-stat-programming",
+     "title": "Vertex: Statistical Programming Intern",
+     "location": "Boston, Massachusetts",
+     "tags": [
+      {
+       "label": "Statistical programming, trials",
+       "status": "critical"
+      },
+      {
+       "label": "Closes Jan 15",
+       "status": "good"
+      }
+     ],
+     "detail": "You work with statistical programmers and biostatisticians on AI tools for clinical trials: an automated clinical study report QC agent, an R app that builds tables and listings, and dummy analysis datasets from the analysis plan. Takes students *Currently enrolled in a Master degree in* statistics or biostatistics; the role pairs LLM tools with *R-based analytics tools (shiny app)*, so your R Shiny app is the lead line. Python and NLP are preferred, not required. $33 to $50 an hour, 11 weeks, May to August 2027. Rolling review; interviews January to April. Posted December 7, closes January 15, req REQ-31411. [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1)"
+    },
+    {
+     "id": "kz-vertex-clinical-data-mgmt",
+     "title": "Vertex: Clinical Data Management Intern",
+     "location": "Boston, MA",
+     "tags": [
+      {
+       "label": "Clinical data, trials",
+       "status": "serious"
+      },
+      {
+       "label": "Closes Jan 15",
+       "status": "good"
+      }
+     ],
+     "detail": "Clinical Data Management sits in Global Clinical Operations and makes sure trial data is captured to ICH-GCP and protocol standards. Same track as your Kite interview, so you can speak to it. Rolling review, closes January 15, req REQ-31417. [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1)"
+    },
+    {
+     "id": "kz-astrazeneca-stats-summer",
+     "title": "AstraZeneca: Statistics Summer Intern",
+     "location": "Gaithersburg, Maryland (on site 3 days a week)",
+     "tags": [
+      {
+       "label": "Biostatistics, trials",
+       "status": "critical"
+      },
+      {
+       "label": "Closes Jan 14",
+       "status": "good"
+      }
+     ],
+     "detail": "Written for *Master's and doctoral students studying Statistics, Biostatistics or a related field*: apply statistical methods to a clinical trial design problem, code simulations, analysis and visualization, and present the result. *Proficiency in R programming is required*; trial design experience is preferred. You must graduate *after August 2027*, which you do. 12 weeks, May 24 to August 13, 2027; relocation help for nonlocal students. $41.50 to $48 an hour. Posted November 16, closes January 14, 2027, req R-264440. Lead with the breast-cancer recurrence model and the R Shiny app. The ASA 2027 list confirms 4 to 5 seats, *PhD (preferred) or MS candidates*, and names Jesse Helman as the contact; it gives January 31, but the posting itself closes January 14, so go by January 14. [ASA listing](https://stattrak.amstat.org/2026/11/06/2027-internships/) [Apply](https://astrazeneca.eightfold.ai/careers/job/563877691872138)"
+    },
+    {
+     "id": "kz-amgen-evidence-implementation",
+     "title": "Amgen: Grad Intern, Evidence Implementation",
+     "location": "Remote (US)",
+     "tags": [
+      {
+       "label": "Health services research",
+       "status": "warning"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "Medical Affairs seat that works on getting trial evidence and guidelines into clinical practice. Open to master's students who finish their first year before the internship starts. Preferred: *Population or Public Health, Health Services Research*; less statistics than your other rows. $35.34 to $41.20 an hour. Req R-264952. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Evidence-Implementation--Summer-2027-_R-264952)"
     },
     {
      "id": "kz-biomarin-clinical-science",
@@ -186,38 +245,6 @@
       }
      ],
      "detail": "Listed here since December 11. A 10 to 12-week remote summer project in BioMarin's Late Stage Clinical Development team (rare-disease biotech): *build multilevel (mixed-effects) models* on participant-level growth, dosing and lab data from vosoritide trials to find risk factors for overgrowth, working with clinical scientists and biostatisticians, then report and present it. Required: graduate training in biostatistics including *regression and longitudinal data analysis*, hands-on mixed-effects modeling, and R, SAS or Python. Open to a PhD student *or a Masters if have experience with data analysis*, which your Big Data Summer Institute and DESERT Aging Lab work show; time-to-event and risk prediction are listed as desired, which is your recurrence model. Name any mixed-models coursework. $24 to $50 an hour, May or June 2027 start. Req 29247, no close date shown. [Apply](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odicBfw2&c=quCaVfwV)"
-    },
-    {
-     "id": "kz-astrazeneca-stats-summer",
-     "title": "AstraZeneca: Statistics Summer Intern",
-     "location": "Gaithersburg, Maryland (on site 3 days a week)",
-     "tags": [
-      {
-       "label": "Biostatistics, trials",
-       "status": "critical"
-      },
-      {
-       "label": "Closes Jan 14",
-       "status": "good"
-      }
-     ],
-     "detail": "Written for *Master's and doctoral students studying Statistics, Biostatistics or a related field*: apply statistical methods to a clinical trial design problem, code simulations, analysis and visualization, and present the result. *Proficiency in R programming is required*; trial design experience is preferred. You must graduate *after August 2027*, which you do. 12 weeks, May 24 to August 13, 2027; relocation help for nonlocal students. $41.50 to $48 an hour. Posted November 16, closes January 14, 2027, req R-264440. Lead with the breast-cancer recurrence model and the R Shiny app. The ASA 2027 list confirms 4 to 5 seats, *PhD (preferred) or MS candidates*, and names Jesse Helman as the contact; it gives January 31, but the posting itself closes January 14, so go by January 14. [ASA listing](https://stattrak.amstat.org/2026/11/06/2027-internships/) [Apply](https://astrazeneca.eightfold.ai/careers/job/563877691872138)"
-    },
-    {
-     "id": "kz-vertex-stat-programming",
-     "title": "Vertex: Statistical Programming Intern",
-     "location": "Boston, Massachusetts",
-     "tags": [
-      {
-       "label": "Statistical programming, trials",
-       "status": "critical"
-      },
-      {
-       "label": "Closes Jan 15",
-       "status": "good"
-      }
-     ],
-     "detail": "You work with statistical programmers and biostatisticians on AI tools for clinical trials: an automated clinical study report QC agent, an R app that builds tables and listings, and dummy analysis datasets from the analysis plan. Takes students *Currently enrolled in a Master degree in* statistics or biostatistics; the role pairs LLM tools with *R-based analytics tools (shiny app)*, so your R Shiny app is the lead line. Python and NLP are preferred, not required. $33 to $50 an hour, 11 weeks, May to August 2027. Rolling review; interviews January to April. Posted December 7, closes January 15, req REQ-31411. [Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1)"
     },
     {
      "id": "kz-biomarin-rwe",
@@ -655,22 +682,6 @@
      "detail": "Same program and terms as the Strategy Analytics seat, placed in the medical center's quality department: research, data analysis and recommendations to improve care. Master's students only, May 17 to August 6, 2027. A separate cover letter is needed for each posting. Ranked below Strategy Analytics because the posting leans on healthcare administration more than statistics. You have a personal contact at UNC who can pass your resume along; mention the posting to them when you apply. The posting names the State as legal employer, unlike the Strategy Analytics seat. Job ID 254677. [Apply](https://jobs.unchealthcare.org/jobs/18508345-grad-student-unified-quality-medical-center-ses)"
     },
     {
-     "id": "kz-bcbsma-health-data-analytics",
-     "title": "BCBS Massachusetts: Health Data Analytics Intern",
-     "location": "Hingham or Boston, Massachusetts (hybrid)",
-     "tags": [
-      {
-       "label": "Health analytics, health plan",
-       "status": "serious"
-      },
-      {
-       "label": "Close date not shown",
-       "status": "warning"
-      }
-     ],
-     "detail": "Posted December 3 (Blue Cross Blue Shield of Massachusetts is a private nonprofit plan). Summer intern on the Cost, Trend and Reporting team: build a database tool for high-cost members, automated reports and *interactive dashboards, or BI visualizations (using Tableau, Power BI, or Excel)*, and analyze *clinical and financial data to pinpoint cost drivers*. Open to students *pursuing a Bachelor's or Master's degree* in data analytics or *a related quantitative field*; advanced Excel required, SQL and Tableau preferred, so your Tableau and SQL meet it. Claims-data health analytics, ranked with the health-plan rows. Req R09112. [Apply](https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112)"
-    },
-    {
      "id": "kz-nyp-grad-intern",
      "title": "NewYork-Presbyterian: Summer 2027 Graduate Intern",
      "location": "New York, New York (on site)",
@@ -717,22 +728,6 @@
       }
      ],
      "detail": "Genomics Experience for Master's Students, in MSK's Department of Epidemiology & Biostatistics (private nonprofit cancer center). A 12-week paid summer program built for master's students: you must be *currently matriculated in a master level program (biostatistics, statistics or related field)*, so there is no PhD gate. Runs May 17 to August 6, 2027, with a stipend and a nominal housing payment. Listed last because the work is genomic team science. Needs a statement of interest (about 500 words), **letters of recommendation** (the page says two in one place and three in another, so line up three or email to ask) and a resume, all in one email to the address on the program page; due Monday, January 25, 2027. The page does not mention full-time conversion. [Apply](https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/gems)"
-    },
-    {
-     "id": "kz-genentech-perturbseq-stats",
-     "title": "Genentech: Perturb-seq & Statistical Modeling Intern",
-     "location": "South San Francisco (on site)",
-     "tags": [
-      {
-       "label": "Statistical modeling, genomics",
-       "status": "warning"
-      },
-      {
-       "label": "Closes Dec 24",
-       "status": "warning"
-      }
-     ],
-     "detail": "Posted December 10, closes December 24. 12 weeks from May or June 2027 in Genentech's AI for Biology and Translation group: build statistical models that estimate how strongly each cell was perturbed in single-cell CRISPR screens. Open to students *pursuing a Master's Degree*, Biostatistics is a listed major, and it asks for *Proficiency in Python or R* and a solid base in statistical modeling. It is single-cell genomics work, so it sits last with the other genomics rows. $41 to $52 an hour. Req 202612-131159. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Perturb-seq---Statistical-Modeling--AIBT-_202612-131159)"
     },
     {
      "id": "kz-amgen-target-safety",
