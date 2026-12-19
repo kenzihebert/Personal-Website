@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-19",
-   "ok": true,
-   "new_postings": 3,
-   "searches_run": 8,
-   "searches_dry": 5,
-   "boards_read_in_browser": 6,
-   "pushed": true,
-   "playbook_change": "v51: new diagnosis = sends follow named dates, 13 undated rows; asked her to self-date Daiichi R Innovation and Genmab Biostatistics for 11-22 (H26); BMS Data Science MS/PhD and Amgen Global Patient Safety found; Premier, Trinity, Insulet, Zimmer, Syneos keys",
-   "notes": "Single run. /api/apps: Genentech PD Data Sciences ticked 11-18; 25 sent, 19 waiting, 1 interview, 5 rejected. Sweep 479 rows, 63/67 ok, 17 new, 2 fit; Sanofi Swiftwater pool found by direct Workday search. Liveness 26/27 (Genentech Boston gone after tick). National: Zimmer Biomet, Syneos, Dana-Farber, Premier, Insulet (dry). Explore: Trinity Health (dry). Browser: Zimmer x2, Syneos x2, Dana-Farber x2, Denali x2, BSC HEMA. fetch_posting_text 27/29 (St. Jude, Ferguson stubs)."
-  },
   {
    "date": "2026-11-20",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": false,
    "notes": "Weeknight. Applied Medical, Medpace and Certara boards returned bad JSON; not investigated."
+  },
+  {
+   "date": "2026-12-19",
+   "ok": true,
+   "new_postings": 9,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 0,
+   "pushed": true,
+   "playbook_change": false,
+   "notes": "Saturday run. 2 rows added, 2 removed. Applied Medical, Medpace and Certara boards failed with JSONDecodeError. First background gather wrote an empty digest; foreground rerun worked."
   }
  ],
  "postings": {
@@ -3131,11 +3131,12 @@
    "last_seen": "2026-11-19"
   },
   "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Global-Patient-Safety--Summer-2027-_R-260757": {
-   "title": "Amgen Grad Intern - Clinical Science, Late Stage Oncology (Summer 2027)",
-   "note": "listed 11-25 after reading body: trial data review, master's eligible, pharmacy preferred",
+   "title": "Grad Intern, Clinical Science (oncology)",
+   "note": "Workday returns permission denied, posting taken down",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-14",
-   "status": "open"
+   "last_seen": "2026-12-19",
+   "status": "gone",
+   "company": "Amgen"
   },
   "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Execution--Operations---Strategy--Summer-2027-_R-259964": {
    "title": "Amgen Undergrad Intern – R&D Execution, Operations & Strategy (Summer 2027)",
@@ -9348,6 +9349,62 @@
    "note": "Wet lab, ADC chemistry",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Biochemical-Cellular-Pharmacology_202612-132013-1": {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Biochemical Cellular Pharmacology",
+   "status": "not-a-fit",
+   "note": "wet lab, cell culture",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Drug-Metabolism-and-Pharmacokinetics--DMPK--in-vitro-ADME-and-PK-Modeling_202612-131329": {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - DMPK in vitro ADME and PK Modeling",
+   "status": "not-a-fit",
+   "note": "hands-on lab and LC-MS/MS required",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1": {
+   "company": "Vertex",
+   "title": "Summer 2027 Intern, Analytical Development Drug Substance Control Strategy",
+   "status": "not-a-fit",
+   "note": "chemistry lab, HPLC",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/479394": {
+   "company": "Providence",
+   "title": "Clinical Student Intern",
+   "status": "not-a-fit",
+   "note": "clinical care student role, no data work",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Lisbon/Internship--Gov-Affairs--Market-Access-and-Communication_453114-1": {
+   "company": "GSK",
+   "title": "Internship: Gov Affairs, Market Access and Communication",
+   "status": "not-a-fit",
+   "note": "Lisbon",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/sterbro/Oncology-Medical-Affairs-Student-Worker_R2879353": {
+   "company": "Sanofi",
+   "title": "Oncology Medical Affairs Student Worker",
+   "status": "not-a-fit",
+   "note": "Copenhagen, Danish required",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
+  },
+  "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/sterbro/Medical-Affairs-Intern---Neurology_R2882716": {
+   "company": "Sanofi",
+   "title": "Medical Affairs Intern - Neurology",
+   "status": "not-a-fit",
+   "note": "Copenhagen",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
   }
  },
  "people": {

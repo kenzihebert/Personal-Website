@@ -1,13 +1,8 @@
 {
  "title": "Your search",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "generatedBy": "nightly research",
  "deadlines": [
-  {
-   "date": "2026-12-18",
-   "label": "St. Jude Biostatistics and Data Science internship: apply by this date for full consideration (Memphis)",
-   "status": "critical"
-  },
   {
    "date": "2026-12-29",
    "label": "Mayo Clinic Platform graduate intern: posting expires (remote)",
@@ -27,6 +22,11 @@
    "date": "2026-12-31",
    "label": "Kaplan Life Care Planning statistics intern: listed deadline (Pittsburgh area)",
    "status": "warning"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Genentech Early Clinical Development (Ophthalmology & Biostatistics) intern closes",
+   "status": "serious"
   },
   {
    "date": "2027-01-02",
@@ -67,6 +67,11 @@
    "date": "2027-01-15",
    "label": "Vertex Statistical Programming (remote) and Clinical Data Management interns close",
    "status": "good"
+  },
+  {
+   "date": "2027-01-15",
+   "label": "Vertex Clinical Trial Strategy & Delivery intern (remote) closes",
+   "status": "warning"
   },
   {
    "date": "2027-01-25",
@@ -131,20 +136,36 @@
    "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. Every row was re-checked on December 14 and all 34 are still up. No new posting fit tonight: the board sweep found one unseen intern row (a Taiwan medical seat), Sanofi's two new summer seats are lab and design work, and Denali's and Premera's boards have nothing that fits. The first five rows are the ones to send first; after that the order is fit with trials, devices and health analytics, then close date. Location does not affect the order. Genomics rows sit last.",
    "items": [
     {
-     "id": "kz-stjude-biostat-ds",
-     "title": "St. Jude: Biostatistics and Data Science Intern",
-     "location": "Memphis, Tennessee (on site)",
+     "id": "kz-genentech-ecd-ophtho-biostat",
+     "title": "Genentech: Early Clinical Development Intern (biostatistics)",
+     "location": "South San Francisco, CA",
      "tags": [
       {
        "label": "Biostatistics, trials",
-       "status": "critical"
+       "status": "good"
       },
       {
-       "label": "Apply by Dec 18",
-       "status": "critical"
+       "label": "Closes Jan 1",
+       "status": "serious"
       }
      ],
-     "detail": "St. Jude Children's Research Hospital (private nonprofit), Department of Biostatistics and Office of Data Science. You are matched to one faculty mentor for a project in real-world data analysis, software or methods. Requires enrollment in *an accredited college/university graduate program* and a 3.0 GPA, so your degree qualifies. Listed mentors include Subodh Selukar (survival analysis, clinical trials methods), Sadie Mirzaei (survival analysis in a large observational study) and Haitao Pan (trial methods, causal inference). Full time May 24 to July 30, 2027, with a stipend; housing and travel are on you unless extra support is available. Your cover letter must say how this fits your goals and name the faculty who share your interests. Rolling review; *strongly encourage submitting before December 18, 2026*, and applications after January 4 are unlikely to be read. The page does not mention full-time conversion. [Program page](https://www.stjude.org/education-training/professional-development/internships/biostatistics.html) [Apply](https://www.applyweb.com/forms/STJUDEBI)"
+     "detail": "Early-stage trial design with clinician-scientists and biostatisticians. Asks for a master's in biostatistics, R or Python, and mixed-effects or Bayesian models; $52 an hour. Requisition 202612-132330.\n\n[Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Early-Clinical-Development--Ophthalmology---Biostatistics-_202612-132330)"
+    },
+    {
+     "id": "kz-vertex-clinical-trial-strategy-remote",
+     "title": "Vertex: Clinical Trial Strategy & Delivery Intern (remote)",
+     "location": "Remote (US); based in Boston, MA",
+     "tags": [
+      {
+       "label": "Clinical research, trials",
+       "status": "good"
+      },
+      {
+       "label": "Closes Jan 15",
+       "status": "warning"
+      }
+     ],
+     "detail": "Trial planning and delivery work on the clinical operations side, remote, May to August 2027, $20 to $32 an hour. Prior trial experience is not required. Requisition REQ-31430.\n\n[Apply](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1)"
     },
     {
      "id": "kz-vertex-stat-programming-remote",
@@ -628,26 +649,6 @@
       }
      ],
      "detail": "A remote statistics seat in Amgen Operations, May to August 2027, *Guided by experienced statisticians* on Quality, Regulatory and Process Development questions and on automated analyses. It is a master's internship (you need one year of the master's done by May, which you will); preferred: a concentration in applied or *Non-clinical Biostatistics*, Data Science, and R, SAS, JMP or Minitab. Manufacturing data, not patients, so it ranks below the trial seats. $35.34 to $41.20 an hour. Posted November 17, no close date shown, req R-261900. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Product-Quality---Global-Chemistry-Manufacturing---Controls-Statistician--Summer-2027-_R-261900)"
-    },
-    {
-     "id": "kz-amgen-clinsci-late-onc",
-     "title": "Amgen: Grad Intern, Clinical Science (oncology)",
-     "location": "Remote (US)",
-     "tags": [
-      {
-       "label": "Clinical research (data), trials",
-       "status": "warning"
-      },
-      {
-       "label": "Remote",
-       "status": "good"
-      },
-      {
-       "label": "Close date not shown",
-       "status": "warning"
-      }
-     ],
-     "detail": "Support Late-Stage Oncology clinical trials with a focus on *data quality*: clinical data review, finding clinical signals in study data, and working with the statistics and data management teams. Open to a *Master's program for a Master's internship* once your first year is done. The preferred concentration is *Pharmacy*, and much of the work is study conduct (literature reviews, slide decks, tracking), so it ranks below the statistics seats; your DESERT Aging Lab research and the breast-cancer recurrence model are the experience to name. $35.34 to $41.20 an hour. Posted November 17, no deadline (Amgen reviews on a rolling basis), req R-260757. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Global-Patient-Safety--Summer-2027-_R-260757)"
     },
     {
      "id": "kz-unchealth-strategy-analytics",
