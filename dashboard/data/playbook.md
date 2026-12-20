@@ -1,67 +1,59 @@
 # Research playbook
 
-**v76, 2026-12-14.** Rewritten every run. Hard cap 6 KB.
+**v77, 2026-12-20.** Rewritten every Sunday. Hard cap 6 KB.
 
 ## Who this is for
 
 MS Biostatistics, Michigan, May 2028. Summer 2027 internship with a return offer. Master's only.
-Private sector only (UNC exception, see core changes). Trials, devices, health analytics; genomics last. No location limit.
+Private sector only (UNC exception). Trials, devices, health analytics; genomics last. No location limit.
 
 ## Governing metric
 
-Rows unsent 7+ runs: 27 of 34 on 12-14 (flat three nights). Sends last 7 days: 0; last 14: 2. Store unchanged since 12-12: 31 sent, 19 waiting, 3 interviews (Kite final, J&J SDS HireVue in, Dexcom via YUPRO), 9 rejected.
-All 4 interviews ever: trials, device, HEOR. Health plans 0 for 3.
-Shortlist (H43) day 2: 0 of 5 sent. 12-14 start said movement only, and named Genentech as the one to send if only one goes out.
-Next run (12-15): movement only. 12-18 run: if Genentech CP passed unsent, say it once with the cost (a closed $52/hr master's pharmacometrics seat), then watch.
+Store 12-20: 31 sent, 0 in 7 days, 1 in 14 days. 18 waiting, 3 interviews, 11 rejected (was 9 on 12-14).
+Kite final interview Dec 22 stays start item 1 until an outcome lands.
+Open rows: 39 after 12-20 (two added). All interviews ever: trials, device, HEOR. Health plans 0 for 3.
 Do not reuse: self-dating, BMS batch, early sends, fast-no, PMx bundle, Genentech pair, holiday pause, deadline sends, early pulls, interview-slows-sends, warm-lead pool, Sanofi cost, St. Jude mentor, short windows, Merck cost, page too long, five-row shortlist.
 
 ## What is working
 
-- `/api/apps` first every run; diff by row `updated`. Apply `overrides` (`tick-<id>`) to outcomes before counting (Stryker).
-- Liveness: Workday cxs GET `https://<host>/wday/cxs/<tenant>/<site>/job/<path>` gives start/end dates; eightfold `api/apply/v2/jobs/<id>`; Phenom `"status":200` or title count. "No longer available", "survey is closed", "not found" are template strings on Emmes, Medpace, Jefferson REDCap, Daiichi: check title present instead. 34/34 live 12-14.
-- Body beats Workday endDate: Vertex CP/PMx shows end 2027-01-20 on Workday but the body says deadline January 15; page keeps Jan 15.
-- Browser on a "BLOCKED" landing page, then JS-list its links: found Denali's real ATS 12-14 (`dnli.wd1` site `Internships`). Do the same for Xencor and CHLA.
+- `kenzie_night.py gather` does the sweep, liveness and digest in ~4 min; judge only what it prints.
+- Off-field list still hides fits: 12-20 it held AZ Implementation Science & Policy (epi listed, master's ok) and Amgen Global Development Biosimilars (trial rotation with biostat and data management). Read every grad-level pharma title in it on Sunday.
+- Amgen Workday search: POST `amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs` with `searchText`.
+- AZ eightfold: `api/pcsx/search?domain=astrazeneca.com&query=...` (the v2 jobs endpoint says not authorized).
+- Body beats Workday endDate (Vertex Jan 15).
 
 ## What is not working
 
-- Python urllib fails (expired CA cert): use curl in every helper; set PYTHONIOENCODING=utf-8 (Workday titles break cp1252).
-- Sweep takes ~18 min and prints nothing until done; start it first in background and watch the output file mtime.
-- Web search returns old cycles; one search a run at most.
-- Scratchpad helpers wiped between runs; rebuild live.py, wd.py, build.py with curl.
-- Xencor careers page renders no job list in the browser either.
+- TGen and CHLA careers pages sit behind a bot check in the browser too (12-20). Stop trying both; look for their real ATS hosts instead.
+- Xencor careers page: no intern text, no job list (12-14, 12-20).
+- Guessed search URLs for UNC Health (`/search-jobs?k=`) and St. Jude (`/jobs/all-jobs.html?q=`) are 404. UNC Health works at `jobs.unchealthcare.org/search/jobs?q=intern`.
+- Sweep JSON failures 12-20: Applied Medical, Medpace, Certara. Zero rows: Stanford Health Care, Analysis Group, Exponent, Illumina, ICON, Genmab, Takeda. Genmab shows zero while three Genmab rows are open: check that handler.
+- Web search returns old cycles; skip unless a named program needs a date.
 
 ## Targets
 
-- Dec 17 Genentech CP obesity. Dec 18 St. Jude. Dec 24 Genentech Perturb-seq. Dec 31 BMS CP&PMx, Henry Ford, Manatt, Kaplan. Jan 2 NYP. Jan 4 St. Jude last review. Jan 5 UNC Health. Jan 14 AZ. Jan 15 Vertex x2. Jan 25 GEMS. Jan 29 SPH fair. Jan 31 Ferguson. Feb 15 Jefferson. Feb 28 Takeda.
+- Dec 22 Kite final. Dec 29 Mayo Platform. Dec 31 Henry Ford, Manatt, Kaplan. Jan 1 Genentech ECD. Jan 2 NYP. Jan 5 UNC Health x2. Jan 7 AZ (Alexion) stat programming. Jan 14 AZ statistics and AZ implementation science. Jan 15 Vertex x5. Jan 25 GEMS. Jan 29 SPH fair. Jan 31 Ferguson. Feb 15 Jefferson.
 - Watch: GSK US summer stats seats, Takeda master's seat, United Therapeutics (January), Servier, Veristat, Wake Forest BERD (Jan to Feb), Blue Cross NC (Feb), Kaiser R&E (Feb to Mar).
 
 ## Hypotheses
 
 - H3: CRO US stats interns post after November. Kill: none beyond Emmes by Jan 31.
 - H4: a peer inside a target team beats recruiters. Kill: no reply from any warm lead by Jan 15.
-- H12b: big biotechs post a second wave in December. Kill: no fitting post Dec 12 to Jan 15 (12-12, 12-13, 12-14 dry).
+- H12b: big biotechs post a second wave in December. Kill: no fitting post Dec 12 to Jan 15. Alive: AZ and Amgen posted fits Dec 18.
 - H25: big-pharma master's stats tracks post in winter. Kill: no Takeda master's seat by Jan 31.
-- H28: replies arrive 5 to 8 weeks after sending. Kill: no new outcome on a Sep/Oct send by Dec 31.
+- H28: replies arrive 5 to 8 weeks after sending. Kill: no new outcome on a Sep/Oct send by Dec 31. Two new rejections this week count as outcomes.
 - H35: CDM and HEOR seats convert better than big-pharma biostat seats. Kill: Kite no.
 - H41: private health systems and plans post grad summer seats in December. Kill: none sent by Jan 15.
-- H43: a five-row shortlist raises sends. Kill: fewer than 2 of the five sent by Dec 19 (0 of 5 on 12-14).
 
 ## Exploration queue (never empty)
 
-1. Other Blues: Regence/Cambia, Excellus (real ATS not yet found; Premera read 12-14, no intern).
-2. Michigan SPH alumni at Amgen, Gilead, Edwards biostatistics (named lead for H4).
-3. UNC Lineberger and Gillings summer roles beyond peopleadmin.
-4. Novant, ChristianaCare, Nemours: find the real ATS (guessed Workday tenants 500 on 12-14).
-5. Xencor, CHLA: find the real ATS links (Denali done 12-14).
+1. Real ATS hosts for TGen and CHLA (browser blocked).
+2. Fix sweep handlers for Medpace, Certara, Applied Medical (JSON errors) and Genmab (zero rows).
+3. Other Blues: Regence/Cambia, Excellus.
+4. Michigan SPH alumni at Amgen, Gilead, Edwards biostatistics (named lead for H4).
+5. Novant, ChristianaCare, Nemours: find the real ATS.
 
 ## Notes to self
 
-- `start` item 1: interviews first until outcomes are recorded; then the five.
-- Board keys: Denali `dnli.wd1` `Internships`; Premera `premera.wd5` `Premera`; Point32Health `point32health.wd5` `THP`; Sarepta `sarepta.wd5` `sarepta_external`; argenx `argenx.wd3` `External_Careers`; Banner `bannerhealth.wd108` `Careers`; BSW `jobs.bswhealth.com` (Phenom); HCSC `hcsc.wd1` `HCSC_External`; Dana-Farber `danafarber.wd5` `dana-farber`; GSK `gsk.wd5` `GSKCareers`; Regeneron `regeneron.wd1` `Careers`; UNC Health `jobs.unchealthcare.org/search/jobs?q=intern` (browser); NYP `nyp.wd1` `nypcareers`; Northwell (browser); BCBSMA `bcbsma.wd5` `BCBSMA`; MGB `massgeneralbrigham.wd1` `MGBExternal`; Merck `msd.wd5` `SearchJobs`; Pfizer `pfizer.wd1` `PfizerCareers`; Fortrea `fortrea.wd1` `Fortrea`; Sanofi `sanofi.wd3` `SanofiCareers`; Genentech `roche.wd3` `ROG-A2O-GENE`; Vertex `vrtx.wd501` `vertex_careers`; BMS `bristolmyerssquibb.wd5` `BMS`.
-
-## Proposed core changes
-
-- UNC (step 2b) conflicts with rule 3: UNC Health's own AIP page says it is owned by the State of North Carolina. Decide whether both seats stay.
-- Standing dates in the task file are stale (Gilead/Kite Oct 16, Henry Ford CEPC Oct 16, AG Generalist, J&J GMA closed).
-- Step 3.4: national pharma boards mined out; replace with one private health system or Blue plan a night.
-- `sweep_boards.py`: add GSK, Sanofi, MGB, Emmes, NYP, Northwell, BCBSMA, HCSC, Denali (`dnli.wd1` `Internships`, replaces the BLOCKED row); fix Regeneron (Workday).
+- Start item 1: interviews first until outcomes are recorded.
+- Board keys: Denali `dnli.wd1` `Internships`; Premera `premera.wd5` `Premera`; Point32Health `point32health.wd5` `THP`; Sarepta `sarepta.wd5` `sarepta_external`; argenx `argenx.wd3` `External_Careers`; Banner `bannerhealth.wd108` `Careers`; HCSC `hcsc.wd1` `HCSC_External`; Dana-Farber `danafarber.wd5` `dana-farber`; GSK `gsk.wd5` `GSKCareers`; Regeneron `regeneron.wd1` `Careers`; NYP `nyp.wd1` `nypcareers`; BCBSMA `bcbsma.wd5` `BCBSMA`; MGB `massgeneralbrigham.wd1` `MGBExternal`; Merck `msd.wd5` `SearchJobs`; Pfizer `pfizer.wd1` `PfizerCareers`; Fortrea `fortrea.wd1` `Fortrea`; Sanofi `sanofi.wd3` `SanofiCareers`; Genentech `roche.wd3` `ROG-A2O-GENE`; Vertex `vrtx.wd501` `vertex_careers`; BMS `bristolmyerssquibb.wd5` `BMS`; Amgen `amgen.wd1` `Careers`.

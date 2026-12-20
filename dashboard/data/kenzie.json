@@ -1,6 +1,6 @@
 {
  "title": "Your search",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "generatedBy": "nightly research",
  "deadlines": [
   {
@@ -52,6 +52,11 @@
    "date": "2027-01-14",
    "label": "AstraZeneca Statistics Summer Intern closes (Gaithersburg)",
    "status": "warning"
+  },
+  {
+   "date": "2027-01-14",
+   "label": "AstraZeneca implementation science intern closes",
+   "status": "good"
   },
   {
    "date": "2027-01-15",
@@ -135,6 +140,38 @@
    "checkable": true,
    "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. Every row was re-checked on December 14 and all 34 are still up. No new posting fit tonight: the board sweep found one unseen intern row (a Taiwan medical seat), Sanofi's two new summer seats are lab and design work, and Denali's and Premera's boards have nothing that fits. The first five rows are the ones to send first; after that the order is fit with trials, devices and health analytics, then close date. Location does not affect the order. Genomics rows sit last.",
    "items": [
+    {
+     "id": "kz-astrazeneca-implementation-science",
+     "title": "AstraZeneca: Implementation Science & Policy Intern",
+     "location": "Wilmington, DE (on site 3 days a week)",
+     "tags": [
+      {
+       "label": "Epidemiology, RWE",
+       "status": "serious"
+      },
+      {
+       "label": "Closes Jan 14",
+       "status": "good"
+      }
+     ],
+     "detail": "Real-world data platform strategy and implementation evidence for a chronic disease platform. Open to *Master's or Doctoral* students in public health, epidemiology or a related field; you must graduate *after August 2027*, which you do. May 24 to August 13, 2027, $41 to $48 an hour. Posted December 18, closes January 14, 2027, req R-266967. [Apply](https://astrazeneca.eightfold.ai/careers/job/563877692077373)"
+    },
+    {
+     "id": "kz-amgen-biosimilars-gd",
+     "title": "Amgen: Global Development Biosimilars Grad Intern",
+     "location": "Thousand Oaks, CA",
+     "tags": [
+      {
+       "label": "Clinical research, trials",
+       "status": "serious"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "Rotations on live biosimilar trials: protocol development, data review with a data management specialist, and trial statistics with a biostatistician. Needs *completion of the first year of a Master's* before the internship starts, which you will have. $35.34 to $41.20 an hour. No deadline; Amgen closes when it has enough applicants, so sooner is better. Req R-264826. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Global-Development-Biosimilars-Grad-Intern--Summer-2027-_R-264826)"
+    },
     {
      "id": "kz-genentech-ecd-ophtho-biostat",
      "title": "Genentech: Early Clinical Development Intern (biostatistics)",

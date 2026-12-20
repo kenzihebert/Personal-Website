@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-20",
-   "ok": true,
-   "new_postings": 2,
-   "searches_run": 9,
-   "searches_dry": 4,
-   "boards_read_in_browser": 7,
-   "pushed": true,
-   "playbook_change": "v52: new diagnosis = four trial seats close 11-25 to 11-30, batch the three BMS seats; H23 revised (BMS D&QS reposted); H27 Sanofi 7-day seats; H18 cut; BD, Labcorp, Vertex keys",
-   "notes": "Single run. /api/apps unchanged since 11-18: 25 sent, 19 waiting, 1 interview, 5 rejected. Sweep 472 rows, 63/67 ok, 23 new. New rows: Sanofi Bayesian borrowing R2865029 (closes 11-26), BMS D&QS R1608215 back (closes 11-30). Removed: Genentech COA (closed 11-19). Liveness 28/28. National: BD, Labcorp, Vertex (dry); Hologic, Lundbeck keys 422. Explore: AZ Global Medical Affairs (no stats). fetch_posting_text 28/30."
-  },
   {
    "date": "2026-11-21",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": false,
    "notes": "Saturday run. 2 rows added, 2 removed. Applied Medical, Medpace and Certara boards failed with JSONDecodeError. First background gather wrote an empty digest; foreground rerun worked."
+  },
+  {
+   "date": "2026-12-20",
+   "ok": true,
+   "new_postings": 2,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 5,
+   "pushed": true,
+   "playbook_change": "v77: off-field Sunday read, TGen/CHLA blocked, sweep failures listed",
+   "notes": "Sweep JSON failures: Applied Medical, Medpace, Certara. Genmab shows zero rows while three Genmab rows are open; handler needs a look. No board added to BOARDS this week."
   }
  ],
  "postings": {
@@ -9405,6 +9405,30 @@
    "note": "Copenhagen",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19"
+  },
+  "https://astrazeneca.eightfold.ai/careers/job/563877692077373": {
+   "company": "AstraZeneca",
+   "title": "Implementation Science & Policy Intern, Master's-PhD Level",
+   "status": "open",
+   "note": "Added 12-20; epi listed, master's ok, closes Jan 14.",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Global-Development-Biosimilars-Grad-Intern--Summer-2027-_R-264826": {
+   "company": "Amgen",
+   "title": "Global Development Biosimilars Grad Intern (Summer 2027)",
+   "status": "open",
+   "note": "Added 12-20; trial rotations incl biostat and data management.",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
+  },
+  "https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Grad-Intern---Office-of-the-Chief-Medical-Office--Summer-2027-_R-264778": {
+   "company": "Amgen",
+   "title": "Grad Intern, Office of the Chief Medical Office (Summer 2027)",
+   "status": "not-a-fit",
+   "note": "Program management and communications, no data work.",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20"
   }
  },
  "people": {
