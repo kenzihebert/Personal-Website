@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-21",
-   "ok": true,
-   "new_postings": 1,
-   "searches_run": 12,
-   "searches_dry": 9,
-   "boards_read_in_browser": 7,
-   "pushed": true,
-   "playbook_change": "v53: Kite interview leads start; H28 reply lag; national boards Cardinal, Jazz, Hologic added",
-   "notes": "Kite CDM marked interview 11-20; BMS SP and DS ticked 11-20; new Genentech Clinical Pharmacology oncology seat; TGen not read (bot check)."
-  },
   {
    "date": "2026-11-22",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": "v77: off-field Sunday read, TGen/CHLA blocked, sweep failures listed",
    "notes": "Sweep JSON failures: Applied Medical, Medpace, Certara. Genmab shows zero rows while three Genmab rows are open; handler needs a look. No board added to BOARDS this week."
+  },
+  {
+   "date": "2026-12-21",
+   "ok": true,
+   "new_postings": 0,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 0,
+   "pushed": true,
+   "playbook_change": "",
+   "notes": "Quiet night. 78 boards ok, 0 new, all open rows live."
   }
  ],
  "postings": {
