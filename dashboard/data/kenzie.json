@@ -1,6 +1,6 @@
 {
  "title": "Your search",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "generatedBy": "nightly research",
  "deadlines": [
   {
@@ -140,6 +140,38 @@
    "checkable": true,
    "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. Every row was re-checked on December 14 and all 34 are still up. No new posting fit tonight: the board sweep found one unseen intern row (a Taiwan medical seat), Sanofi's two new summer seats are lab and design work, and Denali's and Premera's boards have nothing that fits. The first five rows are the ones to send first; after that the order is fit with trials, devices and health analytics, then close date. Location does not affect the order. Genomics rows sit last.",
    "items": [
+    {
+     "id": "kz-hap-data-analytics-intern",
+     "title": "Henry Ford Health Alliance Plan: Data Analytics Intern",
+     "location": "Troy, MI (hybrid)",
+     "tags": [
+      {
+       "label": "Health plan analytics",
+       "status": "serious"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "Analytics intern at Health Alliance Plan, Henry Ford's nonprofit health plan. The work uses SQL Server, Azure, Python and Power BI, and graduate students are eligible. Posted December 21, req 3743990017565686. [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686)"
+    },
+    {
+     "id": "kz-hap-claims-admin-intern",
+     "title": "Henry Ford Health Alliance Plan: Claims/Health Admin Intern",
+     "location": "Troy, MI (hybrid)",
+     "tags": [
+      {
+       "label": "Health plan analyst",
+       "status": "warning"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "Claims and health administration intern at the same health plan. Graduate students are eligible and it asks for research and data analysis skills, but the work is more operations than statistics. Apply after the Data Analytics seat. Posted December 21, req 3743990017565946. [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565946)"
+    },
     {
      "id": "kz-astrazeneca-implementation-science",
      "title": "AstraZeneca: Implementation Science & Policy Intern",

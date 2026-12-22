@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-22",
-   "ok": true,
-   "new_postings": 1,
-   "searches_run": 11,
-   "searches_dry": 9,
-   "boards_read_in_browser": 6,
-   "pushed": true,
-   "playbook_change": "v54: Sunday review; diagnosis = no's come fast, interviews slow, check Sep 29 batch portal status; H29 payer research institutes; Cigna, Exelixis, Denali Workday keys",
-   "notes": "Single run, Sunday. /api/apps: Moderna onc biostat rejected 11-21; 27 sent, 19 waiting, 2 interviews, 6 rejected. Sweep 484 rows, 63/67 ok, Regeneron zero rows (wd.py read it). New: Cigna HCOR 26009344. Liveness 29/29. fetch_posting_text 27/29 (St. Jude, Ferguson stubs); Cigna text saved by hand."
-  },
   {
    "date": "2026-11-23",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": "",
    "notes": "Quiet night. 78 boards ok, 0 new, all open rows live."
+  },
+  {
+   "date": "2026-12-22",
+   "ok": true,
+   "new_postings": 24,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 0,
+   "pushed": true,
+   "playbook_change": false,
+   "notes": "Genmab row kept: 403 permission denied with zero-row board looks like a block, not a closure. Applied Medical, Medpace, Certara sweeps failed with JSONDecodeError. Sanofi MBA reqs logged once under R2867901."
   }
  ],
  "postings": {
@@ -9429,6 +9429,62 @@
    "note": "Program management and communications, no data work.",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20"
+  },
+  "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686": {
+   "company": "Henry Ford Health",
+   "title": "2027 Summer College Intern Data Analytics (HAP)",
+   "status": "open",
+   "note": "added to apply-now",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565946": {
+   "company": "Henry Ford Health",
+   "title": "2027 Summer College Intern Claims/Health Administration (HAP)",
+   "status": "open",
+   "note": "added to apply-now, lower fit",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436": {
+   "company": "Henry Ford Health",
+   "title": "College Intern Product Operations (HAP)",
+   "status": "not-a-fit",
+   "note": "product operations, no data work",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Center-for-Advanced-Light-Microscopy--Research-Pathology_202612-132784": {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Light Microscopy, Research Pathology",
+   "status": "not-a-fit",
+   "note": "wet lab microscopy, biology majors",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1": {
+   "company": "Genentech",
+   "title": "2027 Summer Intern - AI for Drug Discovery, Small Molecule",
+   "status": "not-a-fit",
+   "note": "PhD or completed master's, chemistry/CS ML",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  "https://massgeneralbrigham.wd1.myworkdayjobs.com/en-US/MGBExternal/job/Boston-MA/Psychiatry-Research-Operations-Co-op_RQ4090452": {
+   "company": "Mass General Brigham",
+   "title": "Psychiatry Research Operations Co-op",
+   "status": "not-a-fit",
+   "note": "co-op, operations, high school minimum",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
+  },
+  "https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-Commercial-Graduate-Program-Associate-Specialty-Care-Cambridge-MA_R2867901": {
+   "company": "Sanofi",
+   "title": "2027 Summer Commercial Graduate Program Associate (17 reqs R2867896-R2867996)",
+   "status": "not-a-fit",
+   "note": "MBA summer associate only; all 17 Morristown and Cambridge reqs",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22"
   }
  },
  "people": {
