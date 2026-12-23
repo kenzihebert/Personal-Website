@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-23",
-   "ok": true,
-   "new_postings": 2,
-   "searches_run": 11,
-   "searches_dry": 8,
-   "boards_read_in_browser": 5,
-   "pushed": true,
-   "playbook_change": "v55: diagnosis = escalate self-dating once (Daiichi R, Genmab Biostat), then drop; H26 killed; ASA 2027 list was up Nov 6 and found Lilly MS Statistics; H30 named contact; Lilly CMP, Elevance, Geisinger, MGB keys",
-   "notes": "Single run. /api/apps unchanged since 11-21. Sweep 478 rows, 63/67 ok, 0 fit. ASA 2027 list (posted Nov 6, missed until tonight): Lilly MS Statistics R-110151 closes Jan 3, Kaplan Life Care Planning Dec 31. Liveness 30/30. fetch_posting_text 30/32 (St. Jude, Ferguson stubs). National: Elevance/Carelon, UHG/Optum, Northwell, Geisinger, MGB dry. Browser: UHG, Northwell, Xencor, CHLA, Takeda."
-  },
   {
    "date": "2026-11-24",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": false,
    "notes": "Genmab row kept: 403 permission denied with zero-row board looks like a block, not a closure. Applied Medical, Medpace, Certara sweeps failed with JSONDecodeError. Sanofi MBA reqs logged once under R2867901."
+  },
+  {
+   "date": "2026-12-23",
+   "ok": true,
+   "new_postings": 2,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 0,
+   "pushed": true,
+   "playbook_change": false,
+   "notes": "Applied Medical, Medpace, Certara boards failed with JSONDecodeError. Genmab 403 treated as a board block, not a closure."
   }
  ],
  "postings": {
@@ -9485,6 +9485,22 @@
    "note": "MBA summer associate only; all 17 Morristown and Cambridge reqs",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern----Early-Clinical-Development-Clinical-Operations_202612-132938": {
+   "company": "Genentech",
+   "title": "2027 Summer Intern, Early Clinical Development Clinical Operations",
+   "status": "not-a-fit",
+   "note": "Bachelor's students only; operations, not data.",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1": {
+   "company": "Genentech",
+   "title": "2027 Summer Intern, BioAnalytical Sciences RBIO Project Management and AI Operations",
+   "status": "not-a-fit",
+   "note": "Project management and LLM tooling; off-field.",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
   }
  },
  "people": {

@@ -1,6 +1,6 @@
 {
  "title": "Your search",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "generatedBy": "nightly research",
  "deadlines": [
   {
@@ -109,27 +109,27 @@
    "emphasis": "primary",
    "items": [
     {
-     "id": "kz-start-kite-final",
-     "title": "Kite final interview: Tuesday, December 22, 2 pm",
+     "id": "kz-start-kite-offer",
+     "title": "Kite: informal offer call, Thursday, December 24, 2 pm",
      "tags": [
       {
-       "label": "Interview Dec 22",
+       "label": "Offer call Dec 24",
        "status": "critical"
       }
      ],
-     "detail": "**Your numbers:** 31 sent, 3 interviews, 11 rejections, 18 waiting. Kite is the closest to an offer.\n\n**One small ask:** by Monday, write down three short stories from your own work (a data cleaning problem you caught, your R Shiny app, a project you explained to non-statisticians) and two questions for the hiring manager, such as what a summer project looked like last year and how interns convert to full time.\n\n**Dexcom:** the recruiter says hiring managers are sending interview invitations now. Answer within a day when yours comes."
+     "detail": "The final interview turned into an offer call with the recruiter. Before the call, write down three questions: start and end dates, hourly pay and housing or relocation help, and whether interns are considered for return offers. Ask when the written offer arrives and how long you have to answer. You do not need to accept on the call."
     },
     {
      "id": "kz-start-this-week",
      "title": "This week, and the dates after it",
      "tags": [],
-     "detail": "1. **Friday, December 18:** [St. Jude](https://www.applyweb.com/forms/STJUDEBI), for full consideration; applications after January 4 are unlikely to be read.\n2. **This weekend:** the two new Vertex seats, [Statistical Programming (remote)](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1) and [Clinical Data Management](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1). Vertex reviews on a rolling basis.\n3. **Tuesday, December 22, 2 pm:** Kite final interview.\n\n**Next dates:** Mayo Clinic Platform (December 29); Henry Ford, Manatt and Kaplan (December 31); NewYork-Presbyterian (January 2); UNC Health, two seats (January 5, 5 pm ET; you have a contact there); AstraZeneca Statistical Programming (January 7); AstraZeneca Statistics (January 14); Vertex, four seats (January 15); Ferguson RISE (January 31)."
+     "detail": "If the written offer comes, give it a day before signing and check it against any interview still open. Genentech posted new summer roles today, closing January 5; none tonight fit statistics. Ferguson RISE closes January 31 and Manatt December 31 if you still want them."
     },
     {
      "id": "kz-start-how-hiring-works",
      "title": "How this field hires a master's student",
      "tags": [],
-     "detail": "Big pharma posts statistics seats from September to January, and many of its methods seats ask for a PhD. The master's openings are in programming, pharmacometrics, clinical data and real-world evidence; Vertex alone now has four master's seats closing January 15. CROs hire master's statisticians at volume but later, in spring. Southern California device companies run their own cycles; Edwards' other tracks ran January to April last year. Hospital systems and research institutes run their own calendars into February and March."
+     "detail": "Pharma and biotech fill most summer statistics and data roles between October and February, often after one or two interviews. An offer in December is early. Once you accept one, tell any company still interviewing you so they can close your file."
     }
    ]
   },
