@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-24",
-   "ok": true,
-   "new_postings": 0,
-   "searches_run": 10,
-   "searches_dry": 9,
-   "boards_read_in_browser": 3,
-   "pushed": true,
-   "playbook_change": "v56: diagnosis = five sends in 7 days, all master's-explicit and dated; send Sanofi Bayesian by Wed (Thanksgiving close); H31; Takeda wave PhD only, H25 extended; GE HC, ResMed, Intermountain, Illumina, Zoetis keys; Takeda Radancy pager",
-   "notes": "Single run. /api/apps: Lilly MS Statistics and BMS D&QS ticked 11-23 (29 sent). Sweep 67 boards, 63 ok, 492 intern rows, 75 new, 0 fit. Liveness 32/32. fetch_posting_text 28/30 (St. Jude, Ferguson stubs). Takeda 2027 wave found (all statistics seats PhD). National: GE HC, ResMed, Intermountain, Baxter, Illumina, Zoetis dry. Browser: Takeda, Xencor, CHLA."
-  },
   {
    "date": "2026-11-25",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": false,
    "notes": "Applied Medical, Medpace, Certara boards failed with JSONDecodeError. Genmab 403 treated as a board block, not a closure."
+  },
+  {
+   "date": "2026-12-24",
+   "ok": true,
+   "new_postings": 20,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 0,
+   "pushed": true,
+   "playbook_change": false,
+   "notes": "3 added, 17 ledgered. Genmab Workday returned 403 and zero rows, so kz-genmab-cdds FLAG not confirmed closed; left in place. Applied Medical, Medpace, Certara boards failed with JSONDecodeError."
   }
  ],
  "postings": {
@@ -9501,6 +9501,142 @@
    "note": "Project management and LLM tooling; off-field.",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23"
+  },
+  "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern--Research-Pathology--Histopathology_202612-133040": {
+   "company": "Genentech",
+   "title": "Research Pathology; Histopathology Intern",
+   "status": "not-a-fit",
+   "note": "Wet lab histology",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Medical-Writing-AI-Innovation-Intern_R7609": {
+   "company": "Neurocrine",
+   "title": "Medical Writing AI Innovation Intern",
+   "status": "not-a-fit",
+   "note": "Undergraduate only, medical writing",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Data-Platform-Intern_R7596": {
+   "company": "Neurocrine",
+   "title": "Data Platform Intern",
+   "status": "not-a-fit",
+   "note": "Undergraduate IT infrastructure",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597": {
+   "company": "Neurocrine",
+   "title": "Clinical Solutions Data Engineering Intern",
+   "status": "not-a-fit",
+   "note": "Undergraduate software engineering",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599": {
+   "company": "Neurocrine",
+   "title": "R&D IT Analyst & Applied AI Intern",
+   "status": "not-a-fit",
+   "note": "Undergraduate IT",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582": {
+   "company": "Neurocrine",
+   "title": "Omnichannel Analytics Intern",
+   "status": "not-a-fit",
+   "note": "Undergraduate only, marketing analytics",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Technical-Operations-Analytical-Development--Biologics--Intern_R7579": {
+   "company": "Neurocrine",
+   "title": "Tech Ops Analytical Development (Biologics) Intern",
+   "status": "not-a-fit",
+   "note": "Lab biology",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Analytical-Development-Intern_R7576": {
+   "company": "Neurocrine",
+   "title": "Analytical Development Intern",
+   "status": "not-a-fit",
+   "note": "Analytical chemistry",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Analytical-Development-Intern_R7577": {
+   "company": "Neurocrine",
+   "title": "Analytical Development Intern",
+   "status": "not-a-fit",
+   "note": "Chemistry",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Drug-Safety-and-Pharmacovigilance-Intern_R7570": {
+   "company": "Neurocrine",
+   "title": "Drug Safety and Pharmacovigilance Intern",
+   "status": "not-a-fit",
+   "note": "Undergraduate life sciences",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Operations-Vendor-Management-Intern_R7567": {
+   "company": "Neurocrine",
+   "title": "Clinical Operations Vendor Management Intern",
+   "status": "not-a-fit",
+   "note": "Undergraduate business",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Health-Economics-and-Outcomes-Research--HEOR--Intern_R7566": {
+   "company": "Neurocrine",
+   "title": "HEOR Intern (PhD)",
+   "status": "not-a-fit",
+   "note": "PhD only; master's version R7565 is on the page",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Operations-Intern_R7564": {
+   "company": "Neurocrine",
+   "title": "Clinical Operations Intern",
+   "status": "not-a-fit",
+   "note": "Undergraduate clinical ops",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Molecular-Pharmacology-Intern_R7562": {
+   "company": "Neurocrine",
+   "title": "Molecular Pharmacology Intern",
+   "status": "not-a-fit",
+   "note": "Wet lab",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/In-Vivo-Neuroscience-Research-Intern_R7560": {
+   "company": "Neurocrine",
+   "title": "In Vivo Neuroscience Research Intern",
+   "status": "not-a-fit",
+   "note": "Wet lab",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Pipeline-Commercial-Insights-and-Analytics-Intern_R7531": {
+   "company": "Neurocrine",
+   "title": "Pipeline Commercial Insights and Analytics Intern",
+   "status": "not-a-fit",
+   "note": "Undergraduate program, commercial",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
+  },
+  "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Summer-2027-MD-Internship--Human-Genetics---Translational-Research_R54056-1": {
+   "company": "Regeneron",
+   "title": "MD Internship, Human Genetics",
+   "status": "not-a-fit",
+   "note": "MD students",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24"
   }
  },
  "people": {

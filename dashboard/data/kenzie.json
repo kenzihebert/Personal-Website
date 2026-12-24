@@ -1,6 +1,6 @@
 {
  "title": "Your search",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "generatedBy": "nightly research",
  "deadlines": [
   {
@@ -141,6 +141,102 @@
    "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. Every row was re-checked on December 14 and all 34 are still up. No new posting fit tonight: the board sweep found one unseen intern row (a Taiwan medical seat), Sanofi's two new summer seats are lab and design work, and Denali's and Premera's boards have nothing that fits. The first five rows are the ones to send first; after that the order is fit with trials, devices and health analytics, then close date. Location does not affect the order. Genomics rows sit last.",
    "items": [
     {
+     "id": "kz-neurocrine-stat-programming",
+     "title": "Neurocrine: Statistical Programming and Data Standards Intern",
+     "location": "San Diego, CA",
+     "tags": [
+      {
+       "label": "Statistical programming, trials",
+       "status": "good"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "good"
+      }
+     ],
+     "detail": "Built for a master's student in statistics or biostatistics; no SAS or pharma experience required. Posted today in a large new intern batch, so apply early. Req R7568.\n[Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Statistical-Programming-and-Data-Standards-Intern_R7568)"
+    },
+    {
+     "id": "kz-neurocrine-heor-masters",
+     "title": "Neurocrine: Health Economics and Outcomes Research (HEOR) Intern",
+     "location": "San Diego, CA",
+     "tags": [
+      {
+       "label": "HEOR, RWE",
+       "status": "good"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "good"
+      }
+     ],
+     "detail": "The master's HEOR internship: asks for an epidemiology, biostatistics or HEOR master's student. A separate PhD-only HEOR posting (R7566) is not for you. Req R7565.\n[Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Health-Economics-and-Outcomes-Research--HEOR--Intern_R7565)"
+    },
+    {
+     "id": "kz-genentech-ecd-ophtho-biostat",
+     "title": "Genentech: Early Clinical Development Intern (biostatistics)",
+     "location": "South San Francisco, CA",
+     "tags": [
+      {
+       "label": "Biostatistics, trials",
+       "status": "good"
+      },
+      {
+       "label": "Closes Jan 1",
+       "status": "serious"
+      }
+     ],
+     "detail": "Early-stage trial design with clinician-scientists and biostatisticians. Asks for a master's in biostatistics, R or Python, and mixed-effects or Bayesian models; $52 an hour. Requisition 202612-132330.\n\n[Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Early-Clinical-Development--Ophthalmology---Biostatistics-_202612-132330)"
+    },
+    {
+     "id": "kz-henryford-biostat",
+     "title": "Henry Ford Health: Division of Biostatistics Intern",
+     "location": "Detroit, Michigan (at least 3 days a week on site)",
+     "tags": [
+      {
+       "label": "Biostatistics, hospital research",
+       "status": "critical"
+      },
+      {
+       "label": "Closes Dec 31",
+       "status": "warning"
+      }
+     ],
+     "detail": "A paid summer research internship in the Division of Biostatistics, written for students *currently pursuing a graduate-level degree in statistics, biostatistics, or a closely related field*, with *proficiency in SAS or R*, so your R is enough. The work: statistical analysis plans, sample size calculations, data cleaning, analysis, visualization and reports, with a named mentor and a presentation at the end. **Dates:** applications *accepted through December 31, 2026*; interviews in January; interns chosen by February 13, 2027; 12 weeks, May to August 2027, 40 hours a week. **Pay:** $18 an hour. It is the same Public Health Sciences form you used for the Cancer Epidemiology seat on October 14 (cover letter, resume, transcripts; put Statistics and Analysis first in the priority grid). [Apply](https://redcap.hfhs.org/redcap/surveys/?s=AX83M7JKYHH7A8TJ)"
+    },
+    {
+     "id": "kz-astrazeneca-stat-programming",
+     "title": "AstraZeneca (Alexion): Statistical Programming Intern",
+     "location": "Boston, MA (on site 3 days a week)",
+     "tags": [
+      {
+       "label": "Statistical programming, trials",
+       "status": "critical"
+      },
+      {
+       "label": "Closes Jan 7",
+       "status": "good"
+      }
+     ],
+     "detail": "Build tools that automate trial tables, safety narratives and SDTM data sets. Open to Bachelor's, Master's and PhD students in statistics, data science or a related field, graduating *after August 2027*, which you do. SAS is not mentioned; *Python, R, JSON, and REST API* are preferred, as is experience with language-model tools. June 7 to August 13, 2027, $39 to $41 an hour, no relocation help. Posted December 16. [Apply](https://astrazeneca.eightfold.ai/careers/job/563877692048100)"
+    },
+    {
+     "id": "kz-neurocrine-bioinformatics",
+     "title": "Neurocrine: Bioinformatics Intern",
+     "location": "San Diego, CA",
+     "tags": [
+      {
+       "label": "Genomics",
+       "status": "warning"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "good"
+      }
+     ],
+     "detail": "Master's-level bioinformatics and computational biology work. Asks for a current master's student or a December 2026 to June 2027 master's graduate, and some molecular biology or genetics background. Req R7598.\n[Apply](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Bioinformatics-Intern_R7598)"
+    },
+    {
      "id": "kz-hap-data-analytics-intern",
      "title": "Henry Ford Health Alliance Plan: Data Analytics Intern",
      "location": "Troy, MI (hybrid)",
@@ -203,22 +299,6 @@
       }
      ],
      "detail": "Rotations on live biosimilar trials: protocol development, data review with a data management specialist, and trial statistics with a biostatistician. Needs *completion of the first year of a Master's* before the internship starts, which you will have. $35.34 to $41.20 an hour. No deadline; Amgen closes when it has enough applicants, so sooner is better. Req R-264826. [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---California---Thousand-Oaks/Global-Development-Biosimilars-Grad-Intern--Summer-2027-_R-264826)"
-    },
-    {
-     "id": "kz-genentech-ecd-ophtho-biostat",
-     "title": "Genentech: Early Clinical Development Intern (biostatistics)",
-     "location": "South San Francisco, CA",
-     "tags": [
-      {
-       "label": "Biostatistics, trials",
-       "status": "good"
-      },
-      {
-       "label": "Closes Jan 1",
-       "status": "serious"
-      }
-     ],
-     "detail": "Early-stage trial design with clinician-scientists and biostatisticians. Asks for a master's in biostatistics, R or Python, and mixed-effects or Bayesian models; $52 an hour. Requisition 202612-132330.\n\n[Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Early-Clinical-Development--Ophthalmology---Biostatistics-_202612-132330)"
     },
     {
      "id": "kz-vertex-clinical-trial-strategy-remote",
@@ -351,38 +431,6 @@
       }
      ],
      "detail": "Epidemiology work on rare diseases: literature reviews, data displays and study reports from disease registries, and analysis plans for real world evidence studies. Open to a *Master's degree or PhD in Epidemiology, Public Health, Health Services Research, or related health discipline*. Required: *experience conducting reviews and syntheses of scientific literature*, so name any review you have done. 10 to 12 weeks starting May or June 2027, with a housing and travel allowance if you qualify. No requisition number shown. [Posting](https://www.biomarin.com/job/intern-medical-affairs-real-world-evidence/) [Apply](https://app.jobvite.com/CompanyJobs/Careers.aspx?k=Apply&j=odHcBfwr&c=quCaVfwV)"
-    },
-    {
-     "id": "kz-astrazeneca-stat-programming",
-     "title": "AstraZeneca (Alexion): Statistical Programming Intern",
-     "location": "Boston, MA (on site 3 days a week)",
-     "tags": [
-      {
-       "label": "Statistical programming, trials",
-       "status": "critical"
-      },
-      {
-       "label": "Closes Jan 7",
-       "status": "good"
-      }
-     ],
-     "detail": "Build tools that automate trial tables, safety narratives and SDTM data sets. Open to Bachelor's, Master's and PhD students in statistics, data science or a related field, graduating *after August 2027*, which you do. SAS is not mentioned; *Python, R, JSON, and REST API* are preferred, as is experience with language-model tools. June 7 to August 13, 2027, $39 to $41 an hour, no relocation help. Posted December 16. [Apply](https://astrazeneca.eightfold.ai/careers/job/563877692048100)"
-    },
-    {
-     "id": "kz-henryford-biostat",
-     "title": "Henry Ford Health: Division of Biostatistics Intern",
-     "location": "Detroit, Michigan (at least 3 days a week on site)",
-     "tags": [
-      {
-       "label": "Biostatistics, hospital research",
-       "status": "critical"
-      },
-      {
-       "label": "Closes Dec 31",
-       "status": "warning"
-      }
-     ],
-     "detail": "A paid summer research internship in the Division of Biostatistics, written for students *currently pursuing a graduate-level degree in statistics, biostatistics, or a closely related field*, with *proficiency in SAS or R*, so your R is enough. The work: statistical analysis plans, sample size calculations, data cleaning, analysis, visualization and reports, with a named mentor and a presentation at the end. **Dates:** applications *accepted through December 31, 2026*; interviews in January; interns chosen by February 13, 2027; 12 weeks, May to August 2027, 40 hours a week. **Pay:** $18 an hour. It is the same Public Health Sciences form you used for the Cancer Epidemiology seat on October 14 (cover letter, resume, transcripts; put Statistics and Analysis first in the priority grid). [Apply](https://redcap.hfhs.org/redcap/surveys/?s=AX83M7JKYHH7A8TJ)"
     },
     {
      "id": "kz-vertex-clin-pharm-pmx",
