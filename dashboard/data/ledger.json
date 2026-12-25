@@ -1,19 +1,8 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "_comment": "Memory across nightly runs. Read-modify-write each night. postings/people/news/searches are keyed maps; runs is an append-only list of {date, ok, pushed, notes, playbook_change}.",
  "runs": [
-  {
-   "date": "2026-11-25",
-   "ok": true,
-   "new_postings": 2,
-   "searches_run": 9,
-   "searches_dry": 7,
-   "boards_read_in_browser": 4,
-   "pushed": true,
-   "playbook_change": "v57: diagnosis escalated once = Sanofi Bayesian unsent, closes Thanksgiving, cost = only Sanofi trial-design seat; Amgen Clinical Science onc listed after body read (was mis-sorted 11-19); Knowledge Graph gone; Parexel, Dexcom, CSL, Smith+Nephew keys; xtalks dropped",
-   "notes": "Single run. /api/apps unchanged since 11-23. Sweep 63 ok, 498 intern rows, 23 new, 1 fit. New fit: Medpace Clinical Intelligence 13558 (BI reporting, master's). Not fit: Genentech CP 129678 (LLM+PK), Vertex Biostat REQ-30725 (PhD). Liveness 29/30. Browser: Denali, Xencor, CHLA, xtalks (404). National: Parexel, Dexcom, CSL, Smith+Nephew dry. Explore: Komodo, Truveta, Flatiron dry."
-  },
   {
    "date": "2026-11-26",
    "ok": true,
@@ -332,6 +321,17 @@
    "pushed": true,
    "playbook_change": false,
    "notes": "3 added, 17 ledgered. Genmab Workday returned 403 and zero rows, so kz-genmab-cdds FLAG not confirmed closed; left in place. Applied Medical, Medpace, Certara boards failed with JSONDecodeError."
+  },
+  {
+   "date": "2026-12-25",
+   "ok": true,
+   "new_postings": 5,
+   "searches_run": 0,
+   "searches_dry": 0,
+   "boards_read_in_browser": 0,
+   "pushed": true,
+   "playbook_change": false,
+   "notes": "Applied Medical, Medpace, Certara failed with JSONDecodeError. Genmab returned 403 on both board and posting; row kept."
   }
  ],
  "postings": {
@@ -9637,6 +9637,22 @@
    "note": "MD students",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24"
+  },
+  "https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1": {
+   "company": "Guardant Health",
+   "title": "Clinical Education Intern",
+   "status": "not-a-fit",
+   "note": "Clinical training role, no data work.",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  "https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1": {
+   "company": "Guardant Health",
+   "title": "Machine Learning Intern",
+   "status": "not-a-fit",
+   "note": "ML engineering, PhD-leaning.",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
   }
  },
  "people": {

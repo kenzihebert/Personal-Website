@@ -1,6 +1,6 @@
 {
  "title": "Your search",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "generatedBy": "nightly research",
  "deadlines": [
   {
@@ -47,6 +47,11 @@
    "date": "2027-01-07",
    "label": "AstraZeneca (Alexion) Statistical Programming intern closes (Boston)",
    "status": "warning"
+  },
+  {
+   "date": "2027-01-07",
+   "label": "Genentech tPK/PD intern closes",
+   "status": "serious"
   },
   {
    "date": "2027-01-14",
@@ -110,20 +115,20 @@
    "items": [
     {
      "id": "kz-start-kite-offer",
-     "title": "Kite: informal offer call, Thursday, December 24, 2 pm",
+     "title": "Kite: written offer on its way",
      "tags": [
       {
-       "label": "Offer call Dec 24",
+       "label": "Offer",
        "status": "critical"
       }
      ],
-     "detail": "The final interview turned into an offer call with the recruiter. Before the call, write down three questions: start and end dates, hourly pay and housing or relocation help, and whether interns are considered for return offers. Ask when the written offer arrives and how long you have to answer. You do not need to accept on the call."
+     "detail": "The offer call set the terms: $43 an hour, $10,000 relocation, and a housing stipend. When the written offer lands, check that those three numbers match, note the answer deadline, and ask whether interns are considered for return offers. One small ask: reply within a day to confirm you received it."
     },
     {
      "id": "kz-start-this-week",
      "title": "This week, and the dates after it",
      "tags": [],
-     "detail": "If the written offer comes, give it a day before signing and check it against any interview still open. Genentech posted new summer roles today, closing January 5; none tonight fit statistics. Ferguson RISE closes January 31 and Manatt December 31 if you still want them."
+     "detail": "Give the written offer a day before signing. Three new rows if you want options while you decide: Genentech tPK/PD (closes January 7) and two Guardant roles that start interviews January 4. Manatt closes December 31 and Ferguson RISE January 31."
     },
     {
      "id": "kz-start-how-hiring-works",
@@ -140,6 +145,54 @@
    "checkable": true,
    "note": "Rows you have already sent (ticked or added by hand on this page) are no longer listed. Every row was re-checked on December 14 and all 34 are still up. No new posting fit tonight: the board sweep found one unseen intern row (a Taiwan medical seat), Sanofi's two new summer seats are lab and design work, and Denali's and Premera's boards have nothing that fits. The first five rows are the ones to send first; after that the order is fit with trials, devices and health analytics, then close date. Location does not affect the order. Genomics rows sit last.",
    "items": [
+    {
+     "id": "kz-guardant-performance-analytics",
+     "title": "Guardant Health: Performance Analytics Intern",
+     "location": "Palo Alto, CA (hybrid)",
+     "tags": [
+      {
+       "label": "Health analytics",
+       "status": "good"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "Forecasting and trend analysis for Shield, the colorectal cancer blood test, with SQL, dashboards and small automation agents. Asks for basic SQL and some healthcare exposure, both of which you have. Interviews start January 4. Req R-101707. [Apply](https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2)"
+    },
+    {
+     "id": "kz-guardant-ai-data-science",
+     "title": "Guardant Health: AI/Data Science Intern",
+     "location": "Palo Alto, CA (onsite)",
+     "tags": [
+      {
+       "label": "Health data science",
+       "status": "warning"
+      },
+      {
+       "label": "Close date not shown",
+       "status": "warning"
+      }
+     ],
+     "detail": "One owned project: building governed data products or testing an internal AI assistant's answers. Open to master's students in statistics, but it asks for experience building LLM applications and cloud data tools, so it leans toward software. Interviews start January 4. Req R-101701. [Apply](https://gh.wd1.myworkdayjobs.com/en-US/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1)"
+    },
+    {
+     "id": "kz-genentech-tpkpd",
+     "title": "Genentech: Translational PK/PD Intern, Development Sciences",
+     "location": "South San Francisco, CA",
+     "tags": [
+      {
+       "label": "Pharmacometrics",
+       "status": "serious"
+      },
+      {
+       "label": "Closes Jan 7",
+       "status": "serious"
+      }
+     ],
+     "detail": "Modeling how drugs move and act in the body to support development decisions. Open to master's students in applied math or *a related quantitative discipline*; statistics is not named, so lead with your modeling and R work. $52 an hour. Req 202612-133190. [Apply](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-133190)"
+    },
     {
      "id": "kz-neurocrine-stat-programming",
      "title": "Neurocrine: Statistical Programming and Data Standards Intern",
