@@ -15,6 +15,9 @@
 // POST /api/apps            -> body { manual, overrides }, header Authorization: Bearer <APPS_KEY>
 //                              merges newer-wins per id and returns the merged document.
 
+// Page is offline since 2026-12-25. Set to false (and drop the /dashboard lines in _redirects) to bring it back.
+const OFFLINE = true;
+
 const HEADERS = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' };
 const reply = (obj, status) => new Response(JSON.stringify(obj), { status: status || 200, headers: HEADERS });
 const EMPTY = { manual: [], overrides: {} };
@@ -37,6 +40,7 @@ function merge(a, b) {
 }
 
 export async function onRequestGet({ request, env }) {
+  if (OFFLINE) return reply({ error: 'offline' }, 404);
   if (!env.APPS) return reply({ configured: false, reason: 'No KV binding named APPS on this Pages project.' }, 501);
   if (env.APPS_READ === 'key' && (request.headers.get('authorization') || '') !== 'Bearer ' + env.APPS_KEY) {
     return reply({ configured: true, writable: true, locked: true, manual: [], overrides: {} }, 401);
@@ -46,6 +50,7 @@ export async function onRequestGet({ request, env }) {
 }
 
 export async function onRequestPost({ request, env }) {
+  if (OFFLINE) return reply({ error: 'offline' }, 404);
   // No passphrase: low-stakes data, kept as simple as possible (2026-10-25).
   if (!env.APPS) return reply({ configured: false, reason: 'No KV binding named APPS on this Pages project.' }, 501);
   let body;
